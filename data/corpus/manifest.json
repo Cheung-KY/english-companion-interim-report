@@ -1,0 +1,104 @@
+{
+ "documents": [
+  {
+   "doc_id": "my-pet-cat",
+   "file": "my-pet-cat.txt",
+   "title": "My Pet Cat",
+   "grade_level": "P2",
+   "content_type": "reading",
+   "topic": "animals",
+   "licence": "Original text written for this prototype (not EDB material)",
+   "approved": true
+  },
+  {
+   "doc_id": "a-rainy-day",
+   "file": "a-rainy-day.txt",
+   "title": "A Rainy Day",
+   "grade_level": "P3",
+   "content_type": "reading",
+   "topic": "weather",
+   "licence": "Original text written for this prototype (not EDB material)",
+   "approved": true
+  },
+  {
+   "doc_id": "lunch-at-school",
+   "file": "lunch-at-school.txt",
+   "title": "Lunch at School",
+   "grade_level": "P3",
+   "content_type": "reading",
+   "topic": "food",
+   "licence": "Original text written for this prototype (not EDB material)",
+   "approved": true
+  },
+  {
+   "doc_id": "my-family",
+   "file": "my-family.txt",
+   "title": "My Family",
+   "grade_level": "P2",
+   "content_type": "reading",
+   "topic": "family",
+   "licence": "Original text written for this prototype (not EDB material)",
+   "approved": true
+  },
+  {
+   "doc_id": "a-trip-to-the-zoo",
+   "file": "a-trip-to-the-zoo.txt",
+   "title": "A Trip to the Zoo",
+   "grade_level": "P4",
+   "content_type": "reading",
+   "topic": "animals",
+   "licence": "Original text written for this prototype (not EDB material)",
+   "approved": true
+  },
+  {
+   "doc_id": "the-school-library",
+   "file": "the-school-library.txt",
+   "title": "The School Library",
+   "grade_level": "P4",
+   "content_type": "reading",
+   "topic": "school",
+   "licence": "Original text written for this prototype (not EDB material)",
+   "approved": true
+  },
+  {
+   "doc_id": "grammar-past-simple",
+   "file": "grammar-past-simple.txt",
+   "title": "Grammar: the past simple",
+   "grade_level": "P4",
+   "content_type": "grammar",
+   "topic": "grammar",
+   "licence": "Original text written for this prototype (not EDB material)",
+   "approved": true
+  },
+  {
+   "doc_id": "grammar-plurals",
+   "file": "grammar-plurals.txt",
+   "title": "Grammar: plural nouns",
+   "grade_level": "P3",
+   "content_type": "grammar",
+   "topic": "grammar",
+   "licence": "Original text written for this prototype (not EDB material)",
+   "approved": true
+  },
+  {
+   "doc_id": "grammar-a-an",
+   "file": "grammar-a-an.txt",
+   "title": "Grammar: a or an",
+   "grade_level": "P2",
+   "content_type": "grammar",
+   "topic": "grammar",
+   "licence": "Original text written for this prototype (not EDB material)",
+   "approved": true
+  },
+  {
+   "doc_id": "grammar-prepositions",
+   "file": "grammar-prepositions.txt",
+   "title": "Grammar: where is it?",
+   "grade_level": "P2",
+   "content_type": "grammar",
+   "topic": "grammar",
+   "licence": "Original text written for this prototype (not EDB material)",
+   "approved": true
+  }
+ ]
+}

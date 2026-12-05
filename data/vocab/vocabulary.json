@@ -1,0 +1,525 @@
+{
+ "_note": "Seed word list written for the prototype. Replace/extend from approved curriculum resources.",
+ "words": [
+  {
+   "word": "cat",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "animals",
+   "emoji": "🐱",
+   "image": null,
+   "definition": "a small furry pet that says meow",
+   "examples": [
+    "The cat sleeps on my bed.",
+    "My cat likes milk."
+   ]
+  },
+  {
+   "word": "dog",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "animals",
+   "emoji": "🐶",
+   "image": null,
+   "definition": "a pet that barks and likes to play outside",
+   "examples": [
+    "The dog runs in the park.",
+    "I walk my dog after school."
+   ]
+  },
+  {
+   "word": "rabbit",
+   "pos": "noun",
+   "grade_level": "P2",
+   "topic": "animals",
+   "emoji": "🐰",
+   "image": null,
+   "definition": "a small animal with long ears that hops",
+   "examples": [
+    "The rabbit eats a carrot.",
+    "A white rabbit lives in the garden."
+   ]
+  },
+  {
+   "word": "bird",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "animals",
+   "emoji": "🐦",
+   "image": null,
+   "definition": "an animal with wings and feathers that can fly",
+   "examples": [
+    "A bird sings in the tree.",
+    "The bird flew over the school."
+   ]
+  },
+  {
+   "word": "fish",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "animals",
+   "emoji": "🐟",
+   "image": null,
+   "definition": "an animal that lives and swims in water",
+   "examples": [
+    "The fish swims in the pond.",
+    "We have a red fish at home."
+   ]
+  },
+  {
+   "word": "monkey",
+   "pos": "noun",
+   "grade_level": "P2",
+   "topic": "animals",
+   "emoji": "🐵",
+   "image": null,
+   "definition": "a clever animal that climbs trees and loves bananas",
+   "examples": [
+    "The monkey climbs the tree.",
+    "A monkey ate my banana at the zoo."
+   ]
+  },
+  {
+   "word": "elephant",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "animals",
+   "emoji": "🐘",
+   "image": null,
+   "definition": "a very big grey animal with a long nose called a trunk",
+   "examples": [
+    "The elephant drinks water with its trunk.",
+    "We saw an elephant at the zoo."
+   ]
+  },
+  {
+   "word": "apple",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "food",
+   "emoji": "🍎",
+   "image": null,
+   "definition": "a round red or green fruit that grows on trees",
+   "examples": [
+    "I eat an apple every day.",
+    "The apple is sweet and crunchy."
+   ]
+  },
+  {
+   "word": "bread",
+   "pos": "noun",
+   "grade_level": "P2",
+   "topic": "food",
+   "emoji": "🍞",
+   "image": null,
+   "definition": "a food made from flour that we often eat for breakfast",
+   "examples": [
+    "I have bread and jam for breakfast.",
+    "The baker makes fresh bread."
+   ]
+  },
+  {
+   "word": "milk",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "food",
+   "emoji": "🥛",
+   "image": null,
+   "definition": "a white drink that comes from cows",
+   "examples": [
+    "I drink a glass of milk every morning.",
+    "Cats like milk."
+   ]
+  },
+  {
+   "word": "rice",
+   "pos": "noun",
+   "grade_level": "P2",
+   "topic": "food",
+   "emoji": "🍚",
+   "image": null,
+   "definition": "small white grains that we cook and eat",
+   "examples": [
+    "We eat rice for dinner.",
+    "She puts chicken on her rice."
+   ]
+  },
+  {
+   "word": "banana",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "food",
+   "emoji": "🍌",
+   "image": null,
+   "definition": "a long yellow fruit",
+   "examples": [
+    "He peeled a banana and ate it.",
+    "A banana is yellow."
+   ]
+  },
+  {
+   "word": "cake",
+   "pos": "noun",
+   "grade_level": "P2",
+   "topic": "food",
+   "emoji": "🎂",
+   "image": null,
+   "definition": "a sweet food we eat on birthdays",
+   "examples": [
+    "We eat cake on my birthday.",
+    "Mum bakes a chocolate cake."
+   ]
+  },
+  {
+   "word": "hungry",
+   "pos": "adjective",
+   "grade_level": "P2",
+   "topic": "food",
+   "emoji": "🍽️",
+   "image": null,
+   "definition": "wanting to eat food",
+   "examples": [
+    "I am hungry after PE class.",
+    "The hungry boy asks for lunch."
+   ]
+  },
+  {
+   "word": "teacher",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "school",
+   "emoji": "👩‍🏫",
+   "image": null,
+   "definition": "a person who helps students learn at school",
+   "examples": [
+    "Our teacher reads us a story.",
+    "The teacher writes on the board."
+   ]
+  },
+  {
+   "word": "book",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "school",
+   "emoji": "📖",
+   "image": null,
+   "definition": "pages with words or pictures that we read",
+   "examples": [
+    "I read a book before bed.",
+    "This book has many pictures."
+   ]
+  },
+  {
+   "word": "pencil",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "school",
+   "emoji": "✏️",
+   "image": null,
+   "definition": "a thin tool for writing and drawing",
+   "examples": [
+    "I write with a pencil.",
+    "My pencil is on the desk."
+   ]
+  },
+  {
+   "word": "classroom",
+   "pos": "noun",
+   "grade_level": "P2",
+   "topic": "school",
+   "emoji": "🏫",
+   "image": null,
+   "definition": "a room in a school where students have lessons",
+   "examples": [
+    "Our classroom is on the third floor.",
+    "There are thirty desks in the classroom."
+   ]
+  },
+  {
+   "word": "library",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "school",
+   "emoji": "📚",
+   "image": null,
+   "definition": "a quiet place where we can read and borrow books",
+   "examples": [
+    "We borrow books from the library.",
+    "Please be quiet in the library."
+   ]
+  },
+  {
+   "word": "homework",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "school",
+   "emoji": "📝",
+   "image": null,
+   "definition": "work that a teacher asks you to do at home",
+   "examples": [
+    "I do my homework after dinner.",
+    "The homework is easy today."
+   ]
+  },
+  {
+   "word": "lunch",
+   "pos": "noun",
+   "grade_level": "P2",
+   "topic": "school",
+   "emoji": "🍱",
+   "image": null,
+   "definition": "the meal we eat in the middle of the day",
+   "examples": [
+    "We eat lunch at twelve o'clock.",
+    "I bring lunch to school in a box."
+   ]
+  },
+  {
+   "word": "mother",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "family",
+   "emoji": "👩",
+   "image": null,
+   "definition": "your mum, a woman who has a child",
+   "examples": [
+    "My mother cooks dinner.",
+    "Her mother works in a hospital."
+   ]
+  },
+  {
+   "word": "father",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "family",
+   "emoji": "👨",
+   "image": null,
+   "definition": "your dad, a man who has a child",
+   "examples": [
+    "My father drives me to school.",
+    "His father plays football."
+   ]
+  },
+  {
+   "word": "sister",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "family",
+   "emoji": "👧",
+   "image": null,
+   "definition": "a girl who has the same parents as you",
+   "examples": [
+    "My sister is six years old.",
+    "I share a room with my sister."
+   ]
+  },
+  {
+   "word": "brother",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "family",
+   "emoji": "👦",
+   "image": null,
+   "definition": "a boy who has the same parents as you",
+   "examples": [
+    "My brother likes robots.",
+    "My little brother cannot read yet."
+   ]
+  },
+  {
+   "word": "grandmother",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "family",
+   "emoji": "👵",
+   "image": null,
+   "definition": "the mother of your mum or dad",
+   "examples": [
+    "My grandmother tells me stories.",
+    "I visit my grandmother on Sundays."
+   ]
+  },
+  {
+   "word": "baby",
+   "pos": "noun",
+   "grade_level": "P2",
+   "topic": "family",
+   "emoji": "👶",
+   "image": null,
+   "definition": "a very young child",
+   "examples": [
+    "The baby is sleeping.",
+    "My cousin has a new baby."
+   ]
+  },
+  {
+   "word": "sunny",
+   "pos": "adjective",
+   "grade_level": "P2",
+   "topic": "weather",
+   "emoji": "☀️",
+   "image": null,
+   "definition": "bright with lots of sunshine",
+   "examples": [
+    "It is sunny today.",
+    "We play outside on sunny days."
+   ]
+  },
+  {
+   "word": "rainy",
+   "pos": "adjective",
+   "grade_level": "P2",
+   "topic": "weather",
+   "emoji": "🌧️",
+   "image": null,
+   "definition": "with a lot of rain",
+   "examples": [
+    "It is a rainy day.",
+    "I read a book on rainy afternoons."
+   ]
+  },
+  {
+   "word": "cloudy",
+   "pos": "adjective",
+   "grade_level": "P3",
+   "topic": "weather",
+   "emoji": "☁️",
+   "image": null,
+   "definition": "with a lot of clouds in the sky",
+   "examples": [
+    "The sky is cloudy this morning.",
+    "It is cloudy but it is not raining."
+   ]
+  },
+  {
+   "word": "windy",
+   "pos": "adjective",
+   "grade_level": "P3",
+   "topic": "weather",
+   "emoji": "💨",
+   "image": null,
+   "definition": "with a lot of wind",
+   "examples": [
+    "It is windy by the sea.",
+    "My kite flies well on windy days."
+   ]
+  },
+  {
+   "word": "umbrella",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "weather",
+   "emoji": "☂️",
+   "image": null,
+   "definition": "a tool that keeps you dry in the rain",
+   "examples": [
+    "I take an umbrella when it rains.",
+    "Her umbrella is yellow."
+   ]
+  },
+  {
+   "word": "snow",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "weather",
+   "emoji": "❄️",
+   "image": null,
+   "definition": "soft white flakes that fall from the sky when it is very cold",
+   "examples": [
+    "Snow is cold and white.",
+    "The children play in the snow."
+   ]
+  },
+  {
+   "word": "run",
+   "pos": "verb",
+   "grade_level": "P1",
+   "topic": "actions",
+   "emoji": "🏃",
+   "image": null,
+   "definition": "to move fast on your feet",
+   "examples": [
+    "I run to the bus stop.",
+    "Can you run faster than me?"
+   ]
+  },
+  {
+   "word": "jump",
+   "pos": "verb",
+   "grade_level": "P1",
+   "topic": "actions",
+   "emoji": "🤸",
+   "image": null,
+   "definition": "to push your body up off the ground",
+   "examples": [
+    "The rabbit can jump high.",
+    "We jump over the rope."
+   ]
+  },
+  {
+   "word": "read",
+   "pos": "verb",
+   "grade_level": "P1",
+   "topic": "actions",
+   "emoji": "👓",
+   "image": null,
+   "definition": "to look at words and understand them",
+   "examples": [
+    "I read a story every night.",
+    "Can you read this sentence?"
+   ]
+  },
+  {
+   "word": "swim",
+   "pos": "verb",
+   "grade_level": "P2",
+   "topic": "actions",
+   "emoji": "🏊",
+   "image": null,
+   "definition": "to move through water using your arms and legs",
+   "examples": [
+    "I swim in the pool on Saturdays.",
+    "Fish swim in the sea."
+   ]
+  },
+  {
+   "word": "eat",
+   "pos": "verb",
+   "grade_level": "P1",
+   "topic": "actions",
+   "emoji": "🍴",
+   "image": null,
+   "definition": "to put food in your mouth and swallow it",
+   "examples": [
+    "We eat lunch at school.",
+    "Do you eat breakfast every day?"
+   ]
+  },
+  {
+   "word": "sleep",
+   "pos": "verb",
+   "grade_level": "P2",
+   "topic": "actions",
+   "emoji": "😴",
+   "image": null,
+   "definition": "to rest with your eyes closed at night",
+   "examples": [
+    "I sleep at nine o'clock.",
+    "The baby likes to sleep."
+   ]
+  },
+  {
+   "word": "draw",
+   "pos": "verb",
+   "grade_level": "P2",
+   "topic": "actions",
+   "emoji": "🎨",
+   "image": null,
+   "definition": "to make a picture with a pencil or pen",
+   "examples": [
+    "I draw a picture of my family.",
+    "She can draw a cat."
+   ]
+  }
+ ]
+}

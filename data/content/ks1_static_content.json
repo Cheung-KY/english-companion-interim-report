@@ -1,0 +1,2947 @@
+{
+  "collection": "ks1_static_learning_items",
+  "content_version": "1.4",
+  "key_stage": "KS1",
+  "grade_levels": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "items": [
+    {
+      "item_id": "KS1-GR-P2-001",
+      "item_type": "grammar_task",
+      "key_stage": "KS1",
+      "grade_level": "P2",
+      "module": "Me, My Family and Friends",
+      "unit": "My Favourite Things",
+      "title": "My Snack Day Card",
+      "learning_targets": {
+        "strand": "Interpersonal Strand",
+        "target_wording_from_guide": "to exchange ideas and information",
+        "objectives_paraphrased": [
+          "Answer Yes/No questions about likes with 'Yes, I do.' and 'No, I don't.'",
+          "Say and write what you like and don't like with 'I like ...' and 'I don't like ...'",
+          "Use these sentences to give clear information about yourself"
+        ]
+      },
+      "task_features": {
+        "purpose": "Pupils use 'Do you like ...?' with short answers, and 'I like / I don't like' sentences, to give the Snack Helper clear information about what they like (exchanging information).",
+        "context": "Healthy Snack Day is coming. The Snack Helper needs to know which snacks you like. You get a Snack Card that shows four snacks with a tick (you like it) or a cross (you don't like it).",
+        "mode_of_thinking_and_doing": "Thinking: notice the question and answer patterns, read the Snack Card and decide which answer fits. Doing: answer the Helper's questions, tap words into the boxes and build four sentences.",
+        "process": [
+          {
+            "step": 1,
+            "stage": "before",
+            "student_action": "Read the dialogue between Amy and Ben and say each line aloud.",
+            "knowledge_and_skills_used": "Reading with picture clues; noticing the pattern of 'Do you like ...?'; vocabulary: apple, banana, milk, bread"
+          },
+          {
+            "step": 2,
+            "stage": "before",
+            "student_action": "Notice the patterns by answering two quick questions. The dialogue stays on the screen.",
+            "knowledge_and_skills_used": "Noticing grammar patterns; short answers with 'do' and 'don't'"
+          },
+          {
+            "step": 3,
+            "stage": "during",
+            "student_action": "Practise with six short items: choose, complete and put words in order.",
+            "knowledge_and_skills_used": "Matching form to meaning; word order in questions and statements"
+          },
+          {
+            "step": 4,
+            "stage": "task",
+            "student_action": "Read your Snack Card and answer the Snack Helper's four questions with the right short answers.",
+            "knowledge_and_skills_used": "Reading a picture card; choosing between Yes/No answers; using 'do' and 'don't'"
+          },
+          {
+            "step": 5,
+            "stage": "task",
+            "student_action": "Build four sentences for your Snack Day Card.",
+            "knowledge_and_skills_used": "Word order in 'I like ...' and 'I don't like ...'; capital letters and full stops"
+          },
+          {
+            "step": 6,
+            "stage": "after",
+            "student_action": "Look at your finished Snack Day Card, read it aloud and do the self-check.",
+            "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+          }
+        ],
+        "product": "A Snack Day Card with four correct sentences about the snacks you like and don't like."
+      },
+      "language_focus": {
+        "grammar_items": [
+          "Simple present tense for likes and dislikes: I like ... / I don't like ...",
+          "Yes/No questions with 'Do': Do you like ...? Yes, I do. / No, I don't."
+        ],
+        "vocabulary": [
+          "apple",
+          "banana",
+          "milk",
+          "bread"
+        ],
+        "note": "Language is met in context first (dialogue, story, picture words), then practised and used."
+      },
+      "feedback": {
+        "self_check_smileys": [
+          "I can say 'Yes, I do.' and 'No, I don't.'",
+          "I can say what I like and don't like.",
+          "I can write four sentences about snacks."
+        ]
+      },
+      "safety_and_inclusion_check": {
+        "age_appropriate": true,
+        "positive_tone": true,
+        "personal_data_requested": false,
+        "notes": "Familiar everyday foods. The Snack Card is fixed, so no pupil has to share a personal preference. No real snacks are needed."
+      },
+      "references": [
+        {
+          "source": "ELCG 2025, Section 4.2",
+          "used_for": "five essential features of a task"
+        },
+        {
+          "source": "ELCG 2025, Section 3.5",
+          "used_for": "KS1: grammar in context, games, songs and role plays; avoid mechanical drills"
+        },
+        {
+          "source": "ELCG 2025, Section 2.3.2, Figure 6",
+          "used_for": "module 'Me, My Family and Friends' and unit 'My Favourite Things'"
+        },
+        {
+          "source": "ELE KLACG 2017, Example 3 (P1-3)",
+          "used_for": "likes and dislikes with 'Do you like ...?' and short answers"
+        }
+      ],
+      "review_status": "draft_for_teacher_review",
+      "content_version": "1.3",
+      "activities": [
+        {
+          "activity_id": "A1",
+          "stage": "before",
+          "kind": "read",
+          "title": "Read and say",
+          "instruction": "Read the dialogue. Say each line aloud.",
+          "display": {
+            "type": "dialogue",
+            "turns": [
+              {
+                "turn": 1,
+                "speaker": "Amy",
+                "line": "Hello, Ben. Do you like apples?"
+              },
+              {
+                "turn": 2,
+                "speaker": "Ben",
+                "line": "Yes, I do. I like apples."
+              },
+              {
+                "turn": 3,
+                "speaker": "Amy",
+                "line": "Do you like bread?"
+              },
+              {
+                "turn": 4,
+                "speaker": "Ben",
+                "line": "No, I don't. I don't like bread."
+              },
+              {
+                "turn": 5,
+                "speaker": "Amy",
+                "line": "Do you like milk?"
+              },
+              {
+                "turn": 6,
+                "speaker": "Ben",
+                "line": "Yes, I do. I like milk!"
+              }
+            ]
+          }
+        },
+        {
+          "activity_id": "A2",
+          "stage": "before",
+          "kind": "questions",
+          "title": "What do you notice?",
+          "instruction": "Look at the dialogue. Then choose.",
+          "reference": "A1",
+          "units": [
+            {
+              "unit_id": "N1",
+              "input": "fill_blanks",
+              "prompt": "Every question in the dialogue starts with ____.",
+              "answer": [
+                "Do"
+              ],
+              "word_box": [
+                "Do",
+                "Does",
+                "Is"
+              ],
+              "blank_feedback": {
+                "Does": "'Does' is not used with 'you'.",
+                "Is": "'Is' is for questions like 'Is it a cat?'"
+              },
+              "explanation": "Each question starts with 'Do'.",
+              "example": "Do you like milk?"
+            },
+            {
+              "unit_id": "N2",
+              "input": "choice",
+              "prompt": "Which two short answers go with 'Do you like ...?'",
+              "options": [
+                "Yes, I do. / No, I don't.",
+                "Yes, I like. / No, I not.",
+                "Yes, I am. / No, I'm not."
+              ],
+              "answer": "Yes, I do. / No, I don't.",
+              "explanation": "Short answers use 'do'.",
+              "option_feedback": {
+                "Yes, I like. / No, I not.": "After Yes or No, we say 'I do' or 'I don't'.",
+                "Yes, I am. / No, I'm not.": "'I am' goes with 'Are you ...?'"
+              },
+              "example": "Do you like milk? Yes, I do."
+            }
+          ]
+        },
+        {
+          "activity_id": "A3",
+          "stage": "during",
+          "kind": "questions",
+          "title": "Practise",
+          "instruction": "Choose or build the right answer. The dialogue stays on the screen.",
+          "reference": "A1",
+          "units": [
+            {
+              "unit_id": "P1",
+              "input": "choice",
+              "prompt": "Amy asks, 'Do you like milk?' Ben likes milk. What does Ben say?",
+              "options": [
+                "Yes, I do.",
+                "No, I don't.",
+                "I like."
+              ],
+              "answer": "Yes, I do.",
+              "explanation": "Ben likes milk, so he says Yes.",
+              "option_feedback": {
+                "No, I don't.": "Ben likes milk, so he does not say No.",
+                "I like.": "'I like.' needs a thing, like 'I like milk.'"
+              },
+              "example": "Do you like apples? Yes, I do.",
+              "picture": {
+                "emoji": "🥛😀",
+                "alt": "Amy holds a carton of milk and Ben smiles"
+              }
+            },
+            {
+              "unit_id": "P2",
+              "input": "choice",
+              "prompt": "Amy asks, 'Do you like bread?' Ben does not like bread. What does Ben say?",
+              "options": [
+                "Yes, I do.",
+                "No, I don't.",
+                "I do."
+              ],
+              "answer": "No, I don't.",
+              "explanation": "Ben does not like bread, so he says No.",
+              "option_feedback": {
+                "Yes, I do.": "Ben does not like bread, so Yes is wrong.",
+                "I do.": "A short answer starts with Yes or No."
+              },
+              "example": "Do you like milk? No, I don't.",
+              "picture": {
+                "emoji": "🍞🙅",
+                "alt": "A slice of bread with a cross; Ben shakes his head"
+              }
+            },
+            {
+              "unit_id": "P3",
+              "input": "choice",
+              "prompt": "I ____ bananas.",
+              "options": [
+                "like",
+                "don't like"
+              ],
+              "answer": "like",
+              "explanation": "The girl is smiling, so she likes bananas.",
+              "option_feedback": {
+                "don't like": "A smiling girl likes bananas, so 'don't like' is wrong."
+              },
+              "example": "I like apples.",
+              "picture": {
+                "emoji": "😊🍌",
+                "alt": "A smiling girl holds a banana"
+              }
+            },
+            {
+              "unit_id": "P4",
+              "input": "choice",
+              "prompt": "I ____ milk.",
+              "options": [
+                "like",
+                "don't like"
+              ],
+              "answer": "don't like",
+              "explanation": "The boy is frowning, so he does not like milk.",
+              "option_feedback": {
+                "like": "A frowning boy does not like milk, so 'like' is wrong."
+              },
+              "example": "I don't like bread.",
+              "picture": {
+                "emoji": "😟🥛",
+                "alt": "A boy frowns at a glass of milk"
+              }
+            },
+            {
+              "unit_id": "P5",
+              "input": "order",
+              "prompt": "Put the words in order.",
+              "tiles": [
+                "you",
+                "Do",
+                "like",
+                "apples?"
+              ],
+              "answer": "Do you like apples?",
+              "explanation": "A question starts with 'Do' and ends with '?'.",
+              "example": "Do you like milk?"
+            },
+            {
+              "unit_id": "P6",
+              "input": "order",
+              "prompt": "Put the words in order.",
+              "tiles": [
+                "like",
+                "I",
+                "bananas.",
+                "don't"
+              ],
+              "answer": "I don't like bananas.",
+              "explanation": "We say 'I don't like' for things we do not like.",
+              "example": "I don't like bread."
+            }
+          ]
+        },
+        {
+          "activity_id": "A4",
+          "stage": "task",
+          "kind": "questions",
+          "title": "Answer the Snack Helper",
+          "instruction": "The Snack Helper asks you four questions. Look at your Snack Card to find the right answer.",
+          "card": {
+            "title": "Your Snack Card",
+            "note": "A picture card with four snacks. A tick means you like it. A cross means you don't like it.",
+            "rows": [
+              {
+                "label": "🍎 apples",
+                "value": "✓ I like it"
+              },
+              {
+                "label": "🍌 bananas",
+                "value": "✗ I don't like it"
+              },
+              {
+                "label": "🥛 milk",
+                "value": "✓ I like it"
+              },
+              {
+                "label": "🍞 bread",
+                "value": "✗ I don't like it"
+              }
+            ]
+          },
+          "units": [
+            {
+              "unit_id": "H1",
+              "input": "choice",
+              "prompt": "The Snack Helper asks: 'Do you like apples?'",
+              "options": [
+                "Yes, I do.",
+                "No, I don't.",
+                "Yes, I don't."
+              ],
+              "answer": "Yes, I do.",
+              "explanation": "Your card has a tick for apples.",
+              "option_feedback": {
+                "No, I don't.": "Your card has a tick, so you like apples.",
+                "Yes, I don't.": "'Yes' goes with 'I do', not 'I don't'."
+              },
+              "example": "Do you like milk? Yes, I do."
+            },
+            {
+              "unit_id": "H2",
+              "input": "choice",
+              "prompt": "The Snack Helper asks: 'Do you like bananas?'",
+              "options": [
+                "Yes, I do.",
+                "No, I don't.",
+                "No, I do."
+              ],
+              "answer": "No, I don't.",
+              "explanation": "Your card has a cross for bananas.",
+              "option_feedback": {
+                "Yes, I do.": "Your card has a cross, so you do not like bananas.",
+                "No, I do.": "'No' goes with 'I don't', not 'I do'."
+              },
+              "example": "Do you like bread? No, I don't."
+            },
+            {
+              "unit_id": "H3",
+              "input": "fill_blanks",
+              "prompt": "The Snack Helper asks: 'Do you like milk?' Your answer: ____, I ____.",
+              "answer": [
+                "Yes",
+                "do"
+              ],
+              "word_box": [
+                "Yes",
+                "No",
+                "do",
+                "don't"
+              ],
+              "blank_feedback": {
+                "No": "Your card has a tick, so we start with Yes.",
+                "don't": "A tick means 'I do'."
+              },
+              "explanation": "Your card has a tick for milk.",
+              "example": "Do you like apples? Yes, I do."
+            },
+            {
+              "unit_id": "H4",
+              "input": "fill_blanks",
+              "prompt": "The Snack Helper asks: 'Do you like bread?' Your answer: ____, I ____.",
+              "answer": [
+                "No",
+                "don't"
+              ],
+              "word_box": [
+                "Yes",
+                "No",
+                "do",
+                "don't"
+              ],
+              "blank_feedback": {
+                "Yes": "A cross means No.",
+                "do": "A cross means 'I don't'."
+              },
+              "explanation": "Your card has a cross for bread.",
+              "example": "Do you like bananas? No, I don't."
+            }
+          ]
+        },
+        {
+          "activity_id": "A5",
+          "stage": "task",
+          "kind": "questions",
+          "title": "Write your Snack Day Card",
+          "instruction": "Build one sentence for each snack on your card.",
+          "card": {
+            "title": "Your Snack Card",
+            "rows": [
+              {
+                "label": "🍎 apples",
+                "value": "✓ I like it"
+              },
+              {
+                "label": "🍌 bananas",
+                "value": "✗ I don't like it"
+              },
+              {
+                "label": "🥛 milk",
+                "value": "✓ I like it"
+              },
+              {
+                "label": "🍞 bread",
+                "value": "✗ I don't like it"
+              }
+            ]
+          },
+          "units": [
+            {
+              "unit_id": "B1",
+              "input": "order",
+              "prompt": "Build a sentence about apples.",
+              "tiles": [
+                "like",
+                "I",
+                "apples."
+              ],
+              "answer": "I like apples.",
+              "explanation": "Your card has a tick for apples, so we write 'I like apples.'",
+              "example": "I like milk."
+            },
+            {
+              "unit_id": "B2",
+              "input": "order",
+              "prompt": "Build a sentence about bananas.",
+              "tiles": [
+                "don't",
+                "I",
+                "like",
+                "bananas."
+              ],
+              "answer": "I don't like bananas.",
+              "explanation": "Your card has a cross for bananas, so we write 'I don't like bananas.'",
+              "example": "I don't like bread."
+            },
+            {
+              "unit_id": "B3",
+              "input": "order",
+              "prompt": "Build a sentence about milk.",
+              "tiles": [
+                "I",
+                "milk.",
+                "like"
+              ],
+              "answer": "I like milk.",
+              "explanation": "Your card has a tick for milk, so we write 'I like milk.'",
+              "example": "I like apples."
+            },
+            {
+              "unit_id": "B4",
+              "input": "order",
+              "prompt": "Build a sentence about bread.",
+              "tiles": [
+                "bread.",
+                "like",
+                "I",
+                "don't"
+              ],
+              "answer": "I don't like bread.",
+              "explanation": "Your card has a cross for bread, so we write 'I don't like bread.'",
+              "example": "I don't like bananas."
+            }
+          ]
+        },
+        {
+          "activity_id": "A6",
+          "stage": "after",
+          "kind": "self_check",
+          "title": "How did I do?",
+          "instruction": "Tick what you can do.",
+          "items": [
+            "I can say 'Yes, I do.' and 'No, I don't.'",
+            "I can say what I like and don't like.",
+            "I can write four sentences about snacks."
+          ]
+        }
+      ],
+      "product_display": {
+        "title": "My Snack Day Card",
+        "lines": [
+          "I like apples.",
+          "I don't like bananas.",
+          "I like milk.",
+          "I don't like bread."
+        ]
+      },
+      "teacher_notes": [
+        "Individual work: one learner with the companion.",
+        "No free typing: answers are chosen or tapped (P1-P3).",
+        "Reference material stays visible beside the questions that need it.",
+        "Feedback is composed by grade (P1 very short; P2 short + one example; P3 clear + example)."
+      ]
+    },
+    {
+      "item_id": "KS1-VO-P1-001",
+      "item_type": "vocabulary_exploration_task",
+      "key_stage": "KS1",
+      "grade_level": "P1",
+      "title": "My School Bag Picture Words",
+      "theme": null,
+      "learning_targets": {
+        "strand": "Knowledge Strand",
+        "target_wording_from_guide": "to explore, express and apply ideas",
+        "objectives_paraphrased": [
+          "Say and understand six school-bag words with pictures",
+          "Match words and pictures",
+          "Click the right word for a picture"
+        ]
+      },
+      "task_features": {
+        "purpose": "Pupils learn six school-bag words, one at a time with a picture and a short sentence, so they can name the things they use every day (exploring and applying ideas).",
+        "context": "It is the first weeks of Primary 1. You pack and unpack your school bag every day. Picture words help you remember the names of the things in your bag.",
+        "mode_of_thinking_and_doing": "Thinking: look at the picture, guess the word and solve riddles. Doing: click the right picture or word.",
+        "process": [
+          {
+            "step": 1,
+            "stage": "before",
+            "student_action": "Look at each word, one at a time. Read the picture and the short sentence aloud.",
+            "knowledge_and_skills_used": "Using picture clues; reading a short sentence; pronunciation"
+          },
+          {
+            "step": 2,
+            "stage": "during",
+            "student_action": "Match each word to its picture by clicking.",
+            "knowledge_and_skills_used": "Matching words and pictures"
+          },
+          {
+            "step": 3,
+            "stage": "during",
+            "student_action": "Solve three simple riddles by clicking the word.",
+            "knowledge_and_skills_used": "Listening and reading for key words"
+          },
+          {
+            "step": 4,
+            "stage": "task",
+            "student_action": "Look at a picture and click the right word. This completes your picture word set.",
+            "knowledge_and_skills_used": "Linking a picture to its word"
+          },
+          {
+            "step": 5,
+            "stage": "after",
+            "student_action": "Look at your picture word set, say the words aloud and tick the self-check.",
+            "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+          }
+        ],
+        "product": "A Picture Word Set: six school-bag words with their pictures and sentences."
+      },
+      "language_focus": {
+        "vocabulary": [
+          "bag",
+          "book",
+          "pencil",
+          "ruler",
+          "crayon",
+          "lunch box"
+        ],
+        "note": "Words are met with a picture and a sentence first, then practised and used."
+      },
+      "activities": [
+        {
+          "activity_id": "V1",
+          "stage": "before",
+          "kind": "read",
+          "title": "Meet the words",
+          "instruction": "Look at the picture. Say the word and the sentence.",
+          "display": {
+            "type": "word_cards",
+            "per_page": 1,
+            "words": [
+              {
+                "word_id": "W1",
+                "word": "bag",
+                "part_of_speech": "noun",
+                "example_sentences": [
+                  "My bag is blue."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/bag.jpg",
+                  "emoji": "🎒",
+                  "alt": "a bag"
+                }
+              },
+              {
+                "word_id": "W2",
+                "word": "book",
+                "part_of_speech": "noun",
+                "example_sentences": [
+                  "I read a book."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/book.jpg",
+                  "emoji": "📖",
+                  "alt": "a book"
+                }
+              },
+              {
+                "word_id": "W3",
+                "word": "pencil",
+                "part_of_speech": "noun",
+                "example_sentences": [
+                  "I write with a pencil."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/pencil.jpg",
+                  "emoji": "✏️",
+                  "alt": "a pencil"
+                }
+              },
+              {
+                "word_id": "W4",
+                "word": "ruler",
+                "part_of_speech": "noun",
+                "example_sentences": [
+                  "I draw with a ruler."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/ruler.jpg",
+                  "emoji": "📏",
+                  "alt": "a ruler"
+                }
+              },
+              {
+                "word_id": "W5",
+                "word": "crayon",
+                "part_of_speech": "noun",
+                "example_sentences": [
+                  "I have a red crayon."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/crayon.jpg",
+                  "emoji": "🖍️",
+                  "alt": "a crayon"
+                }
+              },
+              {
+                "word_id": "W6",
+                "word": "lunch box",
+                "part_of_speech": "noun",
+                "example_sentences": [
+                  "My lunch box is green."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/lunch-box.jpg",
+                  "emoji": "🍱",
+                  "alt": "a lunch box"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "activity_id": "V2",
+          "stage": "during",
+          "kind": "questions",
+          "style": "picture_matching",
+          "title": "Match the word to the picture",
+          "instruction": "Click the picture that matches the word.",
+          "units": [
+            {
+              "unit_id": "M1",
+              "input": "choice",
+              "prompt": "Which picture shows 'bag'?",
+              "options": [
+                "a bag",
+                "a pencil",
+                "a crayon"
+              ],
+              "answer": "a bag",
+              "explanation": "This is a bag.",
+              "option_feedback": {
+                "a pencil": "That picture shows a pencil.",
+                "a crayon": "That picture shows a crayon."
+              },
+              "picture_options": true,
+              "option_media": {
+                "a bag": {
+                  "image": "/assets/img/vocab/bag.jpg",
+                  "emoji": "🎒",
+                  "alt": "a bag"
+                },
+                "a pencil": {
+                  "image": "/assets/img/vocab/pencil.jpg",
+                  "emoji": "✏️",
+                  "alt": "a pencil"
+                },
+                "a crayon": {
+                  "image": "/assets/img/vocab/crayon.jpg",
+                  "emoji": "🖍️",
+                  "alt": "a crayon"
+                }
+              }
+            },
+            {
+              "unit_id": "M2",
+              "input": "choice",
+              "prompt": "Which picture shows 'book'?",
+              "options": [
+                "a ruler",
+                "a book",
+                "a lunch box"
+              ],
+              "answer": "a book",
+              "explanation": "This is a book.",
+              "option_feedback": {
+                "a ruler": "That picture shows a ruler.",
+                "a lunch box": "That picture shows a lunch box."
+              },
+              "picture_options": true,
+              "option_media": {
+                "a ruler": {
+                  "image": "/assets/img/vocab/ruler.jpg",
+                  "emoji": "📏",
+                  "alt": "a ruler"
+                },
+                "a book": {
+                  "image": "/assets/img/vocab/book.jpg",
+                  "emoji": "📖",
+                  "alt": "a book"
+                },
+                "a lunch box": {
+                  "image": "/assets/img/vocab/lunch-box.jpg",
+                  "emoji": "🍱",
+                  "alt": "a lunch box"
+                }
+              }
+            },
+            {
+              "unit_id": "M3",
+              "input": "choice",
+              "prompt": "Which picture shows 'pencil'?",
+              "options": [
+                "a crayon",
+                "a bag",
+                "a pencil"
+              ],
+              "answer": "a pencil",
+              "explanation": "This is a pencil.",
+              "option_feedback": {
+                "a crayon": "That picture shows a crayon.",
+                "a bag": "That picture shows a bag."
+              },
+              "picture_options": true,
+              "option_media": {
+                "a crayon": {
+                  "image": "/assets/img/vocab/crayon.jpg",
+                  "emoji": "🖍️",
+                  "alt": "a crayon"
+                },
+                "a bag": {
+                  "image": "/assets/img/vocab/bag.jpg",
+                  "emoji": "🎒",
+                  "alt": "a bag"
+                },
+                "a pencil": {
+                  "image": "/assets/img/vocab/pencil.jpg",
+                  "emoji": "✏️",
+                  "alt": "a pencil"
+                }
+              }
+            },
+            {
+              "unit_id": "M4",
+              "input": "choice",
+              "prompt": "Which picture shows 'ruler'?",
+              "options": [
+                "a ruler",
+                "a lunch box",
+                "a book"
+              ],
+              "answer": "a ruler",
+              "explanation": "This is a ruler.",
+              "option_feedback": {
+                "a lunch box": "That picture shows a lunch box.",
+                "a book": "That picture shows a book."
+              },
+              "picture_options": true,
+              "option_media": {
+                "a ruler": {
+                  "image": "/assets/img/vocab/ruler.jpg",
+                  "emoji": "📏",
+                  "alt": "a ruler"
+                },
+                "a lunch box": {
+                  "image": "/assets/img/vocab/lunch-box.jpg",
+                  "emoji": "🍱",
+                  "alt": "a lunch box"
+                },
+                "a book": {
+                  "image": "/assets/img/vocab/book.jpg",
+                  "emoji": "📖",
+                  "alt": "a book"
+                }
+              }
+            },
+            {
+              "unit_id": "M5",
+              "input": "choice",
+              "prompt": "Which picture shows 'crayon'?",
+              "options": [
+                "a bag",
+                "a crayon",
+                "a pencil"
+              ],
+              "answer": "a crayon",
+              "explanation": "This is a crayon.",
+              "option_feedback": {
+                "a bag": "That picture shows a bag.",
+                "a pencil": "That picture shows a pencil."
+              },
+              "picture_options": true,
+              "option_media": {
+                "a bag": {
+                  "image": "/assets/img/vocab/bag.jpg",
+                  "emoji": "🎒",
+                  "alt": "a bag"
+                },
+                "a crayon": {
+                  "image": "/assets/img/vocab/crayon.jpg",
+                  "emoji": "🖍️",
+                  "alt": "a crayon"
+                },
+                "a pencil": {
+                  "image": "/assets/img/vocab/pencil.jpg",
+                  "emoji": "✏️",
+                  "alt": "a pencil"
+                }
+              }
+            },
+            {
+              "unit_id": "M6",
+              "input": "choice",
+              "prompt": "Which picture shows 'lunch box'?",
+              "options": [
+                "a book",
+                "a ruler",
+                "a lunch box"
+              ],
+              "answer": "a lunch box",
+              "explanation": "This is a lunch box.",
+              "option_feedback": {
+                "a book": "That picture shows a book.",
+                "a ruler": "That picture shows a ruler."
+              },
+              "picture_options": true,
+              "option_media": {
+                "a book": {
+                  "image": "/assets/img/vocab/book.jpg",
+                  "emoji": "📖",
+                  "alt": "a book"
+                },
+                "a ruler": {
+                  "image": "/assets/img/vocab/ruler.jpg",
+                  "emoji": "📏",
+                  "alt": "a ruler"
+                },
+                "a lunch box": {
+                  "image": "/assets/img/vocab/lunch-box.jpg",
+                  "emoji": "🍱",
+                  "alt": "a lunch box"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "activity_id": "V3",
+          "stage": "during",
+          "kind": "questions",
+          "style": "riddle",
+          "title": "Riddles",
+          "instruction": "Read the riddle. Click the word.",
+          "units": [
+            {
+              "unit_id": "R1",
+              "input": "choice",
+              "prompt": "I am long and thin. You write with me. What am I?",
+              "options": [
+                "pencil",
+                "ruler",
+                "book"
+              ],
+              "answer": "pencil",
+              "explanation": "It is a pencil.",
+              "option_feedback": {
+                "ruler": "We draw lines with a ruler.",
+                "book": "We read a book."
+              }
+            },
+            {
+              "unit_id": "R2",
+              "input": "choice",
+              "prompt": "You open me. You read me. What am I?",
+              "options": [
+                "bag",
+                "crayon",
+                "book"
+              ],
+              "answer": "book",
+              "explanation": "It is a book.",
+              "option_feedback": {
+                "bag": "A bag has no pages.",
+                "crayon": "A crayon is for colouring."
+              }
+            },
+            {
+              "unit_id": "R3",
+              "input": "choice",
+              "prompt": "You put your food in me. What am I?",
+              "options": [
+                "book",
+                "lunch box",
+                "bag"
+              ],
+              "answer": "lunch box",
+              "explanation": "It is a lunch box.",
+              "option_feedback": {
+                "bag": "Books go in a bag.",
+                "book": "A book is for reading."
+              }
+            }
+          ]
+        },
+        {
+          "activity_id": "V4",
+          "stage": "task",
+          "kind": "questions",
+          "style": "click_to_choose",
+          "title": "Make your picture word set",
+          "instruction": "Look at the picture. Click the word.",
+          "units": [
+            {
+              "unit_id": "C1",
+              "input": "choice",
+              "prompt": "Click the word for this picture.",
+              "options": [
+                "pencil",
+                "bag",
+                "ruler"
+              ],
+              "answer": "ruler",
+              "explanation": "This is a ruler.",
+              "option_feedback": {
+                "pencil": "A pencil is for writing.",
+                "bag": "A bag carries things."
+              },
+              "picture": {
+                "image": "/assets/img/vocab/ruler.jpg",
+                "emoji": "📏",
+                "alt": "a ruler"
+              }
+            },
+            {
+              "unit_id": "C2",
+              "input": "choice",
+              "prompt": "Click the word for this picture.",
+              "options": [
+                "lunch box",
+                "crayon",
+                "book"
+              ],
+              "answer": "crayon",
+              "explanation": "This is a crayon.",
+              "option_feedback": {
+                "book": "A book is for reading.",
+                "lunch box": "A lunch box keeps food."
+              },
+              "picture": {
+                "image": "/assets/img/vocab/crayon.jpg",
+                "emoji": "🖍️",
+                "alt": "a crayon"
+              }
+            },
+            {
+              "unit_id": "C3",
+              "input": "choice",
+              "prompt": "Click the word for this picture.",
+              "options": [
+                "bag",
+                "lunch box",
+                "pencil"
+              ],
+              "answer": "bag",
+              "explanation": "This is a bag.",
+              "option_feedback": {
+                "lunch box": "A lunch box keeps food.",
+                "pencil": "A pencil is for writing."
+              },
+              "picture": {
+                "image": "/assets/img/vocab/bag.jpg",
+                "emoji": "🎒",
+                "alt": "a bag"
+              }
+            }
+          ]
+        },
+        {
+          "activity_id": "V5",
+          "stage": "after",
+          "kind": "self_check",
+          "title": "How did I do?",
+          "instruction": "Tick what you can do.",
+          "items": [
+            "I can say six school-bag words.",
+            "I can match words and pictures.",
+            "I can click the right word."
+          ]
+        }
+      ],
+      "feedback": {
+        "self_check_smileys": [
+          "I can say six school-bag words.",
+          "I can match words and pictures.",
+          "I can click the right word."
+        ]
+      },
+      "product_display": {
+        "title": "My Picture Word Set",
+        "lines": [
+          "bag: My bag is blue.",
+          "book: I read a book.",
+          "pencil: I write with a pencil.",
+          "ruler: I draw with a ruler.",
+          "crayon: I have a red crayon.",
+          "lunch box: My lunch box is green."
+        ]
+      },
+      "safety_and_inclusion_check": {
+        "age_appropriate": true,
+        "positive_tone": true,
+        "personal_data_requested": false,
+        "notes": "Everyday topics. Photos should show diverse children and no brand logos or readable personal details."
+      },
+      "references": [
+        {
+          "source": "ELCG 2025, Section 4.2",
+          "used_for": "five essential features of a task"
+        },
+        {
+          "source": "ELCG 2025, Section 2.2.2 (Vocabulary)",
+          "used_for": "words learned in context, with pictures; no out-of-context lists"
+        },
+        {
+          "source": "ELCG 2025, Section 3.5",
+          "used_for": "KS1: short, meaningful, picture-supported tasks"
+        }
+      ],
+      "review_status": "draft_for_teacher_review",
+      "content_version": "1.4",
+      "teacher_notes": [
+        "Individual work: one learner with the companion.",
+        "No free typing: answers are chosen, tapped or dragged from a word box.",
+        "Replace the emoji pictures with real photos: see web/assets/img/vocab/README.md."
+      ],
+      "module": "Me, My Family and Friends",
+      "unit": "My Favourite Things"
+    },
+    {
+      "item_id": "KS1-VO-P2-001",
+      "item_type": "vocabulary_exploration_task",
+      "key_stage": "KS1",
+      "grade_level": "P2",
+      "title": "Weather and What to Wear",
+      "theme": "Weather and what to wear",
+      "learning_targets": {
+        "strand": "Knowledge Strand",
+        "target_wording_from_guide": "to explore, express and apply ideas",
+        "objectives_paraphrased": [
+          "Say and understand eight weather and clothes words with pictures",
+          "Match words to pictures and sentences",
+          "Use clues to choose the right word"
+        ]
+      },
+      "task_features": {
+        "purpose": "Pupils learn eight weather and clothes words, three at a time with pictures and short sentences, so they can say what the weather is and what to wear (exploring and applying ideas).",
+        "context": "Hong Kong weather changes often: sunny, rainy, windy or cold. Before school you decide what to wear. These words help you talk about it.",
+        "mode_of_thinking_and_doing": "Thinking: use pictures and clues to find the right word. Doing: click pictures and words to match, solve riddles and finish sentences.",
+        "process": [
+          {
+            "step": 1,
+            "stage": "before",
+            "student_action": "Look at the words, three at a time. Read each picture and its short sentences aloud.",
+            "knowledge_and_skills_used": "Using picture clues; reading short sentences; pronunciation"
+          },
+          {
+            "step": 2,
+            "stage": "during",
+            "student_action": "Match six words to pictures by clicking.",
+            "knowledge_and_skills_used": "Matching words and pictures"
+          },
+          {
+            "step": 3,
+            "stage": "during",
+            "student_action": "Solve three riddles by clicking the word.",
+            "knowledge_and_skills_used": "Listening and reading for key words"
+          },
+          {
+            "step": 4,
+            "stage": "task",
+            "student_action": "Match each word to its sentence by clicking. This completes your weather and clothes sentences.",
+            "knowledge_and_skills_used": "Using the meaning of a sentence to choose a word"
+          },
+          {
+            "step": 5,
+            "stage": "after",
+            "student_action": "Look at your finished sentences, read them aloud and tick the self-check.",
+            "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+          }
+        ],
+        "product": "Four finished weather and clothes sentences."
+      },
+      "language_focus": {
+        "vocabulary": [
+          "sunny",
+          "rainy",
+          "windy",
+          "cold",
+          "umbrella",
+          "hat",
+          "jacket",
+          "boots"
+        ],
+        "note": "Words are met with a picture and a sentence first, then practised and used."
+      },
+      "activities": [
+        {
+          "activity_id": "V1",
+          "stage": "before",
+          "kind": "read",
+          "title": "Meet the words",
+          "instruction": "Look at the pictures. Read each word and its sentences aloud.",
+          "display": {
+            "type": "word_cards",
+            "per_page": 3,
+            "words": [
+              {
+                "word_id": "W1",
+                "word": "sunny",
+                "part_of_speech": "adjective",
+                "example_sentences": [
+                  "It is sunny at the park.",
+                  "We play outside on sunny days."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/sunny.jpg",
+                  "emoji": "☀️",
+                  "alt": "a sunny day"
+                }
+              },
+              {
+                "word_id": "W2",
+                "word": "rainy",
+                "part_of_speech": "adjective",
+                "example_sentences": [
+                  "It is a rainy day today.",
+                  "I carry an umbrella on rainy days."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/rainy.jpg",
+                  "emoji": "🌧️",
+                  "alt": "a rainy day"
+                }
+              },
+              {
+                "word_id": "W3",
+                "word": "windy",
+                "part_of_speech": "adjective",
+                "example_sentences": [
+                  "It is windy by the sea.",
+                  "My kite flies on windy days."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/windy.jpg",
+                  "emoji": "💨",
+                  "alt": "a windy day"
+                }
+              },
+              {
+                "word_id": "W4",
+                "word": "cold",
+                "part_of_speech": "adjective",
+                "example_sentences": [
+                  "It is cold in the morning.",
+                  "The cold milk is in the fridge."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/cold.jpg",
+                  "emoji": "🥶",
+                  "alt": "a cold day"
+                }
+              },
+              {
+                "word_id": "W5",
+                "word": "umbrella",
+                "part_of_speech": "noun",
+                "example_sentences": [
+                  "I take an umbrella when it rains.",
+                  "My umbrella is red and yellow."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/umbrella.jpg",
+                  "emoji": "☂️",
+                  "alt": "an umbrella"
+                }
+              },
+              {
+                "word_id": "W6",
+                "word": "hat",
+                "part_of_speech": "noun",
+                "example_sentences": [
+                  "I wear a hat in the sun.",
+                  "My hat is on my head."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/hat.jpg",
+                  "emoji": "🧢",
+                  "alt": "a hat"
+                }
+              },
+              {
+                "word_id": "W7",
+                "word": "jacket",
+                "part_of_speech": "noun",
+                "example_sentences": [
+                  "I wear a jacket when it is cold.",
+                  "My jacket has two big pockets."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/jacket.jpg",
+                  "emoji": "🧥",
+                  "alt": "a jacket"
+                }
+              },
+              {
+                "word_id": "W8",
+                "word": "boots",
+                "part_of_speech": "noun",
+                "example_sentences": [
+                  "I wear boots on rainy days.",
+                  "My red boots are by the door."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/boots.jpg",
+                  "emoji": "🥾",
+                  "alt": "boots"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "activity_id": "V2",
+          "stage": "during",
+          "kind": "questions",
+          "style": "picture_matching",
+          "title": "Match the word to the picture",
+          "instruction": "Click the picture that matches the word.",
+          "units": [
+            {
+              "unit_id": "M1",
+              "input": "choice",
+              "prompt": "Which picture shows 'sunny'?",
+              "options": [
+                "a sunny day",
+                "a windy day",
+                "a hat"
+              ],
+              "answer": "a sunny day",
+              "explanation": "This is a sunny day.",
+              "option_feedback": {
+                "a windy day": "That picture shows a windy day.",
+                "a hat": "That picture shows a hat."
+              },
+              "picture_options": true,
+              "option_media": {
+                "a sunny day": {
+                  "image": "/assets/img/vocab/sunny.jpg",
+                  "emoji": "☀️",
+                  "alt": "a sunny day"
+                },
+                "a windy day": {
+                  "image": "/assets/img/vocab/windy.jpg",
+                  "emoji": "💨",
+                  "alt": "a windy day"
+                },
+                "a hat": {
+                  "image": "/assets/img/vocab/hat.jpg",
+                  "emoji": "🧢",
+                  "alt": "a hat"
+                }
+              },
+              "example": "We play outside on sunny days."
+            },
+            {
+              "unit_id": "M2",
+              "input": "choice",
+              "prompt": "Which picture shows 'rainy'?",
+              "options": [
+                "a cold day",
+                "a rainy day",
+                "a jacket"
+              ],
+              "answer": "a rainy day",
+              "explanation": "This is a rainy day.",
+              "option_feedback": {
+                "a cold day": "That picture shows a cold day.",
+                "a jacket": "That picture shows a jacket."
+              },
+              "picture_options": true,
+              "option_media": {
+                "a cold day": {
+                  "image": "/assets/img/vocab/cold.jpg",
+                  "emoji": "🥶",
+                  "alt": "a cold day"
+                },
+                "a rainy day": {
+                  "image": "/assets/img/vocab/rainy.jpg",
+                  "emoji": "🌧️",
+                  "alt": "a rainy day"
+                },
+                "a jacket": {
+                  "image": "/assets/img/vocab/jacket.jpg",
+                  "emoji": "🧥",
+                  "alt": "a jacket"
+                }
+              },
+              "example": "I carry an umbrella on rainy days."
+            },
+            {
+              "unit_id": "M3",
+              "input": "choice",
+              "prompt": "Which picture shows 'windy'?",
+              "options": [
+                "an umbrella",
+                "boots",
+                "a windy day"
+              ],
+              "answer": "a windy day",
+              "explanation": "This is a windy day.",
+              "option_feedback": {
+                "an umbrella": "That picture shows an umbrella.",
+                "boots": "That picture shows boots."
+              },
+              "picture_options": true,
+              "option_media": {
+                "an umbrella": {
+                  "image": "/assets/img/vocab/umbrella.jpg",
+                  "emoji": "☂️",
+                  "alt": "an umbrella"
+                },
+                "boots": {
+                  "image": "/assets/img/vocab/boots.jpg",
+                  "emoji": "🥾",
+                  "alt": "boots"
+                },
+                "a windy day": {
+                  "image": "/assets/img/vocab/windy.jpg",
+                  "emoji": "💨",
+                  "alt": "a windy day"
+                }
+              },
+              "example": "My kite flies on windy days."
+            },
+            {
+              "unit_id": "M4",
+              "input": "choice",
+              "prompt": "Which picture shows 'cold'?",
+              "options": [
+                "a cold day",
+                "a hat",
+                "a sunny day"
+              ],
+              "answer": "a cold day",
+              "explanation": "This is a cold day.",
+              "option_feedback": {
+                "a hat": "That picture shows a hat.",
+                "a sunny day": "That picture shows a sunny day."
+              },
+              "picture_options": true,
+              "option_media": {
+                "a cold day": {
+                  "image": "/assets/img/vocab/cold.jpg",
+                  "emoji": "🥶",
+                  "alt": "a cold day"
+                },
+                "a hat": {
+                  "image": "/assets/img/vocab/hat.jpg",
+                  "emoji": "🧢",
+                  "alt": "a hat"
+                },
+                "a sunny day": {
+                  "image": "/assets/img/vocab/sunny.jpg",
+                  "emoji": "☀️",
+                  "alt": "a sunny day"
+                }
+              },
+              "example": "The cold milk is in the fridge."
+            },
+            {
+              "unit_id": "M5",
+              "input": "choice",
+              "prompt": "Which picture shows 'umbrella'?",
+              "options": [
+                "a jacket",
+                "an umbrella",
+                "a rainy day"
+              ],
+              "answer": "an umbrella",
+              "explanation": "This is an umbrella.",
+              "option_feedback": {
+                "a jacket": "That picture shows a jacket.",
+                "a rainy day": "That picture shows a rainy day."
+              },
+              "picture_options": true,
+              "option_media": {
+                "a jacket": {
+                  "image": "/assets/img/vocab/jacket.jpg",
+                  "emoji": "🧥",
+                  "alt": "a jacket"
+                },
+                "an umbrella": {
+                  "image": "/assets/img/vocab/umbrella.jpg",
+                  "emoji": "☂️",
+                  "alt": "an umbrella"
+                },
+                "a rainy day": {
+                  "image": "/assets/img/vocab/rainy.jpg",
+                  "emoji": "🌧️",
+                  "alt": "a rainy day"
+                }
+              },
+              "example": "My umbrella is red and yellow."
+            },
+            {
+              "unit_id": "M6",
+              "input": "choice",
+              "prompt": "Which picture shows 'jacket'?",
+              "options": [
+                "a jacket",
+                "a sunny day",
+                "a cold day"
+              ],
+              "answer": "a jacket",
+              "explanation": "This is a jacket.",
+              "option_feedback": {
+                "a sunny day": "That picture shows a sunny day.",
+                "a cold day": "That picture shows a cold day."
+              },
+              "picture_options": true,
+              "option_media": {
+                "a jacket": {
+                  "image": "/assets/img/vocab/jacket.jpg",
+                  "emoji": "🧥",
+                  "alt": "a jacket"
+                },
+                "a sunny day": {
+                  "image": "/assets/img/vocab/sunny.jpg",
+                  "emoji": "☀️",
+                  "alt": "a sunny day"
+                },
+                "a cold day": {
+                  "image": "/assets/img/vocab/cold.jpg",
+                  "emoji": "🥶",
+                  "alt": "a cold day"
+                }
+              },
+              "example": "My jacket has two big pockets."
+            }
+          ]
+        },
+        {
+          "activity_id": "V3",
+          "stage": "during",
+          "kind": "questions",
+          "style": "riddle",
+          "title": "Riddles",
+          "instruction": "Read the riddle. Click the word.",
+          "units": [
+            {
+              "unit_id": "R1",
+              "input": "choice",
+              "prompt": "You wear me on your head. I keep the sun off. What am I?",
+              "options": [
+                "hat",
+                "boots",
+                "jacket"
+              ],
+              "answer": "hat",
+              "explanation": "It is a hat.",
+              "option_feedback": {
+                "boots": "Boots go on your feet.",
+                "jacket": "A jacket goes on your body."
+              },
+              "example": "I wear a hat in the sun."
+            },
+            {
+              "unit_id": "R2",
+              "input": "choice",
+              "prompt": "You wear us on your feet on rainy days. What am I?",
+              "options": [
+                "hat",
+                "jacket",
+                "boots"
+              ],
+              "answer": "boots",
+              "explanation": "It is boots.",
+              "option_feedback": {
+                "hat": "A hat goes on your head.",
+                "jacket": "A jacket goes on your body."
+              },
+              "example": "I wear boots on rainy days."
+            },
+            {
+              "unit_id": "R3",
+              "input": "choice",
+              "prompt": "The sun is out. It is warm and bright. What is the weather?",
+              "options": [
+                "windy",
+                "sunny",
+                "rainy"
+              ],
+              "answer": "sunny",
+              "explanation": "It is sunny.",
+              "option_feedback": {
+                "rainy": "Rainy means water falls from the sky.",
+                "windy": "Windy means there is a lot of wind."
+              },
+              "example": "It is sunny at the park."
+            }
+          ]
+        },
+        {
+          "activity_id": "V4",
+          "stage": "task",
+          "kind": "questions",
+          "style": "word_sentence_matching",
+          "title": "Match the word to the sentence",
+          "instruction": "Click the word that fits the sentence.",
+          "units": [
+            {
+              "unit_id": "S1",
+              "input": "choice",
+              "prompt": "The sun is out. It is ____.",
+              "options": [
+                "sunny",
+                "rainy",
+                "windy"
+              ],
+              "answer": "sunny",
+              "explanation": "The sentence needs the word sunny.",
+              "option_feedback": {
+                "rainy": "Rainy means water falls from the sky.",
+                "windy": "Windy means there is a lot of wind."
+              },
+              "example": "We play outside on sunny days."
+            },
+            {
+              "unit_id": "S2",
+              "input": "choice",
+              "prompt": "Water falls from the sky. It is ____.",
+              "options": [
+                "rainy",
+                "windy",
+                "sunny"
+              ],
+              "answer": "rainy",
+              "explanation": "The sentence needs the word rainy.",
+              "option_feedback": {
+                "sunny": "Sunny means the sun is out.",
+                "windy": "Windy means there is a lot of wind."
+              },
+              "example": "It is a rainy day today."
+            },
+            {
+              "unit_id": "S3",
+              "input": "choice",
+              "prompt": "I wear it on my head. It is a ____.",
+              "options": [
+                "jacket",
+                "hat",
+                "boots"
+              ],
+              "answer": "hat",
+              "explanation": "The sentence needs the word hat.",
+              "option_feedback": {
+                "boots": "Boots go on your feet.",
+                "jacket": "A jacket goes on your body."
+              },
+              "example": "My hat is on my head."
+            },
+            {
+              "unit_id": "S4",
+              "input": "choice",
+              "prompt": "I wear it on my body when it is cold. It is a ____.",
+              "options": [
+                "jacket",
+                "hat",
+                "boots"
+              ],
+              "answer": "jacket",
+              "explanation": "The sentence needs the word jacket.",
+              "option_feedback": {
+                "hat": "A hat goes on your head.",
+                "boots": "Boots go on your feet."
+              },
+              "example": "My jacket has two big pockets."
+            }
+          ]
+        },
+        {
+          "activity_id": "V5",
+          "stage": "after",
+          "kind": "self_check",
+          "title": "How did I do?",
+          "instruction": "Tick what you can do.",
+          "items": [
+            "I can say eight weather and clothes words.",
+            "I can match words, pictures and sentences.",
+            "I can solve riddles."
+          ]
+        }
+      ],
+      "feedback": {
+        "self_check_smileys": [
+          "I can say eight weather and clothes words.",
+          "I can match words, pictures and sentences.",
+          "I can solve riddles."
+        ]
+      },
+      "product_display": {
+        "title": "My Weather and Clothes Sentences",
+        "lines": [
+          "The sun is out. It is sunny.",
+          "Water falls from the sky. It is rainy.",
+          "I wear it on my head. It is a hat.",
+          "I wear it on my body when it is cold. It is a jacket."
+        ]
+      },
+      "safety_and_inclusion_check": {
+        "age_appropriate": true,
+        "positive_tone": true,
+        "personal_data_requested": false,
+        "notes": "Everyday topics. Photos should show diverse children and no brand logos or readable personal details."
+      },
+      "references": [
+        {
+          "source": "ELCG 2025, Section 4.2",
+          "used_for": "five essential features of a task"
+        },
+        {
+          "source": "ELCG 2025, Section 2.2.2 (Vocabulary)",
+          "used_for": "words learned in context, with pictures; no out-of-context lists"
+        },
+        {
+          "source": "ELCG 2025, Section 3.5",
+          "used_for": "KS1: short, meaningful, picture-supported tasks"
+        }
+      ],
+      "review_status": "draft_for_teacher_review",
+      "content_version": "1.4",
+      "teacher_notes": [
+        "Individual work: one learner with the companion.",
+        "No free typing: answers are chosen, tapped or dragged from a word box.",
+        "Replace the emoji pictures with real photos: see web/assets/img/vocab/README.md."
+      ]
+    },
+    {
+      "item_id": "KS1-VO-P3-001",
+      "item_type": "vocabulary_exploration_task",
+      "key_stage": "KS1",
+      "grade_level": "P3",
+      "title": "Animals at the Zoo",
+      "theme": "Animals at the zoo",
+      "learning_targets": {
+        "strand": "Knowledge Strand",
+        "target_wording_from_guide": "to explore, express and apply ideas",
+        "objectives_paraphrased": [
+          "Understand eight zoo animal words with pictures, meanings and examples",
+          "Match words and meanings, and choose a correct sentence",
+          "Use words from a word box to finish sentences"
+        ]
+      },
+      "task_features": {
+        "purpose": "Pupils learn eight zoo animal words with a picture, a simple meaning and two examples, so they can describe animals clearly (exploring, expressing and applying ideas).",
+        "context": "The class is going on a trip to the zoo. Before the trip you learn the names of the animals you will see and what they are like.",
+        "mode_of_thinking_and_doing": "Thinking: use meanings and clues to decide which word or sentence is right. Doing: click to match, solve riddles and drag words from the word box into sentences.",
+        "process": [
+          {
+            "step": 1,
+            "stage": "before",
+            "student_action": "Read the animal words, four at a time. Look at each picture, meaning and the two examples.",
+            "knowledge_and_skills_used": "Using pictures and definitions; reading example sentences"
+          },
+          {
+            "step": 2,
+            "stage": "during",
+            "student_action": "Match four words to their meanings by clicking.",
+            "knowledge_and_skills_used": "Reading definitions; matching words and meanings"
+          },
+          {
+            "step": 3,
+            "stage": "during",
+            "student_action": "Solve three riddles by clicking the animal.",
+            "knowledge_and_skills_used": "Using several clues to decide"
+          },
+          {
+            "step": 4,
+            "stage": "during",
+            "student_action": "Choose the correct sentence for three animals.",
+            "knowledge_and_skills_used": "Judging whether a sentence is true"
+          },
+          {
+            "step": 5,
+            "stage": "task",
+            "student_action": "Drag words from the word box into three zoo sentences.",
+            "knowledge_and_skills_used": "Using a word in a sentence; reading for meaning"
+          },
+          {
+            "step": 6,
+            "stage": "after",
+            "student_action": "Look at your finished sentences, read them aloud and tick the self-check.",
+            "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+          }
+        ],
+        "product": "Three finished zoo sentences made with words from the word box."
+      },
+      "language_focus": {
+        "vocabulary": [
+          "elephant",
+          "giraffe",
+          "monkey",
+          "tiger",
+          "panda",
+          "penguin",
+          "zebra",
+          "parrot"
+        ],
+        "note": "Words are met with a picture and a sentence first, then practised and used."
+      },
+      "activities": [
+        {
+          "activity_id": "V1",
+          "stage": "before",
+          "kind": "read",
+          "title": "Meet the animals",
+          "instruction": "Look at the pictures. Read the meanings and examples.",
+          "display": {
+            "type": "word_cards",
+            "per_page": 4,
+            "words": [
+              {
+                "word_id": "W1",
+                "word": "elephant",
+                "part_of_speech": "noun",
+                "definition": "a very big grey animal with a long trunk",
+                "example_sentences": [
+                  "The elephant drinks water with its trunk.",
+                  "We saw an elephant at the zoo."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/elephant.jpg",
+                  "emoji": "🐘",
+                  "alt": "an elephant"
+                }
+              },
+              {
+                "word_id": "W2",
+                "word": "giraffe",
+                "part_of_speech": "noun",
+                "definition": "a tall animal with a very long neck",
+                "example_sentences": [
+                  "The giraffe eats leaves from tall trees.",
+                  "A giraffe can run very fast."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/giraffe.jpg",
+                  "emoji": "🦒",
+                  "alt": "a giraffe"
+                }
+              },
+              {
+                "word_id": "W3",
+                "word": "monkey",
+                "part_of_speech": "noun",
+                "definition": "a clever animal that climbs trees and eats bananas",
+                "example_sentences": [
+                  "The monkey climbs the tree quickly.",
+                  "A monkey ate a banana at the zoo."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/monkey.jpg",
+                  "emoji": "🐵",
+                  "alt": "a monkey"
+                }
+              },
+              {
+                "word_id": "W4",
+                "word": "tiger",
+                "part_of_speech": "noun",
+                "definition": "a big wild cat with orange fur and black stripes",
+                "example_sentences": [
+                  "The tiger sleeps in the shade.",
+                  "A tiger has sharp teeth and strong legs."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/tiger.jpg",
+                  "emoji": "🐯",
+                  "alt": "a tiger"
+                }
+              },
+              {
+                "word_id": "W5",
+                "word": "panda",
+                "part_of_speech": "noun",
+                "definition": "a black and white bear that eats bamboo",
+                "example_sentences": [
+                  "The panda eats bamboo all day.",
+                  "A baby panda is small and soft."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/panda.jpg",
+                  "emoji": "🐼",
+                  "alt": "a panda"
+                }
+              },
+              {
+                "word_id": "W6",
+                "word": "penguin",
+                "part_of_speech": "noun",
+                "definition": "a black and white bird that swims but cannot fly",
+                "example_sentences": [
+                  "The penguin swims in the cold water.",
+                  "A penguin walks with small steps."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/penguin.jpg",
+                  "emoji": "🐧",
+                  "alt": "a penguin"
+                }
+              },
+              {
+                "word_id": "W7",
+                "word": "zebra",
+                "part_of_speech": "noun",
+                "definition": "a wild horse with black and white stripes",
+                "example_sentences": [
+                  "The zebra runs across the grass.",
+                  "A zebra has stripes on its body."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/zebra.jpg",
+                  "emoji": "🦓",
+                  "alt": "a zebra"
+                }
+              },
+              {
+                "word_id": "W8",
+                "word": "parrot",
+                "part_of_speech": "noun",
+                "definition": "a colourful bird that can copy words",
+                "example_sentences": [
+                  "The parrot says hello to us.",
+                  "A parrot has bright red and blue feathers."
+                ],
+                "picture": {
+                  "image": "/assets/img/vocab/parrot.jpg",
+                  "emoji": "🦜",
+                  "alt": "a parrot"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "activity_id": "V2",
+          "stage": "during",
+          "kind": "questions",
+          "style": "matching",
+          "title": "Match the word and its meaning",
+          "instruction": "Click the right meaning.",
+          "units": [
+            {
+              "unit_id": "M1",
+              "input": "choice",
+              "prompt": "What does 'monkey' mean?",
+              "options": [
+                "a clever animal that climbs trees and eats bananas",
+                "a tall animal with a very long neck",
+                "a black and white bear that eats bamboo"
+              ],
+              "answer": "a clever animal that climbs trees and eats bananas",
+              "explanation": "A monkey is a clever animal that climbs trees and eats bananas.",
+              "option_feedback": {
+                "a tall animal with a very long neck": "That meaning is for 'a giraffe': a tall animal with a very long neck.",
+                "a black and white bear that eats bamboo": "That meaning is for 'a panda': a black and white bear that eats bamboo."
+              },
+              "example": "A monkey ate a banana at the zoo."
+            },
+            {
+              "unit_id": "M2",
+              "input": "choice",
+              "prompt": "What does 'tiger' mean?",
+              "options": [
+                "a wild horse with black and white stripes",
+                "a black and white bird that swims but cannot fly",
+                "a big wild cat with orange fur and black stripes"
+              ],
+              "answer": "a big wild cat with orange fur and black stripes",
+              "explanation": "A tiger is a big wild cat with orange fur and black stripes.",
+              "option_feedback": {
+                "a wild horse with black and white stripes": "That meaning is for 'a zebra': a wild horse with black and white stripes.",
+                "a black and white bird that swims but cannot fly": "That meaning is for 'a penguin': a black and white bird that swims but cannot fly."
+              },
+              "example": "A tiger has sharp teeth and strong legs."
+            },
+            {
+              "unit_id": "M3",
+              "input": "choice",
+              "prompt": "What does 'zebra' mean?",
+              "options": [
+                "a colourful bird that can copy words",
+                "a wild horse with black and white stripes",
+                "a very big grey animal with a long trunk"
+              ],
+              "answer": "a wild horse with black and white stripes",
+              "explanation": "A zebra is a wild horse with black and white stripes.",
+              "option_feedback": {
+                "a very big grey animal with a long trunk": "That meaning is for 'a elephant': a very big grey animal with a long trunk.",
+                "a colourful bird that can copy words": "That meaning is for 'a parrot': a colourful bird that can copy words."
+              },
+              "example": "A zebra has stripes on its body."
+            },
+            {
+              "unit_id": "M4",
+              "input": "choice",
+              "prompt": "What does 'parrot' mean?",
+              "options": [
+                "a colourful bird that can copy words",
+                "a clever animal that climbs trees and eats bananas",
+                "a big wild cat with orange fur and black stripes"
+              ],
+              "answer": "a colourful bird that can copy words",
+              "explanation": "A parrot is a colourful bird that can copy words.",
+              "option_feedback": {
+                "a clever animal that climbs trees and eats bananas": "That meaning is for 'a monkey': a clever animal that climbs trees and eats bananas.",
+                "a big wild cat with orange fur and black stripes": "That meaning is for 'a tiger': a big wild cat with orange fur and black stripes."
+              },
+              "example": "A parrot has bright red and blue feathers."
+            }
+          ]
+        },
+        {
+          "activity_id": "V3",
+          "stage": "during",
+          "kind": "questions",
+          "style": "riddle",
+          "title": "Riddles",
+          "instruction": "Read the riddle. Click the animal.",
+          "units": [
+            {
+              "unit_id": "R1",
+              "input": "choice",
+              "prompt": "I am a very big grey animal. I have a long trunk. What am I?",
+              "options": [
+                "elephant",
+                "giraffe",
+                "panda",
+                "tiger"
+              ],
+              "answer": "elephant",
+              "explanation": "A elephant is a very big grey animal with a long trunk.",
+              "option_feedback": {
+                "giraffe": "A giraffe has a long neck, not a trunk.",
+                "panda": "A panda is black and white, not grey.",
+                "tiger": "A tiger is orange, not grey."
+              },
+              "example": "The elephant drinks water with its trunk."
+            },
+            {
+              "unit_id": "R2",
+              "input": "choice",
+              "prompt": "I am black and white. I eat bamboo. What am I?",
+              "options": [
+                "penguin",
+                "zebra",
+                "tiger",
+                "panda"
+              ],
+              "answer": "panda",
+              "explanation": "A panda is a black and white bear that eats bamboo.",
+              "option_feedback": {
+                "penguin": "A penguin is a bird. It does not eat bamboo.",
+                "zebra": "A zebra eats grass, not bamboo.",
+                "tiger": "A tiger is orange, not black and white."
+              },
+              "example": "A baby panda is small and soft."
+            },
+            {
+              "unit_id": "R3",
+              "input": "choice",
+              "prompt": "I am a bird. I cannot fly, but I can swim. What am I?",
+              "options": [
+                "monkey",
+                "zebra",
+                "penguin",
+                "parrot"
+              ],
+              "answer": "penguin",
+              "explanation": "A penguin is a black and white bird that swims but cannot fly.",
+              "option_feedback": {
+                "parrot": "A parrot is a bird, but it can fly.",
+                "monkey": "A monkey is not a bird.",
+                "zebra": "A zebra is not a bird."
+              },
+              "example": "A penguin walks with small steps."
+            }
+          ]
+        },
+        {
+          "activity_id": "V4",
+          "stage": "during",
+          "kind": "questions",
+          "style": "correct_sentence",
+          "title": "Choose the correct sentence",
+          "instruction": "Click the sentence that is correct.",
+          "units": [
+            {
+              "unit_id": "C1",
+              "input": "choice",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "An elephant has a long trunk.",
+                "An elephant has two wings.",
+                "An elephant lives in a small box."
+              ],
+              "answer": "An elephant has a long trunk.",
+              "explanation": "This sentence tells us a true fact about the animal.",
+              "option_feedback": {
+                "An elephant has two wings.": "An elephant does not have wings. It cannot fly.",
+                "An elephant lives in a small box.": "An elephant is very big. It cannot live in a small box."
+              },
+              "example": "The elephant drinks water with its trunk."
+            },
+            {
+              "unit_id": "C2",
+              "input": "choice",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "A giraffe can swim under the sea.",
+                "A giraffe is smaller than a cat.",
+                "A giraffe has a very long neck."
+              ],
+              "answer": "A giraffe has a very long neck.",
+              "explanation": "This sentence tells us a true fact about the animal.",
+              "option_feedback": {
+                "A giraffe can swim under the sea.": "A giraffe lives on land. It does not swim under the sea.",
+                "A giraffe is smaller than a cat.": "A giraffe is very tall. It is much bigger than a cat."
+              },
+              "example": "The giraffe eats leaves from tall trees."
+            },
+            {
+              "unit_id": "C3",
+              "input": "choice",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "A penguin lives in a hot desert.",
+                "A penguin is a bird that cannot fly.",
+                "A penguin is a fish that can fly."
+              ],
+              "answer": "A penguin is a bird that cannot fly.",
+              "explanation": "This sentence tells us a true fact about the animal.",
+              "option_feedback": {
+                "A penguin is a fish that can fly.": "A penguin is a bird, not a fish, and it cannot fly.",
+                "A penguin lives in a hot desert.": "A penguin likes cold places, not a hot desert."
+              },
+              "example": "A penguin walks with small steps."
+            }
+          ]
+        },
+        {
+          "activity_id": "V5",
+          "stage": "task",
+          "kind": "questions",
+          "style": "word_box",
+          "title": "Finish the zoo sentences",
+          "instruction": "Drag a word from the word box into each box. You can also click a word.",
+          "units": [
+            {
+              "unit_id": "F1",
+              "input": "fill_blanks",
+              "prompt": "The ____ is a black and white animal that eats bamboo.",
+              "answer": [
+                "panda"
+              ],
+              "word_box": [
+                "panda",
+                "penguin",
+                "zebra",
+                "tiger"
+              ],
+              "blank_feedback": {
+                "penguin": "A penguin is black and white, but it eats fish, not bamboo.",
+                "zebra": "A zebra is black and white, but it eats grass, not bamboo.",
+                "tiger": "A tiger is orange with black stripes."
+              },
+              "explanation": "A panda is a black and white bear that eats bamboo.",
+              "example": "The panda eats bamboo all day."
+            },
+            {
+              "unit_id": "F2",
+              "input": "fill_blanks",
+              "prompt": "A ____ has a very long neck and eats leaves from tall trees.",
+              "answer": [
+                "giraffe"
+              ],
+              "word_box": [
+                "giraffe",
+                "elephant",
+                "monkey",
+                "parrot"
+              ],
+              "blank_feedback": {
+                "elephant": "An elephant has a long trunk, not a long neck.",
+                "monkey": "A monkey has a short neck.",
+                "parrot": "A parrot is a bird with a short neck."
+              },
+              "explanation": "A giraffe is a tall animal with a very long neck.",
+              "example": "A giraffe can run very fast."
+            },
+            {
+              "unit_id": "F3",
+              "input": "fill_blanks",
+              "prompt": "The ____ swims in cold water. The ____ can say words.",
+              "answer": [
+                "penguin",
+                "parrot"
+              ],
+              "word_box": [
+                "penguin",
+                "parrot",
+                "zebra",
+                "monkey"
+              ],
+              "blank_feedback": {
+                "zebra": "A zebra runs on land. It does not swim or say words.",
+                "monkey": "A monkey climbs trees. It cannot say words."
+              },
+              "explanation": "A penguin swims in cold water. A parrot can copy words.",
+              "example": "The parrot says hello to us."
+            }
+          ]
+        },
+        {
+          "activity_id": "V6",
+          "stage": "after",
+          "kind": "self_check",
+          "title": "How did I do?",
+          "instruction": "Tick what you can do.",
+          "items": [
+            "I can say what eight zoo animals are.",
+            "I can choose the correct sentence.",
+            "I can use words from a word box."
+          ]
+        }
+      ],
+      "feedback": {
+        "self_check_smileys": [
+          "I can say what eight zoo animals are.",
+          "I can choose the correct sentence.",
+          "I can use words from a word box."
+        ]
+      },
+      "product_display": {
+        "title": "My Zoo Sentences",
+        "lines": [
+          "The panda is a black and white animal that eats bamboo.",
+          "A giraffe has a very long neck and eats leaves from tall trees.",
+          "The penguin swims in cold water. The parrot can say words."
+        ]
+      },
+      "safety_and_inclusion_check": {
+        "age_appropriate": true,
+        "positive_tone": true,
+        "personal_data_requested": false,
+        "notes": "Everyday topics. Photos should show diverse children and no brand logos or readable personal details."
+      },
+      "references": [
+        {
+          "source": "ELCG 2025, Section 4.2",
+          "used_for": "five essential features of a task"
+        },
+        {
+          "source": "ELCG 2025, Section 2.2.2 (Vocabulary)",
+          "used_for": "words learned in context, with pictures; no out-of-context lists"
+        },
+        {
+          "source": "ELCG 2025, Section 3.5",
+          "used_for": "KS1: short, meaningful, picture-supported tasks"
+        }
+      ],
+      "review_status": "draft_for_teacher_review",
+      "content_version": "1.4",
+      "teacher_notes": [
+        "Individual work: one learner with the companion.",
+        "No free typing: answers are chosen, tapped or dragged from a word box.",
+        "Replace the emoji pictures with real photos: see web/assets/img/vocab/README.md."
+      ]
+    },
+    {
+      "item_id": "KS1-RC-P3-001",
+      "item_type": "reading_comprehension_task",
+      "key_stage": "KS1",
+      "grade_level": "P3",
+      "module": "Me, My Family and Friends",
+      "unit": "Making Friends",
+      "title": "Mia's Rainy Day",
+      "learning_targets": {
+        "strand": "Knowledge Strand",
+        "target_wording_from_guide": "to provide or find out, interpret and use information",
+        "objectives_paraphrased": [
+          "Find specific information in a short story using picture and context clues",
+          "Put events in the right order and work out how a character feels and why",
+          "Use information from the story to make a story map"
+        ]
+      },
+      "task_features": {
+        "purpose": "Pupils read a short story to find out what Mia does on a rainy day, then use the information to make a story map (finding out, interpreting and using information).",
+        "context": "Rainy days are common in Hong Kong. You walk to school in the rain and may see a small animal that needs help. A story map helps you remember what happens and how a character feels.",
+        "mode_of_thinking_and_doing": "Thinking: predict from the title and pictures, find facts, order events, work out a feeling and its reason. Doing: answer questions and build the story map.",
+        "process": [
+          {
+            "step": 1,
+            "stage": "before",
+            "student_action": "Look at the title and the pictures. Think about what the story is about.",
+            "knowledge_and_skills_used": "Predicting from pictures; using experience of rainy days; vocabulary: rainy, umbrella, towel"
+          },
+          {
+            "step": 2,
+            "stage": "before",
+            "student_action": "Read the story and the word help.",
+            "knowledge_and_skills_used": "Reading short sentences; picture and context clues for new words"
+          },
+          {
+            "step": 3,
+            "stage": "during",
+            "student_action": "Answer two questions: a colour question and a true or false question. The story stays on the screen.",
+            "knowledge_and_skills_used": "Finding specific information; checking a detail"
+          },
+          {
+            "step": 4,
+            "stage": "task",
+            "student_action": "Make a story map: put three events in order, then tap words into the boxes to say how Mia feels and why.",
+            "knowledge_and_skills_used": "Sequencing events; inferring a feeling and its reason; using words from the text"
+          },
+          {
+            "step": 5,
+            "stage": "after",
+            "student_action": "Look at your finished story map, read it aloud and do the self-check.",
+            "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+          }
+        ],
+        "product": "A story map: three events in order, and how Mia feels and why."
+      },
+      "language_focus": {
+        "grammar_items": [
+          "Simple present tense to tell a story",
+          "Time and place words: today, on the way, under a tree"
+        ],
+        "vocabulary": [
+          "rainy",
+          "umbrella",
+          "cat",
+          "wet",
+          "cold",
+          "towel",
+          "warm",
+          "teacher"
+        ],
+        "note": "Language is met in context first (dialogue, story, picture words), then practised and used."
+      },
+      "feedback": {
+        "self_check_smileys": [
+          "I can find facts in a story.",
+          "I can put events in order.",
+          "I can say how a character feels and why."
+        ]
+      },
+      "safety_and_inclusion_check": {
+        "age_appropriate": true,
+        "positive_tone": true,
+        "personal_data_requested": false,
+        "notes": "The story models safe behaviour: Mia does not touch an unknown animal and tells a trusted adult. The ending is warm and positive."
+      },
+      "references": [
+        {
+          "source": "ELCG 2025, Section 4.2",
+          "used_for": "five essential features of a task"
+        },
+        {
+          "source": "ELCG 2025, Section 3.5",
+          "used_for": "KS1: basic reading skills, picture clues, meaningful tasks"
+        },
+        {
+          "source": "ELCG 2025, Section 3.3.5",
+          "used_for": "values education: care and responsibility through a short story"
+        }
+      ],
+      "review_status": "draft_for_teacher_review",
+      "content_version": "1.3",
+      "activities": [
+        {
+          "activity_id": "C1",
+          "stage": "before",
+          "kind": "read",
+          "title": "Read the story",
+          "instruction": "Look at the pictures. Read the story. Point to each sentence as you read.",
+          "display": {
+            "type": "passage",
+            "title": "Mia's Rainy Day",
+            "text": "Today is Monday. It is a rainy day. Mia takes her yellow umbrella to school. On the way, she sees a small cat under a tree. The cat is wet and cold. Mia does not touch the cat. She tells her teacher. Mr Lee from the animal centre comes with a big dry towel. He takes the cat to a warm room. Mia feels happy. She tells her mum, 'I helped a cat today!'",
+            "vocabulary_support": [
+              {
+                "word": "umbrella",
+                "meaning": "something we hold over our head when it rains"
+              },
+              {
+                "word": "wet",
+                "meaning": "covered with water"
+              },
+              {
+                "word": "towel",
+                "meaning": "a soft cloth that dries us"
+              },
+              {
+                "word": "warm",
+                "meaning": "a little hot, not cold"
+              }
+            ],
+            "pictures": [
+              {
+                "emoji": "👧☂️🌧️",
+                "alt": "Mia walks to school in the rain with a yellow umbrella"
+              },
+              {
+                "emoji": "🐱🌳💧",
+                "alt": "A small wet cat sits under a tree"
+              },
+              {
+                "emoji": "🧑🧻🐱",
+                "alt": "Mr Lee wraps the cat in a big dry towel"
+              }
+            ]
+          }
+        },
+        {
+          "activity_id": "C2",
+          "stage": "during",
+          "kind": "questions",
+          "title": "Answer the questions",
+          "instruction": "Look at the story. Then answer.",
+          "reference": "C1",
+          "units": [
+            {
+              "unit_id": "Q1",
+              "input": "choice",
+              "prompt": "What colour is Mia's umbrella?",
+              "options": [
+                "red",
+                "yellow",
+                "blue"
+              ],
+              "answer": "yellow",
+              "explanation": "The story says: 'Mia takes her yellow umbrella to school.'",
+              "option_feedback": {
+                "red": "The story says yellow, not red.",
+                "blue": "The story says yellow, not blue."
+              },
+              "example": "Look for the colour word next to 'umbrella'."
+            },
+            {
+              "unit_id": "Q2",
+              "input": "choice",
+              "prompt": "True or false? Mia touches the cat.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": "False",
+              "explanation": "The story says: 'Mia does not touch the cat.' She tells her teacher.",
+              "option_feedback": {
+                "True": "The story says Mia does not touch the cat. She tells her teacher instead."
+              },
+              "example": "'Mia does not touch the cat' means she keeps her hands away."
+            }
+          ]
+        },
+        {
+          "activity_id": "C3",
+          "stage": "task",
+          "kind": "questions",
+          "title": "Make a story map",
+          "instruction": "Use the story to build your story map. The story stays on the screen.",
+          "reference": "C1",
+          "units": [
+            {
+              "unit_id": "Q3",
+              "input": "order_items",
+              "prompt": "Put the events in order. Tap them from first to last.",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "Mr Lee takes the cat to a warm room."
+                },
+                {
+                  "label": "B",
+                  "text": "Mia sees a cat under a tree."
+                },
+                {
+                  "label": "C",
+                  "text": "Mia tells her teacher."
+                }
+              ],
+              "answer_order": [
+                "B",
+                "C",
+                "A"
+              ],
+              "explanation": "First Mia sees the cat. Then she tells her teacher. Last, Mr Lee takes the cat to a warm room.",
+              "example": "Words like 'then' and 'last' show the order."
+            },
+            {
+              "unit_id": "Q4",
+              "input": "fill_blanks",
+              "prompt": "Finish the sentence: Mia feels ____ because she ____ the cat.",
+              "answer": [
+                "happy",
+                "helped"
+              ],
+              "word_box": [
+                "happy",
+                "sad",
+                "helped",
+                "touched"
+              ],
+              "blank_feedback": {
+                "sad": "Mia is not sad. The story says: 'Mia feels happy.'",
+                "touched": "Mia does not touch the cat. She tells her teacher."
+              },
+              "explanation": "Mia feels happy because she helped the cat. The cat is safe now.",
+              "example": "I feel happy because I helped my friend."
+            }
+          ]
+        },
+        {
+          "activity_id": "C4",
+          "stage": "after",
+          "kind": "self_check",
+          "title": "How did I do?",
+          "instruction": "Tick what you can do.",
+          "items": [
+            "I can find facts in a story.",
+            "I can put events in order.",
+            "I can say how a character feels and why."
+          ]
+        }
+      ],
+      "product_display": {
+        "title": "Mia's Story Map",
+        "lines": [
+          "1. Mia sees a small cat under a tree.",
+          "2. Mia tells her teacher.",
+          "3. Mr Lee takes the cat to a warm room.",
+          "Mia feels happy because she helped the cat."
+        ]
+      },
+      "teacher_notes": [
+        "Individual work: one learner with the companion.",
+        "No free typing: answers are chosen or tapped (P1-P3).",
+        "Reference material stays visible beside the questions that need it.",
+        "Feedback is composed by grade (P1 very short; P2 short + one example; P3 clear + example)."
+      ]
+    },
+    {
+      "item_id": "KS1-RP-P2-001",
+      "item_type": "role_play_scenario",
+      "key_stage": "KS1",
+      "grade_level": "P2",
+      "module": "Me, My Family and Friends",
+      "unit": "Making Friends",
+      "title": "At the School Tuck Shop",
+      "learning_targets": {
+        "strand": "Interpersonal Strand",
+        "target_wording_from_guide": "to get things done",
+        "objectives_paraphrased": [
+          "Ask politely for a snack with 'Can I have ..., please?'",
+          "Respond to a price and say thank you using short, polite phrases",
+          "Read prices in dollars (numbers 1 to 10)"
+        ]
+      },
+      "task_features": {
+        "purpose": "Pupils use polite English to buy a snack at the school tuck shop, so they can get what they need and be kind to others (getting things done and keeping good relationships).",
+        "context": "It is recess. You want to buy a snack at the school tuck shop. Mrs Chan, the tuck shop helper, serves you. In the role play you choose to be Amy or Ken, and the companion plays the other roles.",
+        "mode_of_thinking_and_doing": "Thinking: read the menu, choose the right polite words for each turn. Doing: act out the role play by tapping what to say.",
+        "process": [
+          {
+            "step": 1,
+            "stage": "before",
+            "student_action": "Look at the picture menu and the key phrases. Say the snack words and prices aloud.",
+            "knowledge_and_skills_used": "Vocabulary; numbers 1 to 10; pronunciation"
+          },
+          {
+            "step": 2,
+            "stage": "during",
+            "student_action": "Check two prices on the menu. The menu stays on the screen.",
+            "knowledge_and_skills_used": "Reading numbers; finding information on a menu"
+          },
+          {
+            "step": 3,
+            "stage": "task",
+            "student_action": "Choose to be Amy or Ken and act out the tuck shop role play. On your turns, tap the right polite words. The menu and key phrases stay on the screen.",
+            "knowledge_and_skills_used": "Role-taking; polite language; listening to the other roles"
+          },
+          {
+            "step": 4,
+            "stage": "after",
+            "student_action": "Look at your finished conversation, read your lines aloud and do the self-check.",
+            "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+          }
+        ],
+        "product": "A completed tuck shop conversation in which you ask politely, thank Mrs Chan and say goodbye."
+      },
+      "language_focus": {
+        "grammar_items": [
+          "Polite requests: Can I have ..., please?",
+          "Statements about price: It is ... dollars.",
+          "Short polite responses: Thank you. / You're welcome."
+        ],
+        "vocabulary": [
+          "apple",
+          "banana",
+          "milk",
+          "bread",
+          "dollars"
+        ],
+        "note": "Language is met in context first (dialogue, story, picture words), then practised and used."
+      },
+      "feedback": {
+        "self_check_smileys": [
+          "I can ask for a snack politely.",
+          "I can read the prices on a menu.",
+          "I can say thank you and goodbye."
+        ]
+      },
+      "safety_and_inclusion_check": {
+        "age_appropriate": true,
+        "positive_tone": true,
+        "personal_data_requested": false,
+        "notes": "Uses play money in the story only; no real money or personal details. Roles can be chosen by any pupil."
+      },
+      "references": [
+        {
+          "source": "ELCG 2025, Section 4.2",
+          "used_for": "five essential features of a task"
+        },
+        {
+          "source": "ELCG 2025, Section 3.5",
+          "used_for": "KS1: role plays, games and songs to motivate students"
+        },
+        {
+          "source": "ELE KLACG 2017, Example 15 (formulaic expressions for role play)",
+          "used_for": "practising short polite expressions through role play (adapted for P2)"
+        }
+      ],
+      "review_status": "draft_for_teacher_review",
+      "content_version": "1.3",
+      "activities": [
+        {
+          "activity_id": "D1",
+          "stage": "before",
+          "kind": "read",
+          "title": "Menu and key words",
+          "instruction": "Look at the menu. Say the words and prices. Read the key phrases.",
+          "display": {
+            "type": "menu_and_language",
+            "menu": [
+              {
+                "item": "apple",
+                "article": "an",
+                "price_dollars": 5,
+                "emoji": "🍎"
+              },
+              {
+                "item": "banana",
+                "article": "a",
+                "price_dollars": 4,
+                "emoji": "🍌"
+              },
+              {
+                "item": "milk",
+                "article": "",
+                "price_dollars": 6,
+                "emoji": "🥛"
+              },
+              {
+                "item": "bread",
+                "article": "",
+                "price_dollars": 8,
+                "emoji": "🍞"
+              }
+            ],
+            "key_language_points": [
+              {
+                "pattern": "Can I have ..., please?",
+                "meaning": "a polite way to ask for something",
+                "example": "Can I have a banana, please?"
+              },
+              {
+                "pattern": "Here you are.",
+                "meaning": "said when giving something to someone",
+                "example": "Here you are."
+              },
+              {
+                "pattern": "It is ... dollars.",
+                "meaning": "tells the price",
+                "example": "It is five dollars."
+              },
+              {
+                "pattern": "Thank you. / You're welcome.",
+                "meaning": "a polite thanks and reply",
+                "example": "Thank you! / You're welcome."
+              }
+            ]
+          }
+        },
+        {
+          "activity_id": "D2",
+          "stage": "during",
+          "kind": "questions",
+          "title": "Check the prices",
+          "instruction": "Look at the menu. Then choose the right price.",
+          "reference": "D1",
+          "units": [
+            {
+              "unit_id": "O1",
+              "input": "choice",
+              "prompt": "How much is an apple?",
+              "options": [
+                "4",
+                "5",
+                "6"
+              ],
+              "answer": "5",
+              "explanation": "An apple is five dollars.",
+              "option_feedback": {
+                "4": "Four dollars is a banana.",
+                "6": "Six dollars is milk."
+              },
+              "example": "Bread is eight dollars."
+            },
+            {
+              "unit_id": "O2",
+              "input": "choice",
+              "prompt": "How much is milk?",
+              "options": [
+                "5",
+                "6",
+                "8"
+              ],
+              "answer": "6",
+              "explanation": "Milk is six dollars.",
+              "option_feedback": {
+                "5": "Five dollars is an apple.",
+                "8": "Eight dollars is bread."
+              },
+              "example": "A banana is four dollars."
+            }
+          ]
+        },
+        {
+          "activity_id": "D3",
+          "stage": "task",
+          "kind": "role_play",
+          "title": "Role play: At the school tuck shop",
+          "instruction": "Choose Amy or Ken. The companion plays the other roles. On your turns, tap the right words.",
+          "reference": "D1",
+          "roles": [
+            {
+              "role_id": "H",
+              "name": "Mrs Chan",
+              "description": "tuck shop helper",
+              "learner_role": false
+            },
+            {
+              "role_id": "A",
+              "name": "Amy",
+              "description": "student who buys first",
+              "learner_role": true
+            },
+            {
+              "role_id": "B",
+              "name": "Ken",
+              "description": "student who buys second",
+              "learner_role": true
+            }
+          ],
+          "script": [
+            {
+              "turn": 1,
+              "role": "H",
+              "line": "Hello! What would you like?",
+              "function": "offering help"
+            },
+            {
+              "turn": 2,
+              "role": "A",
+              "line": "Hello! Can I have an apple, please?",
+              "function": "making a polite request",
+              "unit_id": "T2"
+            },
+            {
+              "turn": 3,
+              "role": "H",
+              "line": "Yes. Here you are. It is five dollars.",
+              "function": "giving and stating the price"
+            },
+            {
+              "turn": 4,
+              "role": "A",
+              "line": "Here you are. Thank you!",
+              "function": "paying and thanking",
+              "unit_id": "T4"
+            },
+            {
+              "turn": 5,
+              "role": "H",
+              "line": "You're welcome. (to Ken) What would you like?",
+              "function": "responding politely and serving the next person"
+            },
+            {
+              "turn": 6,
+              "role": "B",
+              "line": "Can I have milk, please?",
+              "function": "making a polite request",
+              "unit_id": "T6"
+            },
+            {
+              "turn": 7,
+              "role": "H",
+              "line": "Yes. Here you are. It is six dollars.",
+              "function": "giving and stating the price"
+            },
+            {
+              "turn": 8,
+              "role": "B",
+              "line": "Here you are. Thank you!",
+              "function": "paying and thanking",
+              "unit_id": "T8"
+            },
+            {
+              "turn": 9,
+              "role": "H",
+              "line": "You're welcome. Have a nice day!",
+              "function": "closing politely"
+            },
+            {
+              "turn": 10,
+              "role": "A and B",
+              "line": "Thank you! Bye!",
+              "function": "saying goodbye",
+              "unit_id": "T10"
+            }
+          ],
+          "units": [
+            {
+              "unit_id": "T2",
+              "input": "choice",
+              "prompt": "What do you say?",
+              "options": [
+                "An apple, please.",
+                "I want apple.",
+                "Can I have an apple, please?"
+              ],
+              "answer": "Can I have an apple, please?",
+              "explanation": "Use the full polite question.",
+              "option_feedback": {
+                "An apple, please.": "That is too short. Use a full question.",
+                "I want apple.": "That is not polite."
+              },
+              "example": "Can I have a banana, please?"
+            },
+            {
+              "unit_id": "T4",
+              "input": "choice",
+              "prompt": "What do you say?",
+              "options": [
+                "Give me the apple.",
+                "Here you are. Thank you!",
+                "Thank you!"
+              ],
+              "answer": "Here you are. Thank you!",
+              "explanation": "Give the money, then say thank you.",
+              "option_feedback": {
+                "Thank you!": "You also need to give the money.",
+                "Give me the apple.": "That is not polite."
+              },
+              "example": "Here you are. Thank you, Mrs Chan!"
+            },
+            {
+              "unit_id": "T6",
+              "input": "choice",
+              "prompt": "What do you say?",
+              "options": [
+                "Can I have milk, please?",
+                "Milk, please.",
+                "I want milk."
+              ],
+              "answer": "Can I have milk, please?",
+              "explanation": "Use the full polite question.",
+              "option_feedback": {
+                "Milk, please.": "That is too short. Use a full question.",
+                "I want milk.": "That is not polite."
+              },
+              "example": "Can I have bread, please?"
+            },
+            {
+              "unit_id": "T8",
+              "input": "choice",
+              "prompt": "What do you say?",
+              "options": [
+                "Thank you!",
+                "It is six dollars.",
+                "Here you are. Thank you!"
+              ],
+              "answer": "Here you are. Thank you!",
+              "explanation": "Give the money, then say thank you.",
+              "option_feedback": {
+                "Thank you!": "You also need to give the money.",
+                "It is six dollars.": "That is what Mrs Chan says."
+              },
+              "example": "Here you are. Thank you, Mrs Chan!"
+            },
+            {
+              "unit_id": "T10",
+              "input": "choice",
+              "prompt": "What do you say?",
+              "options": [
+                "What would you like?",
+                "Thank you! Bye!",
+                "Hello!"
+              ],
+              "answer": "Thank you! Bye!",
+              "explanation": "We say thank you and goodbye at the end.",
+              "option_feedback": {
+                "Hello!": "'Hello!' is for the start.",
+                "What would you like?": "Mrs Chan asks that question."
+              },
+              "example": "Thank you! Goodbye!"
+            }
+          ]
+        },
+        {
+          "activity_id": "D4",
+          "stage": "after",
+          "kind": "self_check",
+          "title": "How did I do?",
+          "instruction": "Tick what you can do.",
+          "items": [
+            "I can ask for a snack politely.",
+            "I can read the prices on a menu.",
+            "I can say thank you and goodbye."
+          ]
+        }
+      ],
+      "product_display": {
+        "title": "My Tuck Shop Conversation",
+        "lines": [
+          "Mrs Chan: Hello! What would you like?",
+          "Amy: Hello! Can I have an apple, please?",
+          "Mrs Chan: Yes. Here you are. It is five dollars.",
+          "Amy: Here you are. Thank you!",
+          "Mrs Chan: You're welcome. (to Ken) What would you like?",
+          "Ken: Can I have milk, please?",
+          "Mrs Chan: Yes. Here you are. It is six dollars.",
+          "Ken: Here you are. Thank you!",
+          "Mrs Chan: You're welcome. Have a nice day!",
+          "Amy and Ken: Thank you! Bye!"
+        ]
+      },
+      "teacher_notes": [
+        "Individual work: one learner with the companion.",
+        "No free typing: answers are chosen or tapped (P1-P3).",
+        "Reference material stays visible beside the questions that need it.",
+        "Feedback is composed by grade (P1 very short; P2 short + one example; P3 clear + example)."
+      ]
+    }
+  ]
+}

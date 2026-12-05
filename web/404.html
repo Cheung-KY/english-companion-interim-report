@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · My English Notebook</title><link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="top" id="nav"></header>
+  <main class="page">
+    <div id="word"></div>
+    <h1>Oops! This page is not in the notebook.</h1>
+    <p>The page you asked for does not exist. It may have moved, or the address may have a small typing mistake.</p>
+    <div class="row">
+      <a class="btn" href="/">Go home</a>
+      <a class="btn quiet" href="/pages/practice/">Practice</a>
+      <a class="btn quiet" href="/pages/vocab/">Words</a>
+      <a class="btn quiet" href="/pages/search/">Ask</a>
+    </div>
+  </main>
+  <script type="module">
+    import { nav, fourLine } from "/js/ui.js";
+    nav("");
+    document.getElementById("word").append(fourLine("oops", true));
+  </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My English Notebook</title><link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="top" id="nav"></header>
+  <main class="page">
+    <section class="hero" aria-labelledby="h">
+      <div>
+        <h1 id="h">Practise, learn and look it up.</h1>
+        <p>Do short English tasks, explore new words with pictures, and find answers in your own lessons.</p>
+        <a class="btn" href="/pages/practice/">Start practising</a>
+      </div>
+      <div id="today" aria-live="polite"></div>
+    </section>
+    <div class="doors">
+      <a class="door" href="/pages/practice/"><strong>Practice</strong>Grammar, word, reading and role-play tasks</a>
+      <a class="door" href="/pages/vocab/"><strong>Words</strong>Pictures, meanings and examples</a>
+      <a class="door" href="/pages/search/"><strong>Ask</strong>Find the answer in a lesson</a>
+      <a class="door" href="/pages/library/"><strong>Library</strong>For teachers: lessons and the search index</a>
+    </div>
+  </main>
+  <script type="module">
+    import { api } from "/js/api.js";
+    import { $, el, fourLine, nav } from "/js/ui.js";
+    nav("");
+    try {
+      const { words } = await api.vocab({ grade_level: "P2" });
+      const w = words[Math.floor(Date.now() / 86400000) % words.length];  // same word all day
+      $("#today").append(el("p", { class: "muted small" }, "Today's word"), el("div", { class: "emoji", role: "img", "aria-label": w.word }, w.emoji),
+        fourLine(w.word, true), el("p", {}, w.definition));
+      $("#today .emoji").style.fontSize = "3.2rem";
+    } catch (e) { /* the page still works without the word of the day */ }
+  </script>
+</body>
+</html>

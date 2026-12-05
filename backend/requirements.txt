@@ -1,0 +1,5 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+numpy>=1.26
+sentence-transformers>=3.0   # semantic embeddings (first run downloads the model; falls back to hashing if unavailable)
+faiss-cpu>=1.8               # exact inner-product index (a NumPy fallback is used if missing)

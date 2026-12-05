@@ -1,0 +1,28 @@
+[paths]
+data_dir = "data"
+db_path = "data/app.sqlite"
+index_dir = "data/indexes"
+web_dir = "web"
+
+[chunker]
+strategy = "sentence"      # sentence | paragraph | fixed
+max_chars = 240
+overlap_sentences = 1      # sentence strategy
+overlap_chars = 50         # fixed strategy
+
+[embedder]
+backend = "auto"           # auto | sentence-transformers | hashing
+model = "sentence-transformers/all-MiniLM-L6-v2"
+hashing_dim = 512
+
+[retrieval]
+k = 5
+# Abstain when the best score is below this value. Calibrate on the dev QA set (see docs).
+min_score = 0.25           # semantic embedder (cosine)
+min_score_hashing = 0.12   # offline fallback embedder
+
+[content]
+# Static task database (Key Stage 1). Seed items are imported on start-up.
+# true  = seed items are visible to learners immediately (prototype/demo).
+# false = every item stays hidden until a teacher approves it in Library > Learning tasks.
+seed_approved = true
