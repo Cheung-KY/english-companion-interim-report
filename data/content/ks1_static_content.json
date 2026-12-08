@@ -38,30 +38,24 @@
           },
           {
             "step": 2,
-            "stage": "before",
-            "student_action": "Notice the patterns by answering two quick questions. The dialogue stays on the screen.",
-            "knowledge_and_skills_used": "Noticing grammar patterns; short answers with 'do' and 'don't'"
-          },
-          {
-            "step": 3,
             "stage": "during",
             "student_action": "Practise with six short items: choose, complete and put words in order.",
             "knowledge_and_skills_used": "Matching form to meaning; word order in questions and statements"
           },
           {
-            "step": 4,
+            "step": 3,
             "stage": "task",
             "student_action": "Read your Snack Card and answer the Snack Helper's four questions with the right short answers.",
             "knowledge_and_skills_used": "Reading a picture card; choosing between Yes/No answers; using 'do' and 'don't'"
           },
           {
-            "step": 5,
+            "step": 4,
             "stage": "task",
             "student_action": "Build four sentences for your Snack Day Card.",
             "knowledge_and_skills_used": "Word order in 'I like ...' and 'I don't like ...'; capital letters and full stops"
           },
           {
-            "step": 6,
+            "step": 5,
             "stage": "after",
             "student_action": "Look at your finished Snack Day Card, read it aloud and do the self-check.",
             "knowledge_and_skills_used": "Speaking aloud; self-assessment"
@@ -120,8 +114,8 @@
           "activity_id": "A1",
           "stage": "before",
           "kind": "read",
-          "title": "Read and say",
-          "instruction": "Read the dialogue. Say each line aloud.",
+          "title": "Read the dialogue",
+          "instruction": "Read the dialogue below.",
           "display": {
             "type": "dialogue",
             "turns": [
@@ -160,52 +154,6 @@
         },
         {
           "activity_id": "A2",
-          "stage": "before",
-          "kind": "questions",
-          "title": "What do you notice?",
-          "instruction": "Look at the dialogue. Then choose.",
-          "reference": "A1",
-          "units": [
-            {
-              "unit_id": "N1",
-              "input": "fill_blanks",
-              "prompt": "Every question in the dialogue starts with ____.",
-              "answer": [
-                "Do"
-              ],
-              "word_box": [
-                "Do",
-                "Does",
-                "Is"
-              ],
-              "blank_feedback": {
-                "Does": "'Does' is not used with 'you'.",
-                "Is": "'Is' is for questions like 'Is it a cat?'"
-              },
-              "explanation": "Each question starts with 'Do'.",
-              "example": "Do you like milk?"
-            },
-            {
-              "unit_id": "N2",
-              "input": "choice",
-              "prompt": "Which two short answers go with 'Do you like ...?'",
-              "options": [
-                "Yes, I do. / No, I don't.",
-                "Yes, I like. / No, I not.",
-                "Yes, I am. / No, I'm not."
-              ],
-              "answer": "Yes, I do. / No, I don't.",
-              "explanation": "Short answers use 'do'.",
-              "option_feedback": {
-                "Yes, I like. / No, I not.": "After Yes or No, we say 'I do' or 'I don't'.",
-                "Yes, I am. / No, I'm not.": "'I am' goes with 'Are you ...?'"
-              },
-              "example": "Do you like milk? Yes, I do."
-            }
-          ]
-        },
-        {
-          "activity_id": "A3",
           "stage": "during",
           "kind": "questions",
           "title": "Practise",
@@ -323,7 +271,7 @@
           ]
         },
         {
-          "activity_id": "A4",
+          "activity_id": "A3",
           "stage": "task",
           "kind": "questions",
           "title": "Answer the Snack Helper",
@@ -430,7 +378,7 @@
           ]
         },
         {
-          "activity_id": "A5",
+          "activity_id": "A4",
           "stage": "task",
           "kind": "questions",
           "title": "Write your Snack Day Card",
@@ -514,7 +462,7 @@
           ]
         },
         {
-          "activity_id": "A6",
+          "activity_id": "A5",
           "stage": "after",
           "kind": "self_check",
           "title": "How did I do?",

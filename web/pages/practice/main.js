@@ -114,7 +114,15 @@ function wordCard(w) {   // word + picture + sentence(s); P3 also shows a simple
 
 function renderDisplay(d) {
   let body;
-  if (d.type === "dialogue") body = el("div", { class: "dialogue" }, d.turns.map((t) => el("div", { class: "bubble" }, el("b", {}, t.speaker), t.line)));
+  // if (d.type === "dialogue") body = el("div", { class: "dialogue" }, d.turns.map((t) => el("div", { class: "bubble" }, el("b", {}, t.speaker), t.line)));
+  if (d.type === "dialogue") {
+    body = el("div", { class: "dialogue" }, d.turns.map((t, i) => {
+      // Alternate sides for a chat look (or base it on speaker if you prefer)
+      const isRight = i % 2 === 1;
+      return el("div", { class: "bubble" + (isRight ? " you" : "") }, 
+        el("b", {}, t.speaker), t.line);
+    }));
+  }
   else if (d.type === "passage") body = el("div", {},
     el("div", { class: "card" }, el("h2", {}, d.title), el("p", { class: "doctext" }, d.text)),
     el("div", { class: "pictures" }, d.pictures.map((m) => pictureFrame(m))),
@@ -126,10 +134,24 @@ function renderDisplay(d) {
 }
 
 /** Feedback for one checked question. The server writes the text (grade P1 to P3 style); **bold** marks the answer. */
-function showFeedback(box, res) {
-  set(box, el("div", { class: "feedback " + (res.correct ? "good" : "care") },
-    res.feedback.split("\n").map((line) => el("div", {}, richText(line)))));
-}
+function showFeedback(box, res, unit) {
+//   set(box, el("div", { class: "feedback " + (res.correct ? "good" : "care") },
+//     res.feedback.split("\n").map((line) => el("div", {}, richText(line)))));
+// }
+  const feedbackEl = el("div", { class: "feedback " + (res.correct ? "good" : "care") },
+      res.feedback.split("\n").map((line) => el("div", {}, richText(line))));
+
+    // Add vocab right below if available
+    if (unit && unit.vocab) {
+      const vocab = el("div", { class: "vocab-after", style: "margin-top:.6rem;padding:.5rem;background:#f8fafc;border-radius:8px" },
+        el("b", {}, "Word: "), unit.vocab.word,
+        unit.vocab.meaning && el("span", {}, " – ", unit.vocab.meaning)
+      );
+      feedbackEl.append(vocab);
+    }
+
+    set(box, feedbackEl);
+  }
 
 /** One question. `onDone(res)` runs after the server has checked the answer. */
 function unitView(unit, onDone) {
@@ -142,7 +164,7 @@ function unitView(unit, onDone) {
     try { res = await api.checkTask(task.item_id, { unit_id: unit.unit_id, response }); }
     catch (e) { locked = false; buttons?.forEach((b) => (b.disabled = false)); restore?.(); set(feedback, note("care", e.message)); return; }
     if (res.marks_possible) { score.got += res.marks_awarded; score.of += res.marks_possible; }
-    showFeedback(feedback, res);
+    showFeedback(feedback, res, unit);
     buttons?.forEach((b) => {
       if (b.dataset.v === String(response)) b.classList.add(res.correct ? "right" : "wrong");
       else if (!res.correct && b.dataset.v === String(res.answer)) b.classList.add("right");
@@ -156,12 +178,13 @@ function unitView(unit, onDone) {
       return el("button", { class: "choice" + (m ? " piccard" : ""), "data-v": o, "aria-label": m ? o : null, onclick: () => send(o, buttons) }, m ? pictureFrame(m) : o);
     });
     input = el("div", { class: "choices", role: "group", "aria-label": "Answers" }, buttons);
+
   } else if (unit.input === "order") {
     const line = el("div", { class: "answerline", "aria-label": "Your sentence" }), pool = el("div", { class: "tiles" });
     const tiles = unit.tiles.map((t) => {
       const b = el("button", { class: "tile quiet", draggable: "true" }, t);
-      b.addEventListener("click", () => { if (!locked) (b.parentNode === pool ? line : pool).append(b); });            // tap
-      b.addEventListener("dragstart", (ev) => { if (b.disabled || locked) return; dragging = b; ev.dataTransfer?.setData("text/plain", t); });   // or drag
+      b.addEventListener("click", () => { if (!locked) (b.parentNode === pool ? line : pool).append(b); });
+      b.addEventListener("dragstart", (ev) => { if (b.disabled || locked) return; dragging = b; ev.dataTransfer?.setData("text/plain", t); });
       b.addEventListener("dragend", () => { dragging = null; });
       b.addEventListener("dragover", (ev) => ev.preventDefault());
       b.addEventListener("drop", (ev) => { ev.preventDefault(); ev.stopPropagation?.(); if (!dragging || dragging === b || locked) return; (b.parentNode === line ? line : pool).insertBefore(dragging, b); dragging = null; });
@@ -172,53 +195,51 @@ function unitView(unit, onDone) {
       zone.addEventListener("dragover", (ev) => ev.preventDefault());
       zone.addEventListener("drop", (ev) => { ev.preventDefault(); if (dragging && !locked) zone.append(dragging); dragging = null; });
     }
-    const go = el("button", { onclick: () => {
-      if (!line.children.length) return;
-      tiles.forEach((b) => (b.disabled = true)); go.disabled = true;
-      send([...line.children].map((b) => b.textContent).join(" "), null, () => { tiles.forEach((b) => (b.disabled = false)); go.disabled = false; });
-    } }, "Check");
-    input = el("div", {}, line, pool, go);
-  } else if (unit.input === "order_items") {
-    const picked = [], out = el("p", { class: "muted" }, "Tap the sentences in order, from first to last.");
-    const buttons = unit.items.map((it) => el("button", { class: "choice", "data-v": it.label, onclick: (e) => {
-      if (picked.includes(it.label)) return;
-      picked.push(it.label); e.currentTarget.classList.add("picked");
-      out.textContent = "Your order: " + picked.join(" → ");
-      if (picked.length === unit.items.length) send(picked.join(","), null);
+
+    const warning = el("p", { class: "muted small", style: "margin:0.5rem 0;color:#b45309" });
+    const go = el("button", {}, "Check");
+
+    go.addEventListener("click", () => {
+      if (line.children.length !== tiles.length) {
+        set(warning, `Please drag all the words into the line first (${line.children.length} of ${tiles.length}).`);
+        return;
+      }
+      set(warning, "");
+      tiles.forEach((b) => (b.disabled = true));
+      go.disabled = true;
+      send([...line.children].map((b) => b.textContent).join(" "), null, () => {
+        tiles.forEach((b) => (b.disabled = false));
+        go.disabled = false;
+      });
+    });
+
+    input = el("div", {}, line, pool, warning, go);
+  }
+
+
+  else if (unit.input === "order_items") {
+    const picked = [], out = el("p", { class: "muted" }, "Tap the sentences in order, from first to last. Tap again to change your choice.");
+  let submitted = false;
+  const buttons = unit.items.map((it) => el("button", { class: "choice", "data-v": it.label, onclick: (e) => {
+      if (submitted) return;
+      const idx = picked.indexOf(it.label);
+      if (idx === -1) {
+        picked.push(it.label);
+        e.currentTarget.classList.add("picked");
+      } else {
+        picked.splice(idx, 1);
+        e.currentTarget.classList.remove("picked");
+      }
+      out.textContent = picked.length
+        ? "Your order: " + picked.join(" → ")
+        : "Tap the sentences in order, from first to last. Tap again to undo.";
+      if (picked.length === unit.items.length) {
+        submitted = true;
+        buttons.forEach((b) => (b.disabled = true));
+        send(picked.join(","), null);
+      }
     } }, `${it.label}. ${it.text}`));
     input = el("div", {}, el("div", { class: "choices" }, buttons), out);
-  } else if (unit.input === "fill_blanks") {
-    // One slot per blank. Pull a word out of the word box into a slot (drag), or tap it to fill the next empty slot.
-    // Tap a filled slot to put the word back. No typing.
-    const parts = unit.prompt.split("____"), slots = [], line = el("p", { class: "prompt blanks" });
-    const chips = unit.word_box.map((w) => {
-      const chip = el("button", { class: "wordchip", type: "button", draggable: "true" }, w);
-      chip.addEventListener("dragstart", (ev) => { if (chip.disabled || locked) return; dragging = chip; ev.dataTransfer?.setData("text/plain", w); });
-      chip.addEventListener("dragend", () => { dragging = null; });
-      return chip;
-    });
-    const go = el("button", { type: "button" }, "Check");
-    go.disabled = true;
-    const refresh = () => { go.disabled = slots.some((s2) => !s2.chip); };
-    const place = (slot, chip) => { if (slot.chip) slot.chip.disabled = false; slot.chip = chip; slot.btn.textContent = chip.textContent; chip.disabled = true; refresh(); };
-    parts.forEach((part, i) => {
-      line.append(part);
-      if (i < parts.length - 1) {
-        const slot = { chip: null, btn: el("button", { class: "slot", type: "button", "aria-label": `Box ${i + 1} of ${parts.length - 1}` }, "") };
-        slot.btn.addEventListener("click", () => { if (!slot.chip || locked) return; slot.chip.disabled = false; slot.chip = null; slot.btn.textContent = ""; refresh(); });
-        slot.btn.addEventListener("dragover", (ev) => ev.preventDefault());
-        slot.btn.addEventListener("drop", (ev) => { ev.preventDefault(); if (dragging && !dragging.disabled && !locked) place(slot, dragging); dragging = null; });
-        slots.push(slot); line.append(slot.btn);
-      }
-    });
-    chips.forEach((chip) => chip.addEventListener("click", () => {
-      const free = slots.find((s2) => !s2.chip);
-      if (!free || locked) return;
-      place(free, chip);
-    }));
-    const lock = (v) => { chips.forEach((c) => { if (v) c.disabled = true; else c.disabled = slots.some((s2) => s2.chip === c); }); go.disabled = v || slots.some((s2) => !s2.chip); };
-    go.addEventListener("click", () => { if (go.disabled) return; lock(true); send(slots.map((s2) => s2.chip.textContent), null, () => lock(false)); });
-    input = el("div", {}, line, el("div", { class: "wordbox" }, el("b", {}, "Word box:"), chips), go);
   }
   return el("div", {}, input, feedback);
 }

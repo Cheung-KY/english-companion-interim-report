@@ -166,9 +166,12 @@ class GradingTests(unittest.TestCase):
                 check_unit(q4, bad)
 
     def test_single_blank_and_normalisation(self):
-        n1 = unit("KS1-GR-P2-001", "N1")
-        self.assertTrue(check_unit(n1, ["  DO "])["correct"])
-        self.assertIn("not used with 'you'", check_unit(n1, ["does"])["hint"])
+        h1 = unit("KS1-GR-P2-001", "H1")
+        result = check_unit(h1, "Yes, I do.")
+        self.assertTrue(result["correct"])
+        result_wrong = check_unit(h1, "No, I don't.")
+        self.assertFalse(result_wrong["correct"])
+        self.assertIn("tick", result_wrong.get("explanation") or "") or (result_wrong.get("option_feedback") or "")
         p5 = unit("KS1-GR-P2-001", "P5")
         self.assertTrue(check_unit(p5, "do  you like   apples?")["correct"])
         self.assertFalse(check_unit(p5, "you do like apples?")["correct"])
