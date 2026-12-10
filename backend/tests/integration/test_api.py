@@ -38,6 +38,15 @@ class ApiTests(unittest.TestCase):
         self.assertEqual((fill["correct"], fill["marks_awarded"]), (False, 1))
         self.assertEqual(self.client.get("/api/v1/tasks/KS1-RC-P3-001/product").json()["title"], "Mia's Story Map")
 
+    def test_task_keyword_search(self):
+        for path in ("/api/tasks/search", "/api/v1/tasks/search"):
+            with self.subTest(path=path):
+                response = self.client.get(path, params={"q": "cat"})
+                self.assertEqual(response.status_code, 200)
+                result = response.json()
+                self.assertGreater(result["count"], 0)
+                self.assertTrue(all("item_id" in item and "snippet" in item for item in result["results"]))
+
     def test_content_admin(self):
         items = self.client.get("/api/v1/content/items").json()["items"]
         self.assertEqual(len(items), 6)
@@ -46,6 +55,24 @@ class ApiTests(unittest.TestCase):
         self.client.patch("/api/v1/content/items/KS1-GR-P2-001", json={"approved": True})
         bad = self.client.post("/api/v1/content/import", json={"items": [{"item_id": "x"}]}).json()
         self.assertEqual(len(bad["rejected"]), 1)
+
+    def test_teacher_can_edit_and_delete_a_lesson(self):
+        created = self.client.post("/api/v1/documents", json={
+            "title": "API Editable Lesson", "text": "The little dog ran across the green field.",
+            "grade_level": "P2", "content_type": "reading", "topic": "animals"
+        }).json()
+        doc_id = created["doc_id"]
+        edited = self.client.put(f"/api/v1/documents/{doc_id}", json={
+            "title": "Edited API Lesson", "text": "The little dog played beside the blue pond.",
+            "grade_level": "P3", "content_type": "reading", "topic": "pets"
+        })
+        self.assertEqual(edited.status_code, 200)
+        self.assertEqual(edited.json()["title"], "Edited API Lesson")
+        self.assertFalse(edited.json()["approved"])
+        self.assertEqual(self.client.get(f"/api/v1/documents/{doc_id}/text").json()["text"],
+                         "The little dog played beside the blue pond.")
+        self.assertEqual(self.client.delete(f"/api/v1/documents/{doc_id}").status_code, 204)
+        self.assertEqual(self.client.get(f"/api/v1/documents/{doc_id}").status_code, 404)
 
     def test_unknown_pages_get_the_styled_404(self):
         r = self.client.get("/abced")

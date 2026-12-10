@@ -56,7 +56,6 @@ class HashingEmbedder:
         norms[norms == 0] = 1.0
         return (out / norms).astype(np.float32)
 
-
 class SentenceTransformerEmbedder:
     semantic = True
 
@@ -65,7 +64,10 @@ class SentenceTransformerEmbedder:
 
         self.model = SentenceTransformer(model_name)
         self.name = model_name
-        self.dim = int(self.model.get_sentence_embedding_dimension())
+        get_dimension = getattr(self.model, "get_embedding_dimension", None)
+        if get_dimension is None:
+            get_dimension = self.model.get_sentence_embedding_dimension
+        self.dim = int(get_dimension())
 
     def encode(self, texts: list[str]) -> np.ndarray:
         vecs = self.model.encode(texts, normalize_embeddings=True, convert_to_numpy=True,

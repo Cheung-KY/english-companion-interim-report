@@ -12,6 +12,7 @@ CREATE TABLE IF NOT EXISTS documents(
   doc_id TEXT PRIMARY KEY, title TEXT NOT NULL, grade_level TEXT NOT NULL, content_type TEXT NOT NULL,
   topic TEXT, licence TEXT, approved INTEGER NOT NULL DEFAULT 0, text TEXT NOT NULL,
   text_sha256 TEXT NOT NULL, source_path TEXT, created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS deleted_documents(doc_id TEXT PRIMARY KEY);
 CREATE TABLE IF NOT EXISTS index_builds(
   build_id TEXT PRIMARY KEY, status TEXT NOT NULL, created_at TEXT NOT NULL, chunker_cfg TEXT NOT NULL,
   embedder_name TEXT NOT NULL, embedder_semantic INTEGER NOT NULL, index_backend TEXT NOT NULL,
@@ -59,6 +60,7 @@ class Storage:
     # ---- documents -------------------------------------------------------------------------
     def upsert_document(self, d: dict) -> None:
         with self.conn() as c:
+            c.execute("DELETE FROM deleted_documents WHERE doc_id=?", (d["doc_id"],))
             c.execute(
                 "INSERT OR REPLACE INTO documents(doc_id,title,grade_level,content_type,topic,licence,approved,"
                 "text,text_sha256,source_path,created_at) VALUES(?,?,?,?,?,?,?,?,?,?,?)",
@@ -89,6 +91,17 @@ class Storage:
         with self.conn() as c:
             cur = c.execute("UPDATE documents SET approved=? WHERE doc_id=?", (int(approved), doc_id))
             return cur.rowcount > 0
+
+    def delete_document(self, doc_id: str) -> bool:
+        with self.conn() as c:
+            cur = c.execute("DELETE FROM documents WHERE doc_id=?", (doc_id,))
+            if cur.rowcount:
+                c.execute("INSERT OR IGNORE INTO deleted_documents(doc_id) VALUES(?)", (doc_id,))
+            return cur.rowcount > 0
+
+    def is_document_deleted(self, doc_id: str) -> bool:
+        with self.conn() as c:
+            return c.execute("SELECT 1 FROM deleted_documents WHERE doc_id=?", (doc_id,)).fetchone() is not None
 
     @staticmethod
     def _doc(row) -> dict | None:

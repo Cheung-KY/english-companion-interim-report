@@ -21,6 +21,14 @@ class DocumentPatch(BaseModel):
     approved: bool
 
 
+class DocumentEdit(BaseModel):
+    title: str = Field(..., min_length=1, max_length=120)
+    text: str = Field(..., min_length=1, max_length=200_000)
+    grade_level: str
+    content_type: str
+    topic: str | None = None
+
+
 class PreviewIn(BaseModel):
     doc_id: str | None = None
     text: str | None = Field(None, max_length=200_000)

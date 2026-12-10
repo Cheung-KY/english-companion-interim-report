@@ -63,6 +63,29 @@ class CompanionTests(unittest.TestCase):
         with self.assertRaises(BadRequest):
             comp.add_document("", "x")
 
+    def test_editing_and_deleting_lessons_invalidates_approval_and_stale_index(self):
+        comp, _ = make_companion()
+        doc = comp.add_document("Teacher Lesson", "The class walked through the garden and saw a small red bird.")
+        comp.set_approved(doc["doc_id"], True)
+        comp.build_index()
+
+        updated = comp.edit_document(
+            doc["doc_id"], title="Updated Lesson",
+            text="The class walked through the garden and found a bright yellow flower.",
+            grade_level="P4", content_type="reading", topic="plants")
+        self.assertEqual((updated["title"], updated["grade_level"], updated["topic"]), ("Updated Lesson", "P4", "plants"))
+        self.assertFalse(updated["approved"])
+        self.assertIn("yellow flower", comp.document_text(doc["doc_id"])["text"])
+        with self.assertRaises(Conflict):
+            comp.search("garden flower")
+
+        comp.delete_document(doc["doc_id"])
+        comp.bootstrap()
+        with self.assertRaises(NotFound):
+            comp.get_document(doc["doc_id"])
+        with self.assertRaises(Conflict):
+            comp.search("garden flower")
+
     def test_builds_are_immutable_and_embedder_mismatch_is_detected(self):
         comp, settings = make_companion()
         first = comp.db.latest_build()["build_id"]

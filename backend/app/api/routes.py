@@ -1,7 +1,7 @@
 """Thin REST layer: every route delegates to the Companion facade."""
 from fastapi import APIRouter, Body
 
-from app.api.schemas import BuildIn, DocumentIn, DocumentPatch, PreviewIn, SearchIn, TaskCheckIn
+from app.api.schemas import BuildIn, DocumentEdit, DocumentIn, DocumentPatch, PreviewIn, SearchIn, TaskCheckIn
 
 
 def build_router(comp) -> APIRouter:
@@ -27,6 +27,14 @@ def build_router(comp) -> APIRouter:
     @r.patch("/documents/{doc_id}")
     def patch_document(doc_id: str, body: DocumentPatch):
         return comp.set_approved(doc_id, body.approved)
+
+    @r.put("/documents/{doc_id}")
+    def edit_document(doc_id: str, body: DocumentEdit):
+        return comp.edit_document(doc_id, **body.model_dump(exclude_unset=True))
+
+    @r.delete("/documents/{doc_id}", status_code=204)
+    def delete_document(doc_id: str):
+        comp.delete_document(doc_id)
 
     @r.get("/documents/{doc_id}/text")
     def document_text(doc_id: str, start: int | None = None, end: int | None = None):

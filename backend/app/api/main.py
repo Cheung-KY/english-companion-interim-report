@@ -5,13 +5,14 @@
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from fastapi import FastAPI, Request, Response
+from fastapi import FastAPI, Query, Request, Response
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from app.api.routes import build_router
+from app.content.search import search_tasks
 from app.core.config import Settings, load_settings
 from app.core.errors import AppError, NotFound
 from app.services.companion import VERSION, Companion
@@ -56,6 +57,19 @@ def create_app(settings: Settings | None = None, companion: Companion | None = N
     def chrome_devtools_probe():
         # Chrome DevTools asks for this file whenever DevTools is open. Answer quietly instead of logging a 404.
         return Response(status_code=204)
+
+    # Keyword search over the learning tasks (title, purpose, words and text; never the answers).
+    # Registered BEFORE the router so that "search" is not read as a task id by GET /api/v1/tasks/{item_id}.
+    # Available as /api/v1/tasks/search (like every other API route) and as /api/tasks/search.
+    @app.get("/api/v1/tasks/search", include_in_schema=False)
+    @app.get("/api/tasks/search")
+    def search_task_content(q: str = Query("", description="Words to search for"),
+                            limit: int = Query(20, ge=1, le=50),
+                            include_unapproved: bool = False):
+        # Learners only ever see approved tasks, so the default is approved only. The Library page asks for all
+        # of them so that a teacher can find a task before approving it.
+        rows = comp.db.list_content_items(approved=None if include_unapproved else True, with_payload=True)
+        return search_tasks(rows, q, limit)
 
     app.include_router(build_router(comp), prefix="/api/v1")
 

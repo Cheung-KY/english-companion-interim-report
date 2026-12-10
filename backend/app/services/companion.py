@@ -51,7 +51,7 @@ class Companion:
         """Make a fresh checkout usable: import the curated corpus and build a first index."""
         existing = {d["doc_id"] for d in self.db.list_documents()}
         for doc in load_manifest(self.settings.corpus_dir):
-            if doc["doc_id"] not in existing:
+            if doc["doc_id"] not in existing and not self.db.is_document_deleted(doc["doc_id"]):
                 self.db.upsert_document(doc)
         if self.db.latest_build() is None and self.db.list_documents(approved=True):
             build_index(self.db, self.settings, self.embedder)
@@ -104,6 +104,33 @@ class Companion:
             raise NotFound(f"Document “{doc_id}” was not found.")
         return self.get_document(doc_id)
 
+    def edit_document(self, doc_id: str, **changes) -> dict:
+        current = self.db.get_document(doc_id, with_text=True)
+        if not current:
+            raise NotFound(f"Document “{doc_id}” was not found.")
+        values = {key: changes.get(key, current[key]) for key in
+                  ("title", "text", "grade_level", "content_type", "topic")}
+        if any(values[key] is None for key in ("title", "text", "grade_level", "content_type")):
+            raise BadRequest("Title, text, level, and type are required.")
+        if values["grade_level"] not in GRADES:
+            raise BadRequest("grade_level must be one of P1 to P6.")
+        if values["content_type"] not in CONTENT_TYPES:
+            raise BadRequest(f"content_type must be one of {CONTENT_TYPES}.")
+        if not values["title"].strip() or len(normalize_text(values["text"])) < 20:
+            raise BadRequest("A document needs a title and at least a sentence of text.")
+        edited = build_document(
+            doc_id, values["text"], title=values["title"].strip(), grade_level=values["grade_level"],
+            content_type=values["content_type"], topic=values["topic"], licence=current["licence"],
+            approved=False, source_path=current["source_path"] or "")
+        self.db.upsert_document(edited)
+        self._retrievers.clear()
+        return self.get_document(doc_id)
+
+    def delete_document(self, doc_id: str) -> None:
+        if not self.db.delete_document(doc_id):
+            raise NotFound(f"Document “{doc_id}” was not found.")
+        self._retrievers.clear()
+
     # ---- chunking & index builds -------------------------------------------------------------
     def preview_chunks(self, doc_id: str | None, text: str | None, chunker_cfg: dict | None) -> dict:
         if doc_id:
@@ -144,11 +171,20 @@ class Companion:
         if build["embedder_name"] != self.embedder.name:
             raise Conflict(f"This index was built with “{build['embedder_name']}” but the app is using "
                            f"“{self.embedder.name}”. Rebuild the index.")
+        chunks = self.db.get_chunks(build["build_id"])
+        indexed_doc_ids = {chunk["doc_id"] for chunk in chunks}
+        current_docs = {d["doc_id"]: d for d in self.db.list_documents(approved=True, with_text=True)}
+        if any(doc_id not in current_docs for doc_id in indexed_doc_ids):
+            raise Conflict("This index is out of date because a lesson was changed or removed. Rebuild the index before searching.")
+        indexed_hash = stable_hash([[doc_id, current_docs[doc_id]["text_sha256"]]
+                                    for doc_id in sorted(indexed_doc_ids)])
+        if indexed_hash != build["corpus_hash"]:
+            raise Conflict("This index is out of date because a lesson was changed or removed. Rebuild the index before searching.")
         r = self._retrievers.get(build["build_id"])
         if r is None:
             index = load_index(self.settings.index_dir / build["build_id"])
             docs = {d["doc_id"]: d for d in self.db.list_documents()}
-            r = Retriever(self.embedder, index, self.db.get_chunks(build["build_id"]), docs)
+            r = Retriever(self.embedder, index, chunks, docs)
             self._retrievers[build["build_id"]] = r
         return r
 
@@ -181,6 +217,8 @@ class Companion:
         if not chunk:
             raise NotFound(f"Chunk “{chunk_id}” was not found in build {build['build_id']}.")
         doc = self.db.get_document(chunk["doc_id"], with_text=True)
+        if not doc:
+            raise NotFound(f"Lesson “{chunk['doc_id']}” was deleted.")
         win = context_window(doc["text"], chunk["start_char"], chunk["end_char"], max(0, min(chars, 20000)))
         return {"chunk_id": chunk_id, "build_id": build["build_id"], "doc_id": doc["doc_id"], "title": doc["title"],
                 "grade_level": doc["grade_level"], **win}
