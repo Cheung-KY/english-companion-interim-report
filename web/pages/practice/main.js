@@ -20,17 +20,53 @@ function pictureFrame(m, small = false) {
 // ---------- 1. choose a task ----------
 async function showPicker(error) {
   clear(app);
-  const grade = el("select", { id: "g", onchange: load }, [["", "All of Key Stage 1"], ["P1", "P1"], ["P2", "P2"], ["P3", "P3"]].map(([v, t]) => el("option", { value: v }, t)));
+  const grade = el("select", { id: "g", onchange: load }, [["", "All levels"], ["KS1", "All of Key Stage 1"], ["KS2", "All of Key Stage 2"], ["P1", "P1"], ["P2", "P2"], ["P3", "P3"], ["P4", "P4"], ["P5", "P5"], ["P6", "P6"]].map(([v, t]) => el("option", { value: v }, t)));
   const list = el("div", { "aria-live": "polite" });
   add(app, el("h1", {}, "What shall we do today?"), error && note("care", error),
-    el("div", { class: "row" }, el("div", {}, el("label", { for: "g" }, "Level"), grade)), list);
-  async function load() {
+    el("div", { class: "row", style: "margin-bottom: 1.2rem" }, el("div", {}, el("label", { for: "g" }, "Level"), grade)), list);
+  // async function load() {
+  //   try {
+  //     const { tasks } = await api.tasks({ grade_level: grade.value });
+  //     set(list, ...(tasks.length ? tasks.map((t) => el("article", { class: "card" },
+  //       el("h3", {}, t.title), el("p", {}, el("span", { class: "badge" }, TYPES[t.item_type] || t.item_type), el("span", { class: "badge" }, t.grade_level)),
+  //       el("p", {}, t.purpose), el("button", { onclick: () => startTask(t.item_id) }, "Start"))) : [note("info", "No tasks are available yet. A teacher can approve tasks in the Library.")]));
+  //   } catch (e) { set(list, note("care", e.message)); }
+  // }
+
+    async function load() {
     try {
-      const { tasks } = await api.tasks({ grade_level: grade.value });
+      let gradeValue = grade.value;
+      let tasks = [];
+
+      if (gradeValue === "KS1") {
+        // Fetch P1, P2, P3 and combine
+        const results = await Promise.all([
+          api.tasks({ grade_level: "P1" }),
+          api.tasks({ grade_level: "P2" }),
+          api.tasks({ grade_level: "P3" })
+        ]);
+        tasks = results.flatMap(r => r.tasks);
+      } else if (gradeValue === "KS2") {
+        const results = await Promise.all([
+          api.tasks({ grade_level: "P4" }),
+          api.tasks({ grade_level: "P5" }),
+          api.tasks({ grade_level: "P6" })
+        ]);
+        tasks = results.flatMap(r => r.tasks);
+      } else {
+        const res = await api.tasks({ grade_level: gradeValue });
+        tasks = res.tasks;
+      }
+
       set(list, ...(tasks.length ? tasks.map((t) => el("article", { class: "card" },
-        el("h3", {}, t.title), el("p", {}, el("span", { class: "badge" }, TYPES[t.item_type] || t.item_type), el("span", { class: "badge" }, t.grade_level)),
-        el("p", {}, t.purpose), el("button", { onclick: () => startTask(t.item_id) }, "Start"))) : [note("info", "No tasks are available yet. A teacher can approve tasks in the Library.")]));
-    } catch (e) { set(list, note("care", e.message)); }
+        el("h3", {}, t.title), 
+        el("p", {}, el("span", { class: "badge" }, TYPES[t.item_type] || t.item_type), el("span", { class: "badge" }, t.grade_level)),
+        el("p", {}, t.purpose), 
+        el("button", { onclick: () => startTask(t.item_id) }, "Start")
+      )) : [note("info", "No tasks are available yet. A teacher can approve tasks in the Library.")]));
+    } catch (e) { 
+      set(list, note("care", e.message)); 
+    }
   }
   load();
 }

@@ -52,23 +52,66 @@ function renderTasks(items) {
       el("div", { class: "row" }, file, importer), report)));
 }
 
+// ---- keyword search over the learning tasks (GET /api/tasks/search) ----
+const searchInput = el("input", { type: "search", id: "qs", maxlength: "100", placeholder: "e.g. umbrella, snack, zoo", autocomplete: "off" });
+const searchOut = el("div", { "aria-live": "polite" });
+
+async function runSearch(q) {
+  q = q.trim();
+  if (!q) { set(searchOut, note("info", "Type a word to search for.")); return; }
+  set(searchOut, el("p", { class: "muted" }, "Searching…"));
+  try {
+    // include_unapproved: this is the teacher's page, so tasks that are still hidden from learners can be found too
+    const res = await fetch("/api/tasks/search?" + new URLSearchParams({ q, limit: "20", include_unapproved: "true" }));
+    const data = await res.json().catch(() => null);
+    if (!res.ok) throw new Error(data?.error?.message || `The search did not work (${res.status}).`);
+    renderSearch(data);
+  } catch (e) { set(searchOut, note("care", e.message)); }
+}
+
+function renderSearch(r) {
+  if (!r.results.length) { set(searchOut, note("info", r.message || `No tasks match “${r.query}”.`)); return; }
+  set(searchOut, el("p", { class: "muted small" }, `${r.count} ${r.count === 1 ? "task" : "tasks"} found for “${r.terms.join(" ")}”`),
+    ...r.results.map((x) => el("article", { class: "card result" },
+      el("h3", {}, x.title, el("span", { class: "badge" }, TYPE[x.item_type] || x.item_type), el("span", { class: "badge" }, x.grade_level),
+        !x.approved && el("span", { class: "badge" }, "not approved yet")),
+      el("p", { class: "text" }, marked(x.snippet, x.highlights)),
+      el("p", { class: "muted small" }, `Matched “${x.matched_terms.join("”, “")}” in: ${x.matched_fields.join(", ")}`))));
+}
+
+const searchCard = el("form", { class: "card", role: "search", onsubmit: (e) => { e.preventDefault(); runSearch(searchInput.value); } },
+  el("h2", {}, "Find a task"),
+  el("p", { class: "muted small" }, "Keyword search over task titles, purposes, words and text. Answers are never searched."),
+  el("div", { class: "row" }, el("div", { class: "grow" }, el("label", { for: "qs" }, "Search"), searchInput), el("button", { type: "submit" }, "Search")),
+  searchOut);
+
+
 function renderDocs(docs) {
   clear(docsBox).append(el("h2", {}, "Lessons"), el("div", { class: "card", style: "overflow-x:auto" }, el("table", {},
-    el("thead", {}, el("tr", {}, ["Title", "Level", "Type", "Topic", "Approved for learners", ""].map((t) => el("th", {}, t)))),
+    el("thead", {}, el("tr", {}, ["Title", "Level", "Type", "Topic", "Approved for learners", "Actions"].map((t) => el("th", {}, t)))),
     el("tbody", {}, docs.map((d) => el("tr", {},
       el("td", {}, d.title), el("td", {}, d.grade_level), el("td", {}, d.content_type), el("td", {}, d.topic || "–"),
       el("td", {}, el("label", { class: "small" }, el("input", { type: "checkbox", checked: d.approved, onchange: async (e) => {
         try { await api.setApproved(d.doc_id, e.target.checked); say("info", "Saved. Rebuild the index to apply the change."); }
         catch (err) { e.target.checked = !e.target.checked; say("care", err.message); } } }), " approved")),
-      el("td", {}, el("button", { class: "quiet", onclick: () => preview(d.doc_id) }, "Preview chunks"))))))));
+      el("td", {}, el("div", { class: "row" },
+        el("button", { class: "quiet", onclick: () => preview(d.doc_id) }, "Preview chunks"),
+        el("button", { class: "quiet", onclick: () => startEdit(d) }, "Edit"),
+        el("button", { class: "quiet", onclick: () => removeLesson(d) }, "Delete")))))))));
 }
 
 async function preview(docId) {
   try {
     const r = await api.preview({ doc_id: docId, chunker: chunkerCfg() });
-    clear(previewBox).append(el("h3", {}, `${r.n_chunks} chunks for “${docId}” (${r.char_count} characters)`),
-      r.chunks.map((c) => el("div", { class: "chunk" }, el("div", { class: "muted small" }, `#${c.ordinal} · characters ${c.start_char}–${c.end_char}`), c.text)));
-    previewBox.scrollIntoView({ behavior: "smooth" });
+    const chunkEls = r.chunks.map((c) =>
+      el("div", { class: "chunk" },
+        el("div", { class: "muted small" }, `#${c.ordinal} · characters ${c.start_char}–${c.end_char}`),
+        el("div", {}, c.text)   // wrap text so it stays a text node
+      )
+    );
+    clear(previewBox).append(el("h3", {}, `${r.n_chunks} chunks for “${docId}” (${r.char_count} characters)`), ...chunkEls);
+      // r.chunks.map((c) => el("div", { class: "chunk" }, el("div", { class: "muted small" }, `#${c.ordinal} · characters ${c.start_char}–${c.end_char}`), c.text)));
+      previewBox.scrollIntoView({ behavior: "smooth" });
   } catch (e) { say("care", e.message); }
 }
 
@@ -82,22 +125,71 @@ const title = el("input", { type: "text", id: "t", maxlength: "120" }), text = e
 const gradeSel = el("select", { id: "gr" }, ["P1", "P2", "P3", "P4", "P5", "P6"].map((g) => el("option", { value: g, selected: g === "P3" }, g)));
 const typeSel = el("select", { id: "ty" }, ["reading", "grammar", "vocabulary"].map((g) => el("option", { value: g }, g)));
 const topic = el("input", { type: "text", id: "tp", placeholder: "e.g. animals" });
+let editingDocId = null;
+const submitLessonButton = el("button", { type: "submit" }, "Add lesson");
+const cancelEditButton = el("button", { type: "button", class: "quiet", hidden: true, onclick: cancelEdit }, "Cancel");
 const file = el("input", { type: "file", id: "f", accept: ".txt,.md,text/plain", onchange: async (e) => {
   const f = e.target.files[0]; if (f) { text.value = await f.text(); if (!title.value) title.value = f.name.replace(/\.[^.]+$/, ""); } } });
 const addForm = el("form", { class: "card", onsubmit: async (e) => {
   e.preventDefault();
   try {
-    await api.addDocument({ title: title.value, text: text.value, grade_level: gradeSel.value, content_type: typeSel.value, topic: topic.value || null });
-    title.value = text.value = topic.value = ""; say("good", "Added. It stays hidden from learners until you tick “approved”."); refresh();
+    const body = { title: title.value, text: text.value, grade_level: gradeSel.value, content_type: typeSel.value, topic: topic.value || null };
+    if (editingDocId) {
+      await api.editDocument(editingDocId, body);
+      resetLessonForm(); say("good", "Lesson updated. It is hidden from learners until you approve it; rebuild the index to apply the change.");
+    } else {
+      await api.addDocument(body);
+      title.value = text.value = topic.value = ""; say("good", "Added. It stays hidden from learners until you tick “approved”.");
+    }
+    refresh();
   } catch (err) { say("care", err.message); } } },
-  el("h2", {}, "Add a lesson"),
+  el("h2", { id: "lesson-form-title" }, "Add a lesson"),
   el("div", { class: "row" }, el("div", { class: "grow" }, el("label", { for: "t" }, "Title"), title),
     el("div", {}, el("label", { for: "gr" }, "Level"), gradeSel), el("div", {}, el("label", { for: "ty" }, "Type"), typeSel),
     el("div", {}, el("label", { for: "tp" }, "Topic"), topic)),
   el("label", { for: "f", style: "margin-top:.8rem" }, "Text file (optional)"), file,
   el("label", { for: "tx", style: "margin-top:.8rem" }, "Lesson text"), text,
   el("p", { class: "muted small" }, "Only add text you have the right to use. A teacher should read it before approving."),
-  el("button", { type: "submit" }, "Add lesson"));
+  submitLessonButton, cancelEditButton);
+
+function resetLessonForm() {
+  editingDocId = null;
+  title.value = text.value = topic.value = "";
+  file.value = "";
+  submitLessonButton.textContent = "Add lesson";
+  cancelEditButton.hidden = true;
+  addForm.querySelector("#lesson-form-title").textContent = "Add a lesson";
+}
+
+async function startEdit(doc) {
+  try {
+    const content = await api.documentText(doc.doc_id);
+    editingDocId = doc.doc_id;
+    title.value = doc.title;
+    text.value = content.text;
+    gradeSel.value = doc.grade_level;
+    typeSel.value = doc.content_type;
+    topic.value = doc.topic || "";
+    submitLessonButton.textContent = "Save changes";
+    cancelEditButton.hidden = false;
+    addForm.querySelector("#lesson-form-title").textContent = "Edit a lesson";
+    addForm.scrollIntoView({ behavior: "smooth" });
+  } catch (err) { say("care", err.message); }
+}
+
+function cancelEdit() {
+  resetLessonForm();
+}
+
+async function removeLesson(doc) {
+  if (!window.confirm(`Delete “${doc.title}”? This cannot be undone.`)) return;
+  try {
+    await api.deleteDocument(doc.doc_id);
+    if (editingDocId === doc.doc_id) resetLessonForm();
+    say("good", "Lesson deleted. Rebuild the index to apply the change.");
+    refresh();
+  } catch (err) { say("care", err.message); }
+}
 
 app.append(el("h1", {}, "Library"), el("p", { class: "muted" }, "For teachers and researchers: choose which lessons learners can search, and check how they are split into passages."),
   msg, el("div", { class: "card" }, status), tasksBox, docsBox,
