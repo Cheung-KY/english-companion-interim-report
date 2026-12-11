@@ -277,6 +277,50 @@ function unitView(unit, onDone) {
     } }, `${it.label}. ${it.text}`));
     input = el("div", {}, el("div", { class: "choices" }, buttons), out);
   }
+  else if (unit.input === "fill_blanks") {
+    const parts = unit.prompt.split("____");
+    const slots = [];
+    const line = el("p", { class: "prompt blanks" });
+    const go = el("button", { type: "button", disabled: true }, "Check");
+
+    const chips = (unit.word_box || []).map((w) => {
+      const chip = el("button", { class: "wordchip", type: "button" }, w);
+      chip.addEventListener("click", () => {
+        if (locked || chip.disabled) return;
+        const free = slots.find((s) => !s.chip);
+        if (!free) return;
+        free.chip = chip;
+        free.btn.textContent = w;
+        chip.disabled = true;
+        go.disabled = slots.some((s) => !s.chip);
+      });
+      return chip;
+    });
+
+    parts.forEach((part, i) => {
+      line.append(document.createTextNode(part));
+      if (i < parts.length - 1) {
+        const slot = { chip: null, btn: el("button", { class: "slot", type: "button" }, "____") };
+        slot.btn.addEventListener("click", () => {
+          if (!slot.chip || locked) return;
+          slot.chip.disabled = false;
+          slot.chip = null;
+          slot.btn.textContent = "____";
+          go.disabled = true;
+        });
+        slots.push(slot);
+        line.append(slot.btn);
+      }
+    });
+    go.addEventListener("click", () => {
+      if (go.disabled) return;
+      go.disabled = true;
+      chips.forEach((c) => c.disabled = true);
+      send(slots.map((s) => s.chip.textContent), null);
+    });
+    input = el("div", {}, line, el("div", { class: "wordbox" }, el("b", {}, "Word box: "), ...chips), go);
+  }
+
   return el("div", {}, input, feedback);
 }
 

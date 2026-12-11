@@ -6,28 +6,62 @@ const app = $("#app");
 const EXAMPLES = ["past tense of go", "what animals are at the zoo", "plural of mouse", "where is the ball"];
 
 const input = el("input", { type: "search", id: "q", maxlength: "200", placeholder: "Ask about a word, a story or a grammar rule", autocomplete: "off" });
-const grade = el("select", { id: "g" }, el("option", { value: "" }, "All lessons"),
-  ["P1", "P2", "P3", "P4", "P5", "P6"].map((g) => el("option", { value: g }, `Lessons up to ${g}`)));
+// const grade = el("select", { id: "g" }, el("option", { value: "" }, "All lessons"),
+//   ["P1", "P2", "P3", "P4", "P5", "P6"].map((g) => el("option", { value: g }, `Lessons up to ${g}`)));
+const grade = el("select", { id: "g"}, [["", "All levels"], ["KS1", "All of Key Stage 1"], ["KS2", "All of Key Stage 2"], ["P1", "P1"], ["P2", "P2"], ["P3", "P3"], ["P4", "P4"], ["P5", "P5"], ["P6", "P6"]].map(([v, t]) => el("option", { value: v }, t)));
 const out = el("div", { "aria-live": "polite" });
 const form = el("form", { onsubmit: (e) => { e.preventDefault(); run(input.value); } },
   el("div", { class: "row" }, el("div", { class: "grow" }, el("label", { for: "q" }, "Your question"), input),
     el("div", {}, el("label", { for: "g" }, "Level"), grade), el("button", { type: "submit" }, "Search")));
 app.append(el("h1", {}, "Ask your lessons"),
-  el("p", { class: "muted" }, "Answers come from your lessons. You will see the exact words they came from."), form,
+  el("p", { class: "muted" }, "Search your lessons for answers to your questions."), form,
   el("div", { class: "chips", style: "margin-top:.8rem" }, EXAMPLES.map((x) => el("button", { class: "chip", type: "button", onclick: () => { input.value = x; run(x); } }, x))), out);
 
 async function run(query) {
   query = query.trim();
-  if (!query) { out.replaceChildren(note("info", "Please type a question or a word.")); return; }
+  if (!query) { 
+    out.replaceChildren(note("info", "Please type a question or a word.")); 
+    return; 
+  }
   out.replaceChildren(el("p", { class: "muted" }, "Searching…"));
+  
+  const selected = grade.value;
+  let gradeFilter = null;
+
+  // Map KS1 / KS2 to individual grades if the backend only accepts P1–P6
+  if (selected === "KS1") {
+    gradeFilter = "P1,P2,P3";   // or handle as multiple requests
+  } else if (selected === "KS2") {
+    gradeFilter = "P4,P5,P6";
+  } else if (selected) {
+    gradeFilter = selected;
+  }
+
   let r;
-  try { r = await api.search({ query, k: 5, grade_level: grade.value || null }); }
+  try { r = await api.search({ query, k: 5, grade_level: gradeFilter }); }
   catch (e) { out.replaceChildren(note("care", e.message)); return; }
   clear(out);
   if (r.status === "blocked") { out.append(note("care", r.message)); return; }
   if (r.status === "abstained") { out.append(note("info", r.message)); return; }
-  out.append(el("p", { class: "muted small" }, `${r.results.length} passages found in ${r.latency_ms} ms`));
-  r.results.forEach((x) => out.append(el("article", { class: "card result" },
+  
+  let results = r.results || [];
+  if (selected === "P4") {
+    results = results.filter(x => x.grade_level === "P4");
+  } else if (selected === "KS1") {
+    results = results.filter(x => ["P1","P2","P3"].includes(x.grade_level));
+  } else if (selected === "KS2") {
+    results = results.filter(x => ["P4","P5","P6"].includes(x.grade_level));
+  } else if (selected && selected.startsWith("P")) {
+    results = results.filter(x => x.grade_level === selected);
+  }
+
+  if (!results.length) {
+    out.append(note("info", "No passages found for this level."));
+    return;
+  }
+  
+  out.append(el("p", { class: "muted small" }, `${results.length} passages found in ${r.latency_ms} ms`));
+  results.forEach((x) => out.append(el("article", { class: "card result" },
     el("h3", {}, x.doc_title, el("span", { class: "badge" }, x.grade_level), el("span", { class: "badge" }, x.content_type)),
     el("p", { class: "text" }, marked(x.text, x.highlights)),
     el("div", { class: "row" }, el("a", { href: evidenceLink(x.chunk_id, x.build_id, query) }, "Read it in the lesson"),

@@ -95,9 +95,10 @@ function renderDocs(docs) {
         try { await api.setApproved(d.doc_id, e.target.checked); say("info", "Saved. Rebuild the index to apply the change."); }
         catch (err) { e.target.checked = !e.target.checked; say("care", err.message); } } }), " approved")),
       el("td", {}, el("div", { class: "row" },
-        el("button", { class: "quiet", onclick: () => preview(d.doc_id) }, "Preview chunks"),
+        el("button", { class: "quiet", style: "background:#2563eb; color:#fff; border:none;", onclick: () => preview(d.doc_id) }, "Preview"),
         el("button", { class: "quiet", onclick: () => startEdit(d) }, "Edit"),
-        el("button", { class: "quiet", onclick: () => removeLesson(d) }, "Delete")))))))));
+        el("button", {class: "quiet danger", onclick: () => deleteLesson(d)}, "Delete")
+      ))))))));
 }
 
 async function preview(docId) {
@@ -191,7 +192,7 @@ async function removeLesson(doc) {
   } catch (err) { say("care", err.message); }
 }
 
-app.append(el("h1", {}, "Library"), el("p", { class: "muted" }, "For teachers and researchers: choose which lessons learners can search, and check how they are split into passages."),
+app.append(el("h1", {}, "Library"), el("p", { class: "muted" }, "For teachers: choose which lessons learners can search, and check how they are split into passages."),
   msg, el("div", { class: "card" }, status), tasksBox, docsBox,
   el("div", { class: "card" }, el("h2", {}, "Chunking"), el("div", { class: "row" },
     el("div", {}, el("label", { for: "st" }, "Strategy"), strategy), el("div", {}, el("label", { for: "mc" }, "Max characters"), maxChars)),

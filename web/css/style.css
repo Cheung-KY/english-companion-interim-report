@@ -38,7 +38,8 @@ a{color:var(--action)}
 
 /* layout helpers */
 .card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:1.2rem 1.3rem;margin:0 0 1.2rem}
-.row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-end}
+.row { display: flex; gap: 0.75rem; align-items: flex-end; }
+button + button { margin-left: 0.5rem; }
 .grow{flex:1 1 14rem}
 label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.25rem}
 input[type=text],input[type=search],input[type=number],select,textarea{width:100%;font:inherit;color:var(--ink);padding:.6rem .75rem;border:2px solid var(--line);border-radius:10px;background:#fff}
@@ -46,6 +47,23 @@ textarea{min-height:9rem}
 button,.btn{font:inherit;font-weight:700;cursor:pointer;padding:.6rem 1.2rem;border-radius:12px;border:2px solid var(--action);background:var(--action);color:#fff;text-decoration:none;display:inline-block}
 button.quiet,.btn.quiet{background:#fff;color:var(--action)}
 button[disabled]{opacity:.55;cursor:default}
+/* button.quiet:hover {background: #f8fafc;} */
+button.quiet:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+/* delete */
+button.danger {
+  color: #dc2626;
+  background: #fff;
+  border: 2px solid #dc2626;
+}
+button.danger:hover {
+  color: #fff;
+  background: #b91c1c;
+  border-color: #b91c1c;
+}
+
 .chips{display:flex;flex-wrap:wrap;gap:.4rem}
 .chip{padding:.3rem .8rem;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--ink);font-weight:600}
 .chip[aria-pressed=true]{border-color:var(--action);background:#E8EFFD;color:var(--action)}
@@ -69,6 +87,23 @@ button[disabled]{opacity:.55;cursor:default}
 .choice:hover:not([disabled]){border-color:var(--action)}
 .choice.right{background:var(--go-bg);border-color:var(--go);color:var(--go);opacity:1}
 .choice.wrong{background:var(--try-bg);border-color:var(--try);color:var(--try);opacity:1}
+
+.choices, .tiles, .wordbox, .bigcards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.choices button,
+.tiles button,
+.wordbox button {
+  width: 100%;
+  min-height: 48px;
+  box-sizing: border-box;
+}
+
+
 .prompt{font-size:1.25rem;font-weight:700;max-width:40ch}
 .passage{background:#fff;border-left:6px solid var(--rule);margin:0 0 1rem;padding:.7rem 1rem;font-size:1.05rem;max-width:60ch;white-space:pre-line}
 .gap{display:inline-block;min-width:4.5rem;border-bottom:3px solid var(--margin);text-align:center;color:var(--margin);font-weight:700}

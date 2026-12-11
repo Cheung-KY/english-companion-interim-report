@@ -57,7 +57,7 @@
           {
             "step": 5,
             "stage": "after",
-            "student_action": "Look at your finished Snack Day Card, read it aloud and do the self-check.",
+            "student_action": "Look at your finished Snack Day Card, read it and do the self-check.",
             "knowledge_and_skills_used": "Speaking aloud; self-assessment"
           }
         ],
@@ -538,7 +538,7 @@
           {
             "step": 5,
             "stage": "after",
-            "student_action": "Look at your picture word set, say the words aloud and tick the self-check.",
+            "student_action": "Tick the self-check.",
             "knowledge_and_skills_used": "Speaking aloud; self-assessment"
           }
         ],
@@ -561,7 +561,7 @@
           "stage": "before",
           "kind": "read",
           "title": "Meet the words",
-          "instruction": "Look at the picture. Say the word and the sentence.",
+          "instruction": "Look at the picture. Read the word and the sentence.",
           "display": {
             "type": "word_cards",
             "per_page": 1,
@@ -2577,7 +2577,7 @@
           "stage": "before",
           "kind": "read",
           "title": "Menu and key words",
-          "instruction": "Look at the menu. Say the words and prices. Read the key phrases.",
+          "instruction": "Look at the menu. Read the words and prices.",
           "display": {
             "type": "menu_and_language",
             "menu": [
