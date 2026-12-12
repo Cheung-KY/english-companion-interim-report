@@ -8,6 +8,7 @@ const strategy = el("select", { id: "st" }, ["sentence", "paragraph", "fixed"].m
 const maxChars = el("input", { type: "number", id: "mc", value: "240", min: "40", max: "4000" });
 const chunkerCfg = () => ({ strategy: strategy.value, max_chars: +maxChars.value });
 const say = (kind, text) => msg.replaceChildren(note(kind, text));
+const formMsg = el("div", { "aria-live": "polite", style: "margin-bottom:0.75rem"});
 
 async function refresh() {
   try {
@@ -31,7 +32,7 @@ const TYPE = { grammar_task: "Grammar", vocabulary_exploration_task: "Words", re
 function renderTasks(items) {
   const file = el("input", { type: "file", id: "cf", accept: ".json,application/json" });
   const report = el("div", { "aria-live": "polite" });
-  const importer = el("button", { class: "quiet", onclick: async () => {
+  const importer = el("button", { onclick: async () => {
     const f = file.files[0]; if (!f) { say("info", "Choose a JSON file first."); return; }
     try {
       const r = await api.importContent(JSON.parse(await f.text()));
@@ -48,7 +49,7 @@ function renderTasks(items) {
       el("td", {}, el("label", { class: "small" }, el("input", { type: "checkbox", checked: i.approved, onchange: async (e) => {
         try { await api.setContentApproved(i.item_id, e.target.checked); say("info", "Saved."); }
         catch (err) { e.target.checked = !e.target.checked; say("care", err.message); } } }), " approved")))))),
-    el("div", { class: "card" }, el("h3", {}, "Import tasks"), el("p", { class: "muted small" }, "Upload a JSON file (one item, or a collection with an “items” list). Each item is checked against the task rules: Key Stage 1 only, all five task features, valid answers."),
+    el("div", { class: "card import-box", style: "margin-top: 1.5rem" }, el("h3", {}, "Import tasks"), el("p", { class: "muted small" }, "Upload a JSON file (one item, or a collection with an “items” list). Each item is checked against the task rules: all five task features, valid answers."),
       el("div", { class: "row" }, file, importer), report)));
 }
 
@@ -97,7 +98,7 @@ function renderDocs(docs) {
       el("td", {}, el("div", { class: "row" },
         el("button", { class: "quiet", style: "background:#2563eb; color:#fff; border:none;", onclick: () => preview(d.doc_id) }, "Preview"),
         el("button", { class: "quiet", onclick: () => startEdit(d) }, "Edit"),
-        el("button", {class: "quiet danger", onclick: () => deleteLesson(d)}, "Delete")
+        el("button", {class: "quiet danger", onclick: () => removeLesson(d)}, "Delete")
       ))))))));
 }
 
@@ -133,18 +134,22 @@ const file = el("input", { type: "file", id: "f", accept: ".txt,.md,text/plain",
   const f = e.target.files[0]; if (f) { text.value = await f.text(); if (!title.value) title.value = f.name.replace(/\.[^.]+$/, ""); } } });
 const addForm = el("form", { class: "card", onsubmit: async (e) => {
   e.preventDefault();
+  formMsg.replaceChildren();
   try {
     const body = { title: title.value, text: text.value, grade_level: gradeSel.value, content_type: typeSel.value, topic: topic.value || null };
     if (editingDocId) {
       await api.editDocument(editingDocId, body);
-      resetLessonForm(); say("good", "Lesson updated. It is hidden from learners until you approve it; rebuild the index to apply the change.");
+      resetLessonForm(); 
+      formMsg.append(note("good", "Lesson updated. It is hidden from learners until you approve it; rebuild the index to apply the change."));
     } else {
       await api.addDocument(body);
-      title.value = text.value = topic.value = ""; say("good", "Added. It stays hidden from learners until you tick “approved”.");
+      title.value = text.value = topic.value = ""; 
+      formMsg.append(note("good", "Added. It stays hidden from learners until you tick “approved”."));
     }
     refresh();
-  } catch (err) { say("care", err.message); } } },
+  } catch (err) { formMsg.append(note("care", err.message)); } } },
   el("h2", { id: "lesson-form-title" }, "Add a lesson"),
+  formMsg,
   el("div", { class: "row" }, el("div", { class: "grow" }, el("label", { for: "t" }, "Title"), title),
     el("div", {}, el("label", { for: "gr" }, "Level"), gradeSel), el("div", {}, el("label", { for: "ty" }, "Type"), typeSel),
     el("div", {}, el("label", { for: "tp" }, "Topic"), topic)),
@@ -189,6 +194,7 @@ async function removeLesson(doc) {
     if (editingDocId === doc.doc_id) resetLessonForm();
     say("good", "Lesson deleted. Rebuild the index to apply the change.");
     refresh();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   } catch (err) { say("care", err.message); }
 }
 
