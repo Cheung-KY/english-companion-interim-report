@@ -3,7 +3,6 @@ import { $, add, el, clear, nav, note, fourLine, marked, evidenceLink } from "/j
 
 nav("vocab");
 const app = $("#app");
-const GRADES = ["", "P1", "P2", "P3", "P4", "P5", "P6"];
 let topics = [], filter = { topic: "", grade_level: "", q: "" };
 
 async function showList() {
@@ -12,11 +11,36 @@ async function showList() {
   const grid = el("div", { class: "wordgrid", "aria-live": "polite" });
   const load = async () => {
     try {
-      const { words } = await api.vocab(filter);
+      let words = [];
+      const g = filter.grade_level;
+
+      if (g === "KS1") {
+        const results = await Promise.all(
+          ["P1", "P2", "P3"].map(gl => api.vocab({ ...filter, grade_level: gl }))
+        );
+        words = results.flatMap(r => r.words);
+      } else if (g === "KS2") {
+        const results = await Promise.all(
+          ["P4", "P5", "P6"].map(gl => api.vocab({ ...filter, grade_level: gl }))
+        );
+        words = results.flatMap(r => r.words);
+      } else {
+        const res = await api.vocab(filter);
+        words = res.words;
+      }
+
+      // remove duplicates
+      const seen = new Set();
+      words = words.filter(w => !seen.has(w.word) && seen.add(w.word));
+
       grid.replaceChildren(...(words.length ? words.map((w) => el("button", { class: "wordcard", onclick: () => showWord(w.word) },
-        el("span", { class: "emoji", "aria-hidden": "true" }, w.emoji), el("b", {}, w.word), el("div", { class: "small muted" }, `${w.pos} · ${w.grade_level}`)))
-        : [el("p", { class: "muted" }, "No words match. Try a different topic or level.")]));
-    } catch (e) { grid.replaceChildren(note("care", e.message)); }
+        el("span", { class: "emoji", "aria-hidden": "true" }, w.emoji),
+        el("b", {}, w.word),
+        el("div", { class: "small muted" }, `${w.pos} · ${w.grade_level}`)
+      )) : [el("p", { class: "muted" }, "No words match. Try a different topic or level.")]));
+    } catch (e) {
+      grid.replaceChildren(note("care", e.message));
+    }
   };
   const chips = el("div", { class: "chips", role: "group", "aria-label": "Topic" });
   [{ topic: "", label: "All" }, ...topics.map((t) => ({ topic: t.topic, label: t.topic }))].forEach((t) => {
@@ -26,7 +50,17 @@ async function showList() {
     chips.append(b);
   });
   const grade = el("select", { id: "g", onchange: (e) => { filter.grade_level = e.target.value; load(); } },
-    GRADES.map((g) => el("option", { value: g, selected: g === filter.grade_level }, g ? `Up to ${g}` : "All levels")));
+    [
+    ["", "All levels"],
+    ["KS1", "All of Key Stage 1"],
+    ["KS2", "All of Key Stage 2"],
+    ["P1", "P1"],
+    ["P2", "P2"],
+    ["P3", "P3"],
+    ["P4", "P4"],
+    ["P5", "P5"],
+    ["P6", "P6"]
+  ].map(([v,t]) => el("option", { value: v, selected: v === filter.grade_level }, t)));
   const q = el("input", { type: "search", id: "q", value: filter.q, placeholder: "Find a word", oninput: (e) => { filter.q = e.target.value; load(); } });
   app.append(el("h1", {}, "Words"), chips,
     el("div", { class: "row", style: "margin-top:1rem" },

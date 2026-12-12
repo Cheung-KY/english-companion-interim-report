@@ -136,8 +136,11 @@ function renderWordCards(d) {
     const first = p * per + 1, last = Math.min(d.words.length, (p + 1) * per);
     set(holder, el("p", { class: "progress" }, per === 1 ? `Word ${first} of ${d.words.length}` : `Words ${first} to ${last} of ${d.words.length}`),
       el("div", { class: "bigcards" }, pages[p].map((w) => wordCard(w))));
-    set(controls, p > 0 && el("button", { class: "quiet", onclick: () => { p -= 1; show(); } }, "Back"),
-      p < pages.length - 1 ? el("button", { onclick: () => { p += 1; show(); } }, per === 1 ? "Next word" : "More words") : nextButton("I have read it"));
+    // set(controls, p > 0 && el("button", { class: "quiet", onclick: () => { p -= 1; show(); } }, "Back"),
+    //   p < pages.length - 1 ? el("button", { onclick: () => { p += 1; show(); } }, per === 1 ? "Next word" : "More words") : nextButton("I have read it"));
+    set(controls,p < pages.length - 1? el("button", { onclick: () => { p += 1; show(); } }, per === 1 ? "Next word" : "More words") : nextButton("I have read it"),
+      p > 0 && el("button", { class: "quiet", onclick: () => { p -= 1; show(); } }, "Back")
+    );
   };
   show();
   return el("div", {}, holder, controls);
