@@ -1,0 +1,393 @@
+{
+  "item_id": "KS2-GR-P5-001",
+  "item_type": "grammar_task",
+  "key_stage": "KS2",
+  "grade_level": "P5",
+  "title": "Sports Day Records",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to provide or find out, interpret and use information",
+    "objectives_paraphrased": [
+      "Use comparative adjectives with 'than' to compare two people",
+      "Use superlative adjectives with 'the' to compare three or more people",
+      "Use irregular forms such as good, better, best"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils read a table of results and use comparatives and superlatives to report who was faster, taller or best, so that they can give accurate information about a group (finding out, interpreting and using information).",
+    "context": "The school newsletter needs a short Sports Day report. The Sports Day Records table shows the results for Amy, Ken and Ben, and you write the sentences for the report.",
+    "mode_of_thinking_and_doing": "Thinking: read the numbers, compare them and decide whether to compare two people or three. Doing: choose the correct form, put words in order and type the missing words.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the Sports Day Records table.",
+        "knowledge_and_skills_used": "Reading a table; understanding what the numbers mean"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Answer five questions about comparative and superlative forms. The table stays on the screen.",
+        "knowledge_and_skills_used": "Adjective forms; short and irregular adjectives; word order"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Type the missing words to finish the four sentences of the Sports Day report. The table stays on the screen.",
+        "knowledge_and_skills_used": "Choosing and spelling adjective forms; using data to support a sentence"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Read the finished report aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A Sports Day report with four correct comparison sentences."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Comparative adjectives: faster than, taller than, shorter than",
+      "Superlative adjectives: the fastest, the slowest, the tallest",
+      "Irregular forms: good - better - best"
+    ],
+    "vocabulary": [
+      "race",
+      "jump",
+      "seconds",
+      "height",
+      "runner"
+    ],
+    "note": "Grammar is practised with real numbers from a table."
+  },
+  "activities": [
+    {
+      "activity_id": "A1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the results",
+      "instruction": "Look at the table. A smaller time means a faster runner.",
+      "display": {
+        "type": "data_table",
+        "title": "Sports Day Records",
+        "headers": [
+          "Name",
+          "50 m race",
+          "Long jump",
+          "Height"
+        ],
+        "rows": [
+          [
+            "Amy",
+            "9 seconds",
+            "3.0 m",
+            "144 cm"
+          ],
+          [
+            "Ken",
+            "10 seconds",
+            "3.2 m",
+            "140 cm"
+          ],
+          [
+            "Ben",
+            "12 seconds",
+            "2.6 m",
+            "148 cm"
+          ]
+        ],
+        "note": "A smaller time means a faster runner. A bigger jump number means a longer jump."
+      }
+    },
+    {
+      "activity_id": "A2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Choose the correct form",
+      "instruction": "Look at the table. Then answer.",
+      "units": [
+        {
+          "unit_id": "N1",
+          "input": "choice",
+          "prompt": "Ken ran ____ than Ben.",
+          "options": [
+            "faster",
+            "fastest",
+            "more fast",
+            "fast"
+          ],
+          "answer": "faster",
+          "explanation": "Ken took 10 seconds and Ben took 12 seconds. We compare two people with the comparative form 'faster' followed by 'than'.",
+          "option_feedback": {
+            "fastest": "'Fastest' is the superlative. We use it to compare three or more people, and it does not go with 'than'.",
+            "more fast": "'Fast' is a short adjective, so we add -er. We do not use 'more' with it.",
+            "fast": "'Fast' is the basic form. A sentence with 'than' needs the comparative 'faster'."
+          },
+          "example": "A cheetah runs faster than a horse.",
+          "feedback": {
+            "correct": "Correct! The answer is **faster**.\nKen took 10 seconds and Ben took 12 seconds. We compare two people with the comparative form 'faster' followed by 'than'.\nExample: A cheetah runs faster than a horse.",
+            "wrong": {
+              "fastest": "Not correct. The answer is **faster**.\n'Fastest' is the superlative. We use it to compare three or more people, and it does not go with 'than'.\nKen took 10 seconds and Ben took 12 seconds. We compare two people with the comparative form 'faster' followed by 'than'.\nExample: A cheetah runs faster than a horse.",
+              "more fast": "Not correct. The answer is **faster**.\n'Fast' is a short adjective, so we add -er. We do not use 'more' with it.\nKen took 10 seconds and Ben took 12 seconds. We compare two people with the comparative form 'faster' followed by 'than'.\nExample: A cheetah runs faster than a horse.",
+              "fast": "Not correct. The answer is **faster**.\n'Fast' is the basic form. A sentence with 'than' needs the comparative 'faster'.\nKen took 10 seconds and Ben took 12 seconds. We compare two people with the comparative form 'faster' followed by 'than'.\nExample: A cheetah runs faster than a horse."
+            }
+          }
+        },
+        {
+          "unit_id": "N2",
+          "input": "choice",
+          "prompt": "Amy is the ____ runner of the three.",
+          "options": [
+            "fastest",
+            "faster",
+            "most fast",
+            "fastly"
+          ],
+          "answer": "fastest",
+          "explanation": "Amy took only 9 seconds, less than Ken and Ben. When we compare three people, we use the superlative 'the fastest'.",
+          "option_feedback": {
+            "faster": "'Faster' compares two people. Here we compare all three, so we need 'the' and the -est form.",
+            "most fast": "'Fast' is a short adjective, so the superlative is 'fastest', not 'most fast'.",
+            "fastly": "'Fast' is both an adjective and an adverb and it does not take -ly. The superlative is 'fastest'."
+          },
+          "example": "Ben is the tallest student in our group.",
+          "feedback": {
+            "correct": "Correct! The answer is **fastest**.\nAmy took only 9 seconds, less than Ken and Ben. When we compare three people, we use the superlative 'the fastest'.\nExample: Ben is the tallest student in our group.",
+            "wrong": {
+              "faster": "Not correct. The answer is **fastest**.\n'Faster' compares two people. Here we compare all three, so we need 'the' and the -est form.\nAmy took only 9 seconds, less than Ken and Ben. When we compare three people, we use the superlative 'the fastest'.\nExample: Ben is the tallest student in our group.",
+              "most fast": "Not correct. The answer is **fastest**.\n'Fast' is a short adjective, so the superlative is 'fastest', not 'most fast'.\nAmy took only 9 seconds, less than Ken and Ben. When we compare three people, we use the superlative 'the fastest'.\nExample: Ben is the tallest student in our group.",
+              "fastly": "Not correct. The answer is **fastest**.\n'Fast' is both an adjective and an adverb and it does not take -ly. The superlative is 'fastest'.\nAmy took only 9 seconds, less than Ken and Ben. When we compare three people, we use the superlative 'the fastest'.\nExample: Ben is the tallest student in our group."
+            }
+          }
+        },
+        {
+          "unit_id": "N3",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Ben is taller than Amy.",
+            "Ben is more tall than Amy.",
+            "Ben is tallest than Amy."
+          ],
+          "answer": "Ben is taller than Amy.",
+          "explanation": "Ben is 148 cm and Amy is 144 cm. 'Tall' is a short adjective, so the comparative is 'taller'.",
+          "option_feedback": {
+            "Ben is more tall than Amy.": "We do not use 'more' with short adjectives such as 'tall'. We add -er: 'taller'.",
+            "Ben is tallest than Amy.": "'Tallest' is the superlative and does not go with 'than'. For two people we use 'taller than'."
+          },
+          "example": "My brother is taller than my sister.",
+          "feedback": {
+            "correct": "Correct! The answer is **Ben is taller than Amy.**\nBen is 148 cm and Amy is 144 cm. 'Tall' is a short adjective, so the comparative is 'taller'.\nExample: My brother is taller than my sister.",
+            "wrong": {
+              "Ben is more tall than Amy.": "Not correct. The answer is **Ben is taller than Amy.**\nWe do not use 'more' with short adjectives such as 'tall'. We add -er: 'taller'.\nBen is 148 cm and Amy is 144 cm. 'Tall' is a short adjective, so the comparative is 'taller'.\nExample: My brother is taller than my sister.",
+              "Ben is tallest than Amy.": "Not correct. The answer is **Ben is taller than Amy.**\n'Tallest' is the superlative and does not go with 'than'. For two people we use 'taller than'.\nBen is 148 cm and Amy is 144 cm. 'Tall' is a short adjective, so the comparative is 'taller'.\nExample: My brother is taller than my sister."
+            }
+          }
+        },
+        {
+          "unit_id": "N4",
+          "input": "order",
+          "prompt": "Put the words in order.",
+          "tiles": [
+            "Ken's",
+            "jump",
+            "was",
+            "longer",
+            "than",
+            "Ben's."
+          ],
+          "answer": "Ken's jump was longer than Ben's.",
+          "explanation": "Ken jumped 3.2 m and Ben jumped 2.6 m. The comparative adjective 'longer' comes after 'was' and before 'than'.",
+          "example": "Today's test was easier than yesterday's.",
+          "feedback": {
+            "correct": "Correct! The answer is **Ken's jump was longer than Ben's.**\nKen jumped 3.2 m and Ben jumped 2.6 m. The comparative adjective 'longer' comes after 'was' and before 'than'.\nExample: Today's test was easier than yesterday's.",
+            "wrong": {
+              "_any": "Not correct. The answer is **Ken's jump was longer than Ben's.**\nStart with the thing you compare, then 'was', then the comparative, then 'than' and the second thing.\nKen jumped 3.2 m and Ben jumped 2.6 m. The comparative adjective 'longer' comes after 'was' and before 'than'.\nExample: Today's test was easier than yesterday's."
+            }
+          }
+        },
+        {
+          "unit_id": "N5",
+          "input": "choice",
+          "prompt": "Ken is a ____ jumper than Amy.",
+          "options": [
+            "better",
+            "gooder",
+            "more good",
+            "best"
+          ],
+          "answer": "better",
+          "explanation": "Ken jumped 3.2 m and Amy jumped 3.0 m. 'Good' is irregular, so its comparative is 'better'.",
+          "option_feedback": {
+            "gooder": "'Good' is irregular. We do not add -er; the comparative is 'better'.",
+            "more good": "'Good' has its own comparative form, 'better'. We do not say 'more good'.",
+            "best": "'Best' is the superlative, for three or more. Here we compare only Ken and Amy."
+          },
+          "example": "This year's sports day is better than last year's.",
+          "feedback": {
+            "correct": "Correct! The answer is **better**.\nKen jumped 3.2 m and Amy jumped 3.0 m. 'Good' is irregular, so its comparative is 'better'.\nExample: This year's sports day is better than last year's.",
+            "wrong": {
+              "gooder": "Not correct. The answer is **better**.\n'Good' is irregular. We do not add -er; the comparative is 'better'.\nKen jumped 3.2 m and Amy jumped 3.0 m. 'Good' is irregular, so its comparative is 'better'.\nExample: This year's sports day is better than last year's.",
+              "more good": "Not correct. The answer is **better**.\n'Good' has its own comparative form, 'better'. We do not say 'more good'.\nKen jumped 3.2 m and Amy jumped 3.0 m. 'Good' is irregular, so its comparative is 'better'.\nExample: This year's sports day is better than last year's.",
+              "best": "Not correct. The answer is **better**.\n'Best' is the superlative, for three or more. Here we compare only Ken and Amy.\nKen jumped 3.2 m and Amy jumped 3.0 m. 'Good' is irregular, so its comparative is 'better'.\nExample: This year's sports day is better than last year's."
+            }
+          }
+        }
+      ],
+      "reference": "A1"
+    },
+    {
+      "activity_id": "A3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Write the Sports Day report",
+      "instruction": "Look at the table. Type the missing word or words.",
+      "units": [
+        {
+          "unit_id": "R1",
+          "input": "fill_blanks",
+          "prompt": "Amy ran ____ than Ken.",
+          "answer": [
+            "faster"
+          ],
+          "explanation": "Amy took 9 seconds and Ken took 10 seconds, so Amy was quicker. We compare two people with 'faster than'.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "faster"
+            ]
+          ],
+          "hint": "Use the comparative form of 'fast'.",
+          "mistakes": {
+            "fast": "'Fast' is the basic form. We need the comparative 'faster' before 'than'.",
+            "fastest": "'Fastest' compares three or more people. Here we compare only Amy and Ken.",
+            "more fast": "Short adjectives add -er, so we do not use 'more'."
+          },
+          "example": "A rabbit runs faster than a turtle.",
+          "feedback": {
+            "correct": "Correct! The answer is **faster**.\nAmy took 9 seconds and Ken took 10 seconds, so Amy was quicker. We compare two people with 'faster than'.\nExample: A rabbit runs faster than a turtle.",
+            "wrong": {
+              "_any": "Not correct. The answer is **faster**.\nCompare Amy and Ken with the comparative form of 'fast'.\nAmy took 9 seconds and Ken took 10 seconds, so Amy was quicker. We compare two people with 'faster than'.\nExample: A rabbit runs faster than a turtle.",
+              "fast": "Not correct. The answer is **faster**.\n'Fast' is the basic form. We need the comparative 'faster' before 'than'.\nAmy took 9 seconds and Ken took 10 seconds, so Amy was quicker. We compare two people with 'faster than'.\nExample: A rabbit runs faster than a turtle.",
+              "fastest": "Not correct. The answer is **faster**.\n'Fastest' compares three or more people. Here we compare only Amy and Ken.\nAmy took 9 seconds and Ken took 10 seconds, so Amy was quicker. We compare two people with 'faster than'.\nExample: A rabbit runs faster than a turtle.",
+              "more fast": "Not correct. The answer is **faster**.\nShort adjectives add -er, so we do not use 'more'.\nAmy took 9 seconds and Ken took 10 seconds, so Amy was quicker. We compare two people with 'faster than'.\nExample: A rabbit runs faster than a turtle."
+            }
+          }
+        },
+        {
+          "unit_id": "R2",
+          "input": "fill_blanks",
+          "prompt": "Ben was the ____ of the three runners.",
+          "answer": [
+            "slowest"
+          ],
+          "explanation": "Ben took 12 seconds, more than Amy and Ken. Among three runners, we use the superlative 'the slowest'.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "slowest"
+            ]
+          ],
+          "hint": "Use the superlative form of 'slow'.",
+          "mistakes": {
+            "slower": "'Slower' compares two people. Ben is compared with two others, so we need the superlative.",
+            "slow": "'Slow' is the basic form. After 'the ... of the three' we need 'slowest'.",
+            "most slow": "Short adjectives add -est, so we say 'slowest', not 'most slow'."
+          },
+          "example": "Snails are the slowest animals in my garden.",
+          "feedback": {
+            "correct": "Correct! The answer is **slowest**.\nBen took 12 seconds, more than Amy and Ken. Among three runners, we use the superlative 'the slowest'.\nExample: Snails are the slowest animals in my garden.",
+            "wrong": {
+              "_any": "Not correct. The answer is **slowest**.\nCompare Ben with both other runners: use the superlative form of 'slow'.\nBen took 12 seconds, more than Amy and Ken. Among three runners, we use the superlative 'the slowest'.\nExample: Snails are the slowest animals in my garden.",
+              "slower": "Not correct. The answer is **slowest**.\n'Slower' compares two people. Ben is compared with two others, so we need the superlative.\nBen took 12 seconds, more than Amy and Ken. Among three runners, we use the superlative 'the slowest'.\nExample: Snails are the slowest animals in my garden.",
+              "slow": "Not correct. The answer is **slowest**.\n'Slow' is the basic form. After 'the ... of the three' we need 'slowest'.\nBen took 12 seconds, more than Amy and Ken. Among three runners, we use the superlative 'the slowest'.\nExample: Snails are the slowest animals in my garden.",
+              "most slow": "Not correct. The answer is **slowest**.\nShort adjectives add -est, so we say 'slowest', not 'most slow'.\nBen took 12 seconds, more than Amy and Ken. Among three runners, we use the superlative 'the slowest'.\nExample: Snails are the slowest animals in my garden."
+            }
+          }
+        },
+        {
+          "unit_id": "R3",
+          "input": "fill_blanks",
+          "prompt": "Ben is the ____ student, but his jump was ____ than Ken's.",
+          "answer": [
+            "tallest",
+            "shorter"
+          ],
+          "explanation": "Ben is 148 cm, taller than Amy and Ken, so he is 'the tallest'. His jump of 2.6 m was less than Ken's 3.2 m, so it was 'shorter than' Ken's.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "tallest"
+            ],
+            [
+              "shorter"
+            ]
+          ],
+          "hint": "First blank: superlative of 'tall'. Second blank: comparative of 'short'.",
+          "example": "She is the youngest student, but her work was better than mine.",
+          "feedback": {
+            "correct": "Correct! The answers are **tallest** and **shorter**.\nBen is 148 cm, taller than Amy and Ken, so he is 'the tallest'. His jump of 2.6 m was less than Ken's 3.2 m, so it was 'shorter than' Ken's.\nExample: She is the youngest student, but her work was better than mine.",
+            "wrong": {
+              "_any": "Not correct. The answers are **tallest** and **shorter**.\nUse the superlative of 'tall' for three people, and the comparative of 'short' before 'than'.\nBen is 148 cm, taller than Amy and Ken, so he is 'the tallest'. His jump of 2.6 m was less than Ken's 3.2 m, so it was 'shorter than' Ken's.\nExample: She is the youngest student, but her work was better than mine."
+            }
+          }
+        },
+        {
+          "unit_id": "R4",
+          "input": "fill_blanks",
+          "prompt": "Amy's time was the ____ time in the race.",
+          "answer": [
+            "best"
+          ],
+          "explanation": "Amy's time of 9 seconds was the fastest, so it was the best of the three. 'Good' is irregular: good - better - best.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "best"
+            ]
+          ],
+          "hint": "Use the superlative form of 'good'.",
+          "mistakes": {
+            "goodest": "'Good' is irregular. We do not add -est; the superlative is 'best'.",
+            "better": "'Better' compares two things. Here Amy's time is compared with two other times.",
+            "most good": "'Good' has its own superlative, 'best'. We do not say 'most good'."
+          },
+          "example": "That was the best film I have ever seen.",
+          "feedback": {
+            "correct": "Correct! The answer is **best**.\nAmy's time of 9 seconds was the fastest, so it was the best of the three. 'Good' is irregular: good - better - best.\nExample: That was the best film I have ever seen.",
+            "wrong": {
+              "_any": "Not correct. The answer is **best**.\n'Good' is an irregular adjective, so its superlative has its own form.\nAmy's time of 9 seconds was the fastest, so it was the best of the three. 'Good' is irregular: good - better - best.\nExample: That was the best film I have ever seen.",
+              "goodest": "Not correct. The answer is **best**.\n'Good' is irregular. We do not add -est; the superlative is 'best'.\nAmy's time of 9 seconds was the fastest, so it was the best of the three. 'Good' is irregular: good - better - best.\nExample: That was the best film I have ever seen.",
+              "better": "Not correct. The answer is **best**.\n'Better' compares two things. Here Amy's time is compared with two other times.\nAmy's time of 9 seconds was the fastest, so it was the best of the three. 'Good' is irregular: good - better - best.\nExample: That was the best film I have ever seen.",
+              "most good": "Not correct. The answer is **best**.\n'Good' has its own superlative, 'best'. We do not say 'most good'.\nAmy's time of 9 seconds was the fastest, so it was the best of the three. 'Good' is irregular: good - better - best.\nExample: That was the best film I have ever seen."
+            }
+          }
+        }
+      ],
+      "reference": "A1"
+    },
+    {
+      "activity_id": "A4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can compare two people with a comparative and 'than'.",
+        "I can compare three or more with the superlative.",
+        "I can use good, better and best correctly."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "Sports Day Report",
+    "lines": [
+      "Amy ran faster than Ken.",
+      "Ben was the slowest of the three runners.",
+      "Ben is the tallest student, but his jump was shorter than Ken's.",
+      "Amy's time was the best time in the race."
+    ]
+  },
+  "content_version": "2.0",
+  "review_status": "draft_for_teacher_review"
+}

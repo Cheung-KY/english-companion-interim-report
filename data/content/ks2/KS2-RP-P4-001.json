@@ -1,0 +1,431 @@
+{
+  "item_id": "KS2-RP-P4-001",
+  "item_type": "role_play_scenario",
+  "key_stage": "KS2",
+  "grade_level": "P4",
+  "title": "At the School Library",
+  "learning_targets": {
+    "strand": "Interpersonal Strand",
+    "target_wording_from_guide": "to get things done",
+    "objectives_paraphrased": [
+      "Ask politely to borrow a book and ask about borrowing time",
+      "Ask whether the library has books on a topic",
+      "Thank someone and apologise politely"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils use polite English to borrow books and ask for help in the school library, so that they can get what they need and follow library rules (getting things done).",
+    "context": "It is lunch time. Mei and Tom visit the school library. Mrs Lee, the librarian, helps them. You choose to be Mei or Tom, and the companion plays the other characters.",
+    "mode_of_thinking_and_doing": "Thinking: read the rules, decide what you want to say and which words are polite. Doing: act out the role play by choosing the best words for each turn.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the library rules and the useful phrases.",
+        "knowledge_and_skills_used": "Reading a notice; polite request language"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Check three facts about the rules. The rules stay on the screen.",
+        "knowledge_and_skills_used": "Finding information; numbers and time"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Choose to be Mei or Tom and act out the library role play. On your turns, choose the best words. The rules stay on the screen.",
+        "knowledge_and_skills_used": "Role-taking; polite requests; listening to three characters"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Read your finished conversation aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A completed library conversation in which you ask politely, ask for information, thank Mrs Lee and apologise."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Polite requests: I would like to ..., please.",
+      "Questions: Do you have any ...? How long can I ...?"
+    ],
+    "vocabulary": [
+      "borrow",
+      "library card",
+      "shelf",
+      "return",
+      "quietly"
+    ],
+    "note": "Key phrases are practised inside the dialogue."
+  },
+  "activities": [
+    {
+      "activity_id": "D1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Rules and useful phrases",
+      "instruction": "Read the rules. Read the useful phrases aloud.",
+      "display": {
+        "type": "key_phrases",
+        "title": "Library rules and useful phrases",
+        "notes": [
+          "You can borrow 3 books for 14 days.",
+          "Show your library card.",
+          "Please speak quietly in the library.",
+          "Return books on time."
+        ],
+        "key_language_points": [
+          {
+            "pattern": "I would like to borrow ..., please.",
+            "meaning": "a polite way to ask to take a book home",
+            "example": "I would like to borrow this book, please."
+          },
+          {
+            "pattern": "Do you have any books about ...?",
+            "meaning": "asking if the library has books on a topic",
+            "example": "Do you have any books about sharks?"
+          },
+          {
+            "pattern": "How long can I keep it?",
+            "meaning": "asking how many days you can keep a book",
+            "example": "How long can I keep the book?"
+          },
+          {
+            "pattern": "Thank you very much.",
+            "meaning": "a warm and polite thank you",
+            "example": "Thank you very much for your help."
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "D2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Check the library rules",
+      "instruction": "Look at the rules. Then choose.",
+      "units": [
+        {
+          "unit_id": "O1",
+          "input": "choice",
+          "prompt": "How many books can you borrow?",
+          "options": [
+            "2",
+            "3",
+            "5"
+          ],
+          "answer": "3",
+          "explanation": "The notice says: 'You can borrow 3 books for 14 days.'",
+          "option_feedback": {
+            "2": "Two is too few. The rules say you can borrow 3 books.",
+            "5": "Five is too many. The rules say you can borrow 3 books."
+          },
+          "example": "I can borrow three books this week.",
+          "feedback": {
+            "correct": "Correct! The answer is **3**.\nThe notice says: 'You can borrow 3 books for 14 days.'\nExample: I can borrow three books this week.",
+            "wrong": {
+              "2": "Not correct. The answer is **3**.\nTwo is too few. The rules say you can borrow 3 books.\nThe notice says: 'You can borrow 3 books for 14 days.'\nExample: I can borrow three books this week.",
+              "5": "Not correct. The answer is **3**.\nFive is too many. The rules say you can borrow 3 books.\nThe notice says: 'You can borrow 3 books for 14 days.'\nExample: I can borrow three books this week."
+            }
+          }
+        },
+        {
+          "unit_id": "O2",
+          "input": "choice",
+          "prompt": "How long can you keep a book?",
+          "options": [
+            "7 days",
+            "14 days",
+            "one month"
+          ],
+          "answer": "14 days",
+          "explanation": "The notice says you can borrow 3 books for 14 days, which is two weeks.",
+          "option_feedback": {
+            "7 days": "Seven days is one week. The rules say 14 days.",
+            "one month": "A month is too long. The rules say 14 days."
+          },
+          "example": "I must return the book in 14 days.",
+          "feedback": {
+            "correct": "Correct! The answer is **14 days**.\nThe notice says you can borrow 3 books for 14 days, which is two weeks.\nExample: I must return the book in 14 days.",
+            "wrong": {
+              "7 days": "Not correct. The answer is **14 days**.\nSeven days is one week. The rules say 14 days.\nThe notice says you can borrow 3 books for 14 days, which is two weeks.\nExample: I must return the book in 14 days.",
+              "one month": "Not correct. The answer is **14 days**.\nA month is too long. The rules say 14 days.\nThe notice says you can borrow 3 books for 14 days, which is two weeks.\nExample: I must return the book in 14 days."
+            }
+          }
+        },
+        {
+          "unit_id": "O3",
+          "input": "choice",
+          "prompt": "What should you do in the library?",
+          "options": [
+            "speak quietly",
+            "run to the shelves",
+            "eat your lunch"
+          ],
+          "answer": "speak quietly",
+          "explanation": "The notice says: 'Please speak quietly in the library.'",
+          "option_feedback": {
+            "run to the shelves": "The notice does not allow running. It asks you to speak quietly.",
+            "eat your lunch": "The notice does not say you can eat in the library. It asks you to speak quietly."
+          },
+          "example": "Please speak quietly in the library.",
+          "feedback": {
+            "correct": "Correct! The answer is **speak quietly**.\nThe notice says: 'Please speak quietly in the library.'\nExample: Please speak quietly in the library.",
+            "wrong": {
+              "run to the shelves": "Not correct. The answer is **speak quietly**.\nThe notice does not allow running. It asks you to speak quietly.\nThe notice says: 'Please speak quietly in the library.'\nExample: Please speak quietly in the library.",
+              "eat your lunch": "Not correct. The answer is **speak quietly**.\nThe notice does not say you can eat in the library. It asks you to speak quietly.\nThe notice says: 'Please speak quietly in the library.'\nExample: Please speak quietly in the library."
+            }
+          }
+        }
+      ],
+      "reference": "D1"
+    },
+    {
+      "activity_id": "D3",
+      "stage": "task",
+      "kind": "role_play",
+      "title": "Role play: At the school library",
+      "instruction": "Choose Mei or Tom. The companion plays the other characters. On your turns, choose the best words.",
+      "roles": [
+        {
+          "role_id": "L",
+          "name": "Mrs Lee",
+          "description": "the librarian",
+          "learner_role": false
+        },
+        {
+          "role_id": "M",
+          "name": "Mei",
+          "description": "borrows a book about space",
+          "learner_role": true
+        },
+        {
+          "role_id": "T",
+          "name": "Tom",
+          "description": "looks for books about sharks",
+          "learner_role": true
+        }
+      ],
+      "script": [
+        {
+          "turn": 1,
+          "role": "L",
+          "line": "Good morning, Mei and Tom. How can I help you?",
+          "function": "greeting and offering help"
+        },
+        {
+          "turn": 2,
+          "role": "M",
+          "line": "Good morning, Mrs Lee. I would like to borrow this book about space, please.",
+          "function": "making a polite request",
+          "unit_id": "T2"
+        },
+        {
+          "turn": 3,
+          "role": "L",
+          "line": "Of course. May I see your library card, please?",
+          "function": "asking for the card"
+        },
+        {
+          "turn": 4,
+          "role": "M",
+          "line": "Here it is. How long can I keep the book?",
+          "function": "asking about time",
+          "unit_id": "T4"
+        },
+        {
+          "turn": 5,
+          "role": "L",
+          "line": "You can keep it for 14 days. Please return it on time.",
+          "function": "giving information"
+        },
+        {
+          "turn": 6,
+          "role": "T",
+          "line": "Excuse me, Mrs Lee. Do you have any books about sharks?",
+          "function": "asking for information",
+          "unit_id": "T6"
+        },
+        {
+          "turn": 7,
+          "role": "L",
+          "line": "Yes, we do. They are on the second shelf, next to the window.",
+          "function": "giving directions"
+        },
+        {
+          "turn": 8,
+          "role": "T",
+          "line": "Thank you very much. I will have a look.",
+          "function": "thanking politely",
+          "unit_id": "T8"
+        },
+        {
+          "turn": 9,
+          "role": "L",
+          "line": "You're welcome. Please remember to speak quietly.",
+          "function": "reminding politely"
+        },
+        {
+          "turn": 10,
+          "role": "M and T",
+          "line": "Sorry, Mrs Lee. We will be quiet.",
+          "function": "apologising and promising",
+          "unit_id": "T10"
+        }
+      ],
+      "units": [
+        {
+          "unit_id": "T2",
+          "input": "choice",
+          "prompt": "Mei wants to ask politely to take a book home. What does she say?",
+          "options": [
+            "Good morning, Mrs Lee. I would like to borrow this book about space, please.",
+            "Give me this book.",
+            "I want to take the book home."
+          ],
+          "answer": "Good morning, Mrs Lee. I would like to borrow this book about space, please.",
+          "explanation": "It greets the librarian and uses 'I would like to ..., please', which is a polite request.",
+          "option_feedback": {
+            "Give me this book.": "This sounds like an order. A polite request with 'I would like to ..., please' is better.",
+            "I want to take the book home.": "This tells Mrs Lee what you want but does not greet her or ask politely."
+          },
+          "example": "Good afternoon. I would like to borrow two books, please.",
+          "feedback": {
+            "correct": "Correct! The answer is **Good morning, Mrs Lee. I would like to borrow this book about space, please.**\nIt greets the librarian and uses 'I would like to ..., please', which is a polite request.\nExample: Good afternoon. I would like to borrow two books, please.",
+            "wrong": {
+              "Give me this book.": "Not correct. The answer is **Good morning, Mrs Lee. I would like to borrow this book about space, please.**\nThis sounds like an order. A polite request with 'I would like to ..., please' is better.\nIt greets the librarian and uses 'I would like to ..., please', which is a polite request.\nExample: Good afternoon. I would like to borrow two books, please.",
+              "I want to take the book home.": "Not correct. The answer is **Good morning, Mrs Lee. I would like to borrow this book about space, please.**\nThis tells Mrs Lee what you want but does not greet her or ask politely.\nIt greets the librarian and uses 'I would like to ..., please', which is a polite request.\nExample: Good afternoon. I would like to borrow two books, please."
+            }
+          }
+        },
+        {
+          "unit_id": "T4",
+          "input": "choice",
+          "prompt": "Mei wants to know how many days she can keep the book. What does she say?",
+          "options": [
+            "Here it is. How long can I keep the book?",
+            "Here it is. How many books can I keep?",
+            "Here it is. Where can I keep the book?"
+          ],
+          "answer": "Here it is. How long can I keep the book?",
+          "explanation": "'How long' asks about time, and Mei wants to know the number of days.",
+          "option_feedback": {
+            "Here it is. How many books can I keep?": "'How many' asks about a number of books, not the time.",
+            "Here it is. Where can I keep the book?": "'Where' asks about a place, not about time."
+          },
+          "example": "How long can I keep this magazine?",
+          "feedback": {
+            "correct": "Correct! The answer is **Here it is. How long can I keep the book?**\n'How long' asks about time, and Mei wants to know the number of days.\nExample: How long can I keep this magazine?",
+            "wrong": {
+              "Here it is. How many books can I keep?": "Not correct. The answer is **Here it is. How long can I keep the book?**\n'How many' asks about a number of books, not the time.\n'How long' asks about time, and Mei wants to know the number of days.\nExample: How long can I keep this magazine?",
+              "Here it is. Where can I keep the book?": "Not correct. The answer is **Here it is. How long can I keep the book?**\n'Where' asks about a place, not about time.\n'How long' asks about time, and Mei wants to know the number of days.\nExample: How long can I keep this magazine?"
+            }
+          }
+        },
+        {
+          "unit_id": "T6",
+          "input": "choice",
+          "prompt": "Tom wants to ask if the library has books about sharks. What does he say?",
+          "options": [
+            "Excuse me, Mrs Lee. Do you have any books about sharks?",
+            "Where is the shark?",
+            "Excuse me. Sharks books have you?"
+          ],
+          "answer": "Excuse me, Mrs Lee. Do you have any books about sharks?",
+          "explanation": "'Excuse me' gets her attention and 'Do you have any books about ...?' is the correct question form.",
+          "option_feedback": {
+            "Where is the shark?": "This asks about a shark, not about books, and it is not polite enough.",
+            "Excuse me. Sharks books have you?": "The word order is wrong. A question should start with 'Do you have ...?'."
+          },
+          "example": "Do you have any books about robots?",
+          "feedback": {
+            "correct": "Correct! The answer is **Excuse me, Mrs Lee. Do you have any books about sharks?**\n'Excuse me' gets her attention and 'Do you have any books about ...?' is the correct question form.\nExample: Do you have any books about robots?",
+            "wrong": {
+              "Where is the shark?": "Not correct. The answer is **Excuse me, Mrs Lee. Do you have any books about sharks?**\nThis asks about a shark, not about books, and it is not polite enough.\n'Excuse me' gets her attention and 'Do you have any books about ...?' is the correct question form.\nExample: Do you have any books about robots?",
+              "Excuse me. Sharks books have you?": "Not correct. The answer is **Excuse me, Mrs Lee. Do you have any books about sharks?**\nThe word order is wrong. A question should start with 'Do you have ...?'.\n'Excuse me' gets her attention and 'Do you have any books about ...?' is the correct question form.\nExample: Do you have any books about robots?"
+            }
+          }
+        },
+        {
+          "unit_id": "T8",
+          "input": "choice",
+          "prompt": "Tom wants to thank Mrs Lee politely and say he will look at the shelf. What does he say?",
+          "options": [
+            "Thank you very much. I will have a look.",
+            "Okay.",
+            "I do not need your help."
+          ],
+          "answer": "Thank you very much. I will have a look.",
+          "explanation": "It thanks her warmly and tells her what Tom will do next.",
+          "option_feedback": {
+            "Okay.": "This is too short. After help, we should say thank you.",
+            "I do not need your help.": "This sounds rude. Mrs Lee has just helped Tom, so a thank you is better."
+          },
+          "example": "Thank you very much for your help.",
+          "feedback": {
+            "correct": "Correct! The answer is **Thank you very much. I will have a look.**\nIt thanks her warmly and tells her what Tom will do next.\nExample: Thank you very much for your help.",
+            "wrong": {
+              "Okay.": "Not correct. The answer is **Thank you very much. I will have a look.**\nThis is too short. After help, we should say thank you.\nIt thanks her warmly and tells her what Tom will do next.\nExample: Thank you very much for your help.",
+              "I do not need your help.": "Not correct. The answer is **Thank you very much. I will have a look.**\nThis sounds rude. Mrs Lee has just helped Tom, so a thank you is better.\nIt thanks her warmly and tells her what Tom will do next.\nExample: Thank you very much for your help."
+            }
+          }
+        },
+        {
+          "unit_id": "T10",
+          "input": "choice",
+          "prompt": "Mei and Tom want to say sorry and promise to be quiet. What do they say?",
+          "options": [
+            "Sorry, Mrs Lee. We will be quiet.",
+            "Sorry. We are talking.",
+            "No, thank you."
+          ],
+          "answer": "Sorry, Mrs Lee. We will be quiet.",
+          "explanation": "It says sorry and promises to be quiet, which answers Mrs Lee's reminder.",
+          "option_feedback": {
+            "Sorry. We are talking.": "This says sorry but does not promise to be quiet.",
+            "No, thank you.": "Mrs Lee did not offer anything. She reminded them to speak quietly."
+          },
+          "example": "Sorry, Mr Lau. We will walk slowly.",
+          "feedback": {
+            "correct": "Correct! The answer is **Sorry, Mrs Lee. We will be quiet.**\nIt says sorry and promises to be quiet, which answers Mrs Lee's reminder.\nExample: Sorry, Mr Lau. We will walk slowly.",
+            "wrong": {
+              "Sorry. We are talking.": "Not correct. The answer is **Sorry, Mrs Lee. We will be quiet.**\nThis says sorry but does not promise to be quiet.\nIt says sorry and promises to be quiet, which answers Mrs Lee's reminder.\nExample: Sorry, Mr Lau. We will walk slowly.",
+              "No, thank you.": "Not correct. The answer is **Sorry, Mrs Lee. We will be quiet.**\nMrs Lee did not offer anything. She reminded them to speak quietly.\nIt says sorry and promises to be quiet, which answers Mrs Lee's reminder.\nExample: Sorry, Mr Lau. We will walk slowly."
+            }
+          }
+        }
+      ],
+      "reference": "D1"
+    },
+    {
+      "activity_id": "D4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can ask politely to borrow something.",
+        "I can ask for information in a polite question.",
+        "I can thank someone and say sorry politely."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "My Library Conversation",
+    "lines": [
+      "Mrs Lee: Good morning, Mei and Tom. How can I help you?",
+      "Mei: Good morning, Mrs Lee. I would like to borrow this book about space, please.",
+      "Mrs Lee: Of course. May I see your library card, please?",
+      "Mei: Here it is. How long can I keep the book?",
+      "Mrs Lee: You can keep it for 14 days. Please return it on time.",
+      "Tom: Excuse me, Mrs Lee. Do you have any books about sharks?",
+      "Mrs Lee: Yes, we do. They are on the second shelf, next to the window.",
+      "Tom: Thank you very much. I will have a look.",
+      "Mrs Lee: You're welcome. Please remember to speak quietly.",
+      "Mei and Tom: Sorry, Mrs Lee. We will be quiet."
+    ]
+  },
+  "content_version": "2.0",
+  "review_status": "draft_for_teacher_review"
+}

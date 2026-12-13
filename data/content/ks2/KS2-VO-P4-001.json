@@ -1,0 +1,600 @@
+{
+  "item_id": "KS2-VO-P4-001",
+  "item_type": "vocabulary_exploration_task",
+  "key_stage": "KS2",
+  "grade_level": "P4",
+  "title": "Hobbies and Free Time",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to explore, express and apply ideas",
+    "objectives_paraphrased": [
+      "Understand and use eight hobby words with a picture, a meaning and an example",
+      "Match words with meanings and choose correct sentences",
+      "Complete sentences about hobbies using a word box (typing is allowed)"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils learn eight hobby words and use them in sentences, so that they can talk about what people like to do in their free time (exploring and expressing ideas).",
+    "context": "Your class is making a Hobby Club poster. Each pupil needs the right words to describe the hobbies in the club.",
+    "mode_of_thinking_and_doing": "Thinking: use meanings and clues to decide which word fits. Doing: match, solve riddles, choose sentences and finish sentences from a word box.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the hobby words, four at a time. Look at each picture, meaning and example.",
+        "knowledge_and_skills_used": "Using pictures and definitions; reading example sentences"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Match four words with their meanings.",
+        "knowledge_and_skills_used": "Reading definitions; matching words and meanings"
+      },
+      {
+        "step": 3,
+        "stage": "during",
+        "student_action": "Solve three riddles and choose two correct sentences.",
+        "knowledge_and_skills_used": "Using clues; judging whether a sentence is true"
+      },
+      {
+        "step": 4,
+        "stage": "task",
+        "student_action": "Finish three hobby sentences from the word box (you may also type).",
+        "knowledge_and_skills_used": "Using a word in a sentence; spelling"
+      },
+      {
+        "step": 5,
+        "stage": "after",
+        "student_action": "Read your finished sentences aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "Three finished hobby sentences for the Hobby Club poster."
+  },
+  "language_focus": {
+    "vocabulary": [
+      "swimming",
+      "painting",
+      "chess",
+      "cycling",
+      "cooking",
+      "dancing",
+      "gardening",
+      "collecting"
+    ],
+    "grammar_items": [
+      "-ing words as nouns for hobbies: I like swimming."
+    ],
+    "note": "Words are met with a picture, a meaning and an example first, then practised and used."
+  },
+  "activities": [
+    {
+      "activity_id": "V1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Meet the hobby words",
+      "instruction": "Look at the pictures. Read each meaning and example.",
+      "display": {
+        "type": "word_cards",
+        "per_page": 4,
+        "words": [
+          {
+            "word_id": "W1",
+            "word": "swimming",
+            "part_of_speech": "noun",
+            "definition": "moving through water by using your arms and legs",
+            "example_sentences": [
+              "I go swimming every Saturday morning."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/swimming.jpg",
+              "emoji": "🏊",
+              "alt": "swimming"
+            }
+          },
+          {
+            "word_id": "W2",
+            "word": "painting",
+            "part_of_speech": "noun",
+            "definition": "making a picture with brushes and colours",
+            "example_sentences": [
+              "My sister enjoys painting flowers and animals."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/painting.jpg",
+              "emoji": "🎨",
+              "alt": "painting"
+            }
+          },
+          {
+            "word_id": "W3",
+            "word": "chess",
+            "part_of_speech": "noun",
+            "definition": "a board game for two players with black and white pieces",
+            "example_sentences": [
+              "My grandfather taught me how to play chess."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/chess.jpg",
+              "emoji": "♟️",
+              "alt": "chess"
+            }
+          },
+          {
+            "word_id": "W4",
+            "word": "cycling",
+            "part_of_speech": "noun",
+            "definition": "riding a bicycle for fun or exercise",
+            "example_sentences": [
+              "We go cycling by the sea on Sundays."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/cycling.jpg",
+              "emoji": "🚴",
+              "alt": "cycling"
+            }
+          },
+          {
+            "word_id": "W5",
+            "word": "cooking",
+            "part_of_speech": "noun",
+            "definition": "making food ready to eat by heating or mixing it",
+            "example_sentences": [
+              "Dad's favourite hobby is cooking dinner for us."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/cooking.jpg",
+              "emoji": "🍳",
+              "alt": "cooking"
+            }
+          },
+          {
+            "word_id": "W6",
+            "word": "dancing",
+            "part_of_speech": "noun",
+            "definition": "moving your body to music",
+            "example_sentences": [
+              "She loves dancing at the school concert."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/dancing.jpg",
+              "emoji": "💃",
+              "alt": "dancing"
+            }
+          },
+          {
+            "word_id": "W7",
+            "word": "gardening",
+            "part_of_speech": "noun",
+            "definition": "growing flowers, vegetables or plants outside",
+            "example_sentences": [
+              "Grandma likes gardening on her small balcony."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/gardening.jpg",
+              "emoji": "🌱",
+              "alt": "gardening"
+            }
+          },
+          {
+            "word_id": "W8",
+            "word": "collecting",
+            "part_of_speech": "noun",
+            "definition": "keeping things of one kind, such as stamps or stickers",
+            "example_sentences": [
+              "He enjoys collecting stamps from different countries."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/collecting.jpg",
+              "emoji": "📮",
+              "alt": "collecting"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "V2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Match the word and its meaning",
+      "instruction": "Click the right meaning.",
+      "units": [
+        {
+          "unit_id": "M1",
+          "input": "choice",
+          "prompt": "What does 'chess' mean?",
+          "options": [
+            "making a picture with brushes and colours",
+            "a board game for two players with black and white pieces",
+            "moving your body to music"
+          ],
+          "answer": "a board game for two players with black and white pieces",
+          "explanation": "'Chess' means a board game for two players with black and white pieces.",
+          "option_feedback": {
+            "moving your body to music": "That meaning is for 'dancing': moving your body to music.",
+            "making a picture with brushes and colours": "That meaning is for 'painting': making a picture with brushes and colours."
+          },
+          "example": "My grandfather taught me how to play chess.",
+          "feedback": {
+            "correct": "Correct! The answer is **a board game for two players with black and white pieces**.\n'Chess' means a board game for two players with black and white pieces.\nExample: My grandfather taught me how to play chess.",
+            "wrong": {
+              "moving your body to music": "Not correct. The answer is **a board game for two players with black and white pieces**.\nThat meaning is for 'dancing': moving your body to music.\n'Chess' means a board game for two players with black and white pieces.\nExample: My grandfather taught me how to play chess.",
+              "making a picture with brushes and colours": "Not correct. The answer is **a board game for two players with black and white pieces**.\nThat meaning is for 'painting': making a picture with brushes and colours.\n'Chess' means a board game for two players with black and white pieces.\nExample: My grandfather taught me how to play chess."
+            }
+          }
+        },
+        {
+          "unit_id": "M2",
+          "input": "choice",
+          "prompt": "What does 'cycling' mean?",
+          "options": [
+            "moving through water by using your arms and legs",
+            "riding a bicycle for fun or exercise",
+            "making food ready to eat by heating or mixing it"
+          ],
+          "answer": "riding a bicycle for fun or exercise",
+          "explanation": "'Cycling' means riding a bicycle for fun or exercise.",
+          "option_feedback": {
+            "making food ready to eat by heating or mixing it": "That meaning is for 'cooking': making food ready to eat by heating or mixing it.",
+            "moving through water by using your arms and legs": "That meaning is for 'swimming': moving through water by using your arms and legs."
+          },
+          "example": "We go cycling by the sea on Sundays.",
+          "feedback": {
+            "correct": "Correct! The answer is **riding a bicycle for fun or exercise**.\n'Cycling' means riding a bicycle for fun or exercise.\nExample: We go cycling by the sea on Sundays.",
+            "wrong": {
+              "making food ready to eat by heating or mixing it": "Not correct. The answer is **riding a bicycle for fun or exercise**.\nThat meaning is for 'cooking': making food ready to eat by heating or mixing it.\n'Cycling' means riding a bicycle for fun or exercise.\nExample: We go cycling by the sea on Sundays.",
+              "moving through water by using your arms and legs": "Not correct. The answer is **riding a bicycle for fun or exercise**.\nThat meaning is for 'swimming': moving through water by using your arms and legs.\n'Cycling' means riding a bicycle for fun or exercise.\nExample: We go cycling by the sea on Sundays."
+            }
+          }
+        },
+        {
+          "unit_id": "M3",
+          "input": "choice",
+          "prompt": "What does 'gardening' mean?",
+          "options": [
+            "a board game for two players with black and white pieces",
+            "growing flowers, vegetables or plants outside",
+            "keeping things of one kind, such as stamps or stickers"
+          ],
+          "answer": "growing flowers, vegetables or plants outside",
+          "explanation": "'Gardening' means growing flowers, vegetables or plants outside.",
+          "option_feedback": {
+            "keeping things of one kind, such as stamps or stickers": "That meaning is for 'collecting': keeping things of one kind, such as stamps or stickers.",
+            "a board game for two players with black and white pieces": "That meaning is for 'chess': a board game for two players with black and white pieces."
+          },
+          "example": "Grandma likes gardening on her small balcony.",
+          "feedback": {
+            "correct": "Correct! The answer is **growing flowers, vegetables or plants outside**.\n'Gardening' means growing flowers, vegetables or plants outside.\nExample: Grandma likes gardening on her small balcony.",
+            "wrong": {
+              "keeping things of one kind, such as stamps or stickers": "Not correct. The answer is **growing flowers, vegetables or plants outside**.\nThat meaning is for 'collecting': keeping things of one kind, such as stamps or stickers.\n'Gardening' means growing flowers, vegetables or plants outside.\nExample: Grandma likes gardening on her small balcony.",
+              "a board game for two players with black and white pieces": "Not correct. The answer is **growing flowers, vegetables or plants outside**.\nThat meaning is for 'chess': a board game for two players with black and white pieces.\n'Gardening' means growing flowers, vegetables or plants outside.\nExample: Grandma likes gardening on her small balcony."
+            }
+          }
+        },
+        {
+          "unit_id": "M4",
+          "input": "choice",
+          "prompt": "What does 'collecting' mean?",
+          "options": [
+            "growing flowers, vegetables or plants outside",
+            "keeping things of one kind, such as stamps or stickers",
+            "riding a bicycle for fun or exercise"
+          ],
+          "answer": "keeping things of one kind, such as stamps or stickers",
+          "explanation": "'Collecting' means keeping things of one kind, such as stamps or stickers.",
+          "option_feedback": {
+            "riding a bicycle for fun or exercise": "That meaning is for 'cycling': riding a bicycle for fun or exercise.",
+            "growing flowers, vegetables or plants outside": "That meaning is for 'gardening': growing flowers, vegetables or plants outside."
+          },
+          "example": "He enjoys collecting stamps from different countries.",
+          "feedback": {
+            "correct": "Correct! The answer is **keeping things of one kind, such as stamps or stickers**.\n'Collecting' means keeping things of one kind, such as stamps or stickers.\nExample: He enjoys collecting stamps from different countries.",
+            "wrong": {
+              "riding a bicycle for fun or exercise": "Not correct. The answer is **keeping things of one kind, such as stamps or stickers**.\nThat meaning is for 'cycling': riding a bicycle for fun or exercise.\n'Collecting' means keeping things of one kind, such as stamps or stickers.\nExample: He enjoys collecting stamps from different countries.",
+              "growing flowers, vegetables or plants outside": "Not correct. The answer is **keeping things of one kind, such as stamps or stickers**.\nThat meaning is for 'gardening': growing flowers, vegetables or plants outside.\n'Collecting' means keeping things of one kind, such as stamps or stickers.\nExample: He enjoys collecting stamps from different countries."
+            }
+          }
+        }
+      ],
+      "style": "matching"
+    },
+    {
+      "activity_id": "V3",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Riddles",
+      "instruction": "Read the riddle. Click the hobby.",
+      "units": [
+        {
+          "unit_id": "R1",
+          "input": "choice",
+          "prompt": "You need paper, brushes and colours. Which hobby is it?",
+          "options": [
+            "painting",
+            "chess",
+            "cooking",
+            "collecting"
+          ],
+          "answer": "painting",
+          "explanation": "Painting is making a picture with brushes and colours.",
+          "option_feedback": {
+            "chess": "Chess needs a board and pieces, not brushes.",
+            "cooking": "Cooking is about making food, not pictures.",
+            "collecting": "Collecting means keeping things like stamps, not making pictures."
+          },
+          "example": "My sister enjoys painting flowers and animals.",
+          "feedback": {
+            "correct": "Correct! The answer is **painting**.\nPainting is making a picture with brushes and colours.\nExample: My sister enjoys painting flowers and animals.",
+            "wrong": {
+              "chess": "Not correct. The answer is **painting**.\nChess needs a board and pieces, not brushes.\nPainting is making a picture with brushes and colours.\nExample: My sister enjoys painting flowers and animals.",
+              "cooking": "Not correct. The answer is **painting**.\nCooking is about making food, not pictures.\nPainting is making a picture with brushes and colours.\nExample: My sister enjoys painting flowers and animals.",
+              "collecting": "Not correct. The answer is **painting**.\nCollecting means keeping things like stamps, not making pictures.\nPainting is making a picture with brushes and colours.\nExample: My sister enjoys painting flowers and animals."
+            }
+          }
+        },
+        {
+          "unit_id": "R2",
+          "input": "choice",
+          "prompt": "You need a bicycle and a safe path. Which hobby is it?",
+          "options": [
+            "cycling",
+            "swimming",
+            "dancing",
+            "gardening"
+          ],
+          "answer": "cycling",
+          "explanation": "Cycling is riding a bicycle for fun or exercise.",
+          "option_feedback": {
+            "swimming": "Swimming needs water, not a bicycle.",
+            "dancing": "Dancing needs music, not a bicycle.",
+            "gardening": "Gardening needs plants and soil, not a bicycle."
+          },
+          "example": "We go cycling by the sea on Sundays.",
+          "feedback": {
+            "correct": "Correct! The answer is **cycling**.\nCycling is riding a bicycle for fun or exercise.\nExample: We go cycling by the sea on Sundays.",
+            "wrong": {
+              "swimming": "Not correct. The answer is **cycling**.\nSwimming needs water, not a bicycle.\nCycling is riding a bicycle for fun or exercise.\nExample: We go cycling by the sea on Sundays.",
+              "dancing": "Not correct. The answer is **cycling**.\nDancing needs music, not a bicycle.\nCycling is riding a bicycle for fun or exercise.\nExample: We go cycling by the sea on Sundays.",
+              "gardening": "Not correct. The answer is **cycling**.\nGardening needs plants and soil, not a bicycle.\nCycling is riding a bicycle for fun or exercise.\nExample: We go cycling by the sea on Sundays."
+            }
+          }
+        },
+        {
+          "unit_id": "R3",
+          "input": "choice",
+          "prompt": "You need seeds, soil and water. Which hobby is it?",
+          "options": [
+            "gardening",
+            "cooking",
+            "chess",
+            "dancing"
+          ],
+          "answer": "gardening",
+          "explanation": "Gardening is growing flowers, vegetables or plants outside.",
+          "option_feedback": {
+            "cooking": "Cooking needs food and a kitchen, not seeds and soil.",
+            "chess": "Chess needs a board and pieces.",
+            "dancing": "Dancing needs music and space to move."
+          },
+          "example": "Grandma likes gardening on her small balcony.",
+          "feedback": {
+            "correct": "Correct! The answer is **gardening**.\nGardening is growing flowers, vegetables or plants outside.\nExample: Grandma likes gardening on her small balcony.",
+            "wrong": {
+              "cooking": "Not correct. The answer is **gardening**.\nCooking needs food and a kitchen, not seeds and soil.\nGardening is growing flowers, vegetables or plants outside.\nExample: Grandma likes gardening on her small balcony.",
+              "chess": "Not correct. The answer is **gardening**.\nChess needs a board and pieces.\nGardening is growing flowers, vegetables or plants outside.\nExample: Grandma likes gardening on her small balcony.",
+              "dancing": "Not correct. The answer is **gardening**.\nDancing needs music and space to move.\nGardening is growing flowers, vegetables or plants outside.\nExample: Grandma likes gardening on her small balcony."
+            }
+          }
+        }
+      ],
+      "style": "riddle"
+    },
+    {
+      "activity_id": "V4",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Choose the correct sentence",
+      "instruction": "Click the sentence that is correct.",
+      "units": [
+        {
+          "unit_id": "C1",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Painting needs brushes and colours.",
+            "Chess needs a swimming pool.",
+            "Cycling needs a kitchen."
+          ],
+          "answer": "Painting needs brushes and colours.",
+          "explanation": "This sentence is true: people use brushes and colours when they paint.",
+          "option_feedback": {
+            "Chess needs a swimming pool.": "Chess is a board game. It needs a board and pieces, not a pool.",
+            "Cycling needs a kitchen.": "Cycling needs a bicycle, not a kitchen."
+          },
+          "example": "My sister enjoys painting flowers and animals.",
+          "feedback": {
+            "correct": "Correct! The answer is **Painting needs brushes and colours.**\nThis sentence is true: people use brushes and colours when they paint.\nExample: My sister enjoys painting flowers and animals.",
+            "wrong": {
+              "Chess needs a swimming pool.": "Not correct. The answer is **Painting needs brushes and colours.**\nChess is a board game. It needs a board and pieces, not a pool.\nThis sentence is true: people use brushes and colours when they paint.\nExample: My sister enjoys painting flowers and animals.",
+              "Cycling needs a kitchen.": "Not correct. The answer is **Painting needs brushes and colours.**\nCycling needs a bicycle, not a kitchen.\nThis sentence is true: people use brushes and colours when they paint.\nExample: My sister enjoys painting flowers and animals."
+            }
+          }
+        },
+        {
+          "unit_id": "C2",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Dancing is moving your body to music.",
+            "Dancing is growing flowers outside.",
+            "Dancing is moving through water."
+          ],
+          "answer": "Dancing is moving your body to music.",
+          "explanation": "Dancing means moving your body to music.",
+          "option_feedback": {
+            "Dancing is growing flowers outside.": "Growing flowers outside is gardening, not dancing.",
+            "Dancing is moving through water.": "Moving through water is swimming, not dancing."
+          },
+          "example": "She loves dancing at the school concert.",
+          "feedback": {
+            "correct": "Correct! The answer is **Dancing is moving your body to music.**\nDancing means moving your body to music.\nExample: She loves dancing at the school concert.",
+            "wrong": {
+              "Dancing is growing flowers outside.": "Not correct. The answer is **Dancing is moving your body to music.**\nGrowing flowers outside is gardening, not dancing.\nDancing means moving your body to music.\nExample: She loves dancing at the school concert.",
+              "Dancing is moving through water.": "Not correct. The answer is **Dancing is moving your body to music.**\nMoving through water is swimming, not dancing.\nDancing means moving your body to music.\nExample: She loves dancing at the school concert."
+            }
+          }
+        }
+      ],
+      "style": "correct_sentence"
+    },
+    {
+      "activity_id": "V5",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Finish the hobby sentences",
+      "instruction": "Tap or drag a word from the word box into the box. You can also type the word.",
+      "units": [
+        {
+          "unit_id": "F1",
+          "input": "fill_blanks",
+          "prompt": "Two players sit at a board and play ____.",
+          "answer": [
+            "chess"
+          ],
+          "explanation": "Chess is a board game for two players with black and white pieces.",
+          "word_box": [
+            "chess",
+            "painting",
+            "cooking",
+            "swimming",
+            "cycling"
+          ],
+          "allow_typing": true,
+          "accept": [
+            [
+              "chess"
+            ]
+          ],
+          "mistakes": {
+            "painting": "Painting is making pictures with brushes. It is not a board game.",
+            "cooking": "Cooking is making food, not playing a game.",
+            "swimming": "Swimming is done in water, not at a board.",
+            "cycling": "Cycling is riding a bicycle, not a board game."
+          },
+          "example": "My grandfather taught me how to play chess.",
+          "feedback": {
+            "correct": "Correct! The answer is **chess**.\nChess is a board game for two players with black and white pieces.\nExample: My grandfather taught me how to play chess.",
+            "wrong": {
+              "_any": "Not correct. The answer is **chess**.\nThink about which hobby uses a board and two players.\nChess is a board game for two players with black and white pieces.\nExample: My grandfather taught me how to play chess.",
+              "painting": "Not correct. The answer is **chess**.\nPainting is making pictures with brushes. It is not a board game.\nChess is a board game for two players with black and white pieces.\nExample: My grandfather taught me how to play chess.",
+              "cooking": "Not correct. The answer is **chess**.\nCooking is making food, not playing a game.\nChess is a board game for two players with black and white pieces.\nExample: My grandfather taught me how to play chess.",
+              "swimming": "Not correct. The answer is **chess**.\nSwimming is done in water, not at a board.\nChess is a board game for two players with black and white pieces.\nExample: My grandfather taught me how to play chess.",
+              "cycling": "Not correct. The answer is **chess**.\nCycling is riding a bicycle, not a board game.\nChess is a board game for two players with black and white pieces.\nExample: My grandfather taught me how to play chess."
+            }
+          }
+        },
+        {
+          "unit_id": "F2",
+          "input": "fill_blanks",
+          "prompt": "At the pool, my sister loves ____.",
+          "answer": [
+            "swimming"
+          ],
+          "explanation": "Swimming is moving through water, so it is the hobby you do at a pool.",
+          "word_box": [
+            "swimming",
+            "dancing",
+            "gardening",
+            "collecting",
+            "chess"
+          ],
+          "allow_typing": true,
+          "accept": [
+            [
+              "swimming"
+            ]
+          ],
+          "mistakes": {
+            "dancing": "Dancing is moving to music, not moving through water.",
+            "gardening": "Gardening happens outside with plants, not in a pool.",
+            "collecting": "Collecting means keeping things like stamps.",
+            "chess": "Chess is a board game, not a water activity."
+          },
+          "example": "I go swimming every Saturday morning.",
+          "feedback": {
+            "correct": "Correct! The answer is **swimming**.\nSwimming is moving through water, so it is the hobby you do at a pool.\nExample: I go swimming every Saturday morning.",
+            "wrong": {
+              "_any": "Not correct. The answer is **swimming**.\nThe pool is a clue: this hobby happens in water.\nSwimming is moving through water, so it is the hobby you do at a pool.\nExample: I go swimming every Saturday morning.",
+              "dancing": "Not correct. The answer is **swimming**.\nDancing is moving to music, not moving through water.\nSwimming is moving through water, so it is the hobby you do at a pool.\nExample: I go swimming every Saturday morning.",
+              "gardening": "Not correct. The answer is **swimming**.\nGardening happens outside with plants, not in a pool.\nSwimming is moving through water, so it is the hobby you do at a pool.\nExample: I go swimming every Saturday morning.",
+              "collecting": "Not correct. The answer is **swimming**.\nCollecting means keeping things like stamps.\nSwimming is moving through water, so it is the hobby you do at a pool.\nExample: I go swimming every Saturday morning.",
+              "chess": "Not correct. The answer is **swimming**.\nChess is a board game, not a water activity.\nSwimming is moving through water, so it is the hobby you do at a pool.\nExample: I go swimming every Saturday morning."
+            }
+          }
+        },
+        {
+          "unit_id": "F3",
+          "input": "fill_blanks",
+          "prompt": "Mum is ____ rice and vegetables in the kitchen.",
+          "answer": [
+            "cooking"
+          ],
+          "explanation": "Cooking is making food ready to eat, and Mum is in the kitchen with rice and vegetables.",
+          "word_box": [
+            "cooking",
+            "gardening",
+            "cycling",
+            "painting",
+            "dancing"
+          ],
+          "accept": [
+            [
+              "cooking"
+            ]
+          ],
+          "mistakes": {
+            "gardening": "Gardening is growing plants outside, not making a meal.",
+            "cycling": "Cycling is riding a bicycle.",
+            "painting": "Painting is making pictures with colours.",
+            "dancing": "Dancing is moving to music."
+          },
+          "example": "Dad's favourite hobby is cooking dinner for us.",
+          "feedback": {
+            "correct": "Correct! The answer is **cooking**.\nCooking is making food ready to eat, and Mum is in the kitchen with rice and vegetables.\nExample: Dad's favourite hobby is cooking dinner for us.",
+            "wrong": {
+              "_any": "Not correct. The answer is **cooking**.\nThink about what you do with rice and vegetables in a kitchen.\nCooking is making food ready to eat, and Mum is in the kitchen with rice and vegetables.\nExample: Dad's favourite hobby is cooking dinner for us.",
+              "gardening": "Not correct. The answer is **cooking**.\nGardening is growing plants outside, not making a meal.\nCooking is making food ready to eat, and Mum is in the kitchen with rice and vegetables.\nExample: Dad's favourite hobby is cooking dinner for us.",
+              "cycling": "Not correct. The answer is **cooking**.\nCycling is riding a bicycle.\nCooking is making food ready to eat, and Mum is in the kitchen with rice and vegetables.\nExample: Dad's favourite hobby is cooking dinner for us.",
+              "painting": "Not correct. The answer is **cooking**.\nPainting is making pictures with colours.\nCooking is making food ready to eat, and Mum is in the kitchen with rice and vegetables.\nExample: Dad's favourite hobby is cooking dinner for us.",
+              "dancing": "Not correct. The answer is **cooking**.\nDancing is moving to music.\nCooking is making food ready to eat, and Mum is in the kitchen with rice and vegetables.\nExample: Dad's favourite hobby is cooking dinner for us."
+            }
+          }
+        }
+      ],
+      "style": "word_box"
+    },
+    {
+      "activity_id": "V6",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can say what eight hobby words mean.",
+        "I can choose the correct sentence about a hobby.",
+        "I can use a hobby word to finish a sentence."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "My Hobby Club Sentences",
+    "lines": [
+      "Two players sit at a board and play chess.",
+      "At the pool, my sister loves swimming.",
+      "Mum is cooking rice and vegetables in the kitchen."
+    ]
+  },
+  "content_version": "2.0",
+  "review_status": "draft_for_teacher_review"
+}

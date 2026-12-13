@@ -205,6 +205,9 @@ table{border-collapse:collapse;width:100%} th,td{text-align:left;padding:.5rem .
 .bigcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
 .bigcards .card{margin:0}
 .choice.picked{border-color:var(--action);background:#E8EFFD}
+.typed-answers{display:grid;gap:.75rem;max-width:32rem}
+.typed-answers label{margin:0}
+.typed-answers button{width:100%}
 .survey td,.survey th{text-align:center;padding:.35rem}
 .survey button{min-width:3.6rem;padding:.3rem .5rem;background:#fff;color:var(--ink);border-color:var(--line)}
 .survey button[data-v=Yes]{background:var(--go-bg);border-color:var(--go);color:var(--go)}

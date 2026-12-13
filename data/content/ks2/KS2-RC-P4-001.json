@@ -1,0 +1,379 @@
+{
+  "item_id": "KS2-RC-P4-001",
+  "item_type": "reading_comprehension_task",
+  "key_stage": "KS2",
+  "grade_level": "P4",
+  "title": "The Lost Wallet",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to provide or find out, interpret and use information",
+    "objectives_paraphrased": [
+      "Find specific information in a short story",
+      "Decide whether a statement is true, false or not stated",
+      "Put events in order and say how a character feels and why"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils read a short story to find out what Mei does when she finds a wallet, then use the information to make a story map (finding out, interpreting and using information).",
+    "context": "Your class is collecting stories about good habits for the school library. This story is about being honest. A story map will help other pupils remember it.",
+    "mode_of_thinking_and_doing": "Thinking: find facts, decide what the story does and does not say, order events and work out a feeling. Doing: answer questions and build the story map from a word box (typing is allowed for one answer).",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Look at the title and the pictures. Think about what the story is about.",
+        "knowledge_and_skills_used": "Predicting from pictures; vocabulary: wallet, guard, honest"
+      },
+      {
+        "step": 2,
+        "stage": "before",
+        "student_action": "Read the story and the word help.",
+        "knowledge_and_skills_used": "Reading short paragraphs; using context clues"
+      },
+      {
+        "step": 3,
+        "stage": "during",
+        "student_action": "Answer six questions about the story. The story stays on the screen.",
+        "knowledge_and_skills_used": "Finding details; true, false or not stated; vocabulary in context; sequencing"
+      },
+      {
+        "step": 4,
+        "stage": "task",
+        "student_action": "Make a story map: finish two sentences from the word box (you may also type).",
+        "knowledge_and_skills_used": "Using words from the text; showing how a character feels and why"
+      },
+      {
+        "step": 5,
+        "stage": "after",
+        "student_action": "Read your finished story map aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A story map with the place, the problem, the action and how Mei felt."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Simple past tense in a story",
+      "Direct speech with quotation marks"
+    ],
+    "vocabulary": [
+      "wallet",
+      "bench",
+      "guard",
+      "honest",
+      "proud"
+    ],
+    "note": "Questions ask for meaning first, then for words from the text."
+  },
+  "activities": [
+    {
+      "activity_id": "C1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the story",
+      "instruction": "Look at the pictures. Read the story. Point to each sentence as you read.",
+      "display": {
+        "type": "passage",
+        "title": "The Lost Wallet",
+        "text": "On Sunday morning, Mei went to the park with her brother. They wanted to fly a kite. The wind was strong, so the kite went up very high.\nAfter lunch, Mei saw a small brown wallet under a bench. She opened it. There was some money and a card with a name on it: Mr Chan. \"We should not keep it,\" said Mei. \"It is not ours.\"\nThey took the wallet to the park guard. The guard called Mr Chan. Ten minutes later, Mr Chan ran to the office. He was very happy. \"Thank you, Mei,\" he said. \"You are very honest.\" Mei smiled. She felt proud.",
+        "pictures": [
+          {
+            "emoji": "🪁🌳",
+            "alt": "Mei and her brother fly a kite in the park"
+          },
+          {
+            "emoji": "👛🪑",
+            "alt": "A small brown wallet under a bench"
+          },
+          {
+            "emoji": "👧👮🙂",
+            "alt": "Mei gives the wallet to the park guard"
+          }
+        ],
+        "vocabulary_support": [
+          {
+            "word": "wallet",
+            "meaning": "a small case for money and cards"
+          },
+          {
+            "word": "guard",
+            "meaning": "a person whose job is to watch and protect a place"
+          },
+          {
+            "word": "honest",
+            "meaning": "telling the truth and not keeping things that are not yours"
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "C2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Answer the questions",
+      "instruction": "Look at the story. Then answer.",
+      "units": [
+        {
+          "unit_id": "Q1",
+          "input": "choice",
+          "prompt": "Where did Mei find the wallet?",
+          "options": [
+            "under a bench",
+            "in her bag",
+            "near the kite shop",
+            "at the guard's office"
+          ],
+          "answer": "under a bench",
+          "explanation": "The story says: 'Mei saw a small brown wallet under a bench.'",
+          "option_feedback": {
+            "in her bag": "The wallet was not in Mei's bag. She saw it under a bench.",
+            "near the kite shop": "The story does not mention a kite shop.",
+            "at the guard's office": "Mei took the wallet to the guard later. She did not find it there."
+          },
+          "example": "Look for the place word after 'saw a small brown wallet'.",
+          "feedback": {
+            "correct": "Correct! The answer is **under a bench**.\nThe story says: 'Mei saw a small brown wallet under a bench.'\nExample: Look for the place word after 'saw a small brown wallet'.",
+            "wrong": {
+              "in her bag": "Not correct. The answer is **under a bench**.\nThe wallet was not in Mei's bag. She saw it under a bench.\nThe story says: 'Mei saw a small brown wallet under a bench.'\nExample: Look for the place word after 'saw a small brown wallet'.",
+              "near the kite shop": "Not correct. The answer is **under a bench**.\nThe story does not mention a kite shop.\nThe story says: 'Mei saw a small brown wallet under a bench.'\nExample: Look for the place word after 'saw a small brown wallet'.",
+              "at the guard's office": "Not correct. The answer is **under a bench**.\nMei took the wallet to the guard later. She did not find it there.\nThe story says: 'Mei saw a small brown wallet under a bench.'\nExample: Look for the place word after 'saw a small brown wallet'."
+            }
+          }
+        },
+        {
+          "unit_id": "Q2",
+          "input": "choice",
+          "prompt": "True, false or not stated? Mei and her brother flew a kite in the park.",
+          "options": [
+            "True",
+            "False",
+            "Not stated"
+          ],
+          "answer": "True",
+          "explanation": "The story says they wanted to fly a kite and that 'the kite went up very high', so they did fly it.",
+          "option_feedback": {
+            "False": "The story says the kite went up very high, so they did fly it.",
+            "Not stated": "The story does tell us this: the kite went up very high."
+          },
+          "feedback": {
+            "correct": "Correct! The answer is **True**.\nThe story says they wanted to fly a kite and that 'the kite went up very high', so they did fly it.",
+            "wrong": {
+              "False": "Not correct. The answer is **True**.\nThe story says the kite went up very high, so they did fly it.\nThe story says they wanted to fly a kite and that 'the kite went up very high', so they did fly it.",
+              "Not stated": "Not correct. The answer is **True**.\nThe story does tell us this: the kite went up very high.\nThe story says they wanted to fly a kite and that 'the kite went up very high', so they did fly it."
+            }
+          }
+        },
+        {
+          "unit_id": "Q3",
+          "input": "choice",
+          "prompt": "True, false or not stated? The guard found the wallet.",
+          "options": [
+            "True",
+            "False",
+            "Not stated"
+          ],
+          "answer": "False",
+          "explanation": "Mei found the wallet under a bench. The guard only called Mr Chan.",
+          "option_feedback": {
+            "True": "The guard did not find the wallet. Mei saw it under a bench.",
+            "Not stated": "The story does tell us who found it: Mei."
+          },
+          "feedback": {
+            "correct": "Correct! The answer is **False**.\nMei found the wallet under a bench. The guard only called Mr Chan.",
+            "wrong": {
+              "True": "Not correct. The answer is **False**.\nThe guard did not find the wallet. Mei saw it under a bench.\nMei found the wallet under a bench. The guard only called Mr Chan.",
+              "Not stated": "Not correct. The answer is **False**.\nThe story does tell us who found it: Mei.\nMei found the wallet under a bench. The guard only called Mr Chan."
+            }
+          }
+        },
+        {
+          "unit_id": "Q4",
+          "input": "choice",
+          "prompt": "True, false or not stated? Mei's brother was angry when she gave the wallet to the guard.",
+          "options": [
+            "True",
+            "False",
+            "Not stated"
+          ],
+          "answer": "Not stated",
+          "explanation": "The story never says how Mei's brother felt, so we cannot say the sentence is true or false.",
+          "option_feedback": {
+            "True": "There is no sentence about Mei's brother being angry, so we cannot say it is true.",
+            "False": "The story does not tell us his feelings at all, so we cannot say it is false either."
+          },
+          "feedback": {
+            "correct": "Correct! The answer is **Not stated**.\nThe story never says how Mei's brother felt, so we cannot say the sentence is true or false.",
+            "wrong": {
+              "True": "Not correct. The answer is **Not stated**.\nThere is no sentence about Mei's brother being angry, so we cannot say it is true.\nThe story never says how Mei's brother felt, so we cannot say the sentence is true or false.",
+              "False": "Not correct. The answer is **Not stated**.\nThe story does not tell us his feelings at all, so we cannot say it is false either.\nThe story never says how Mei's brother felt, so we cannot say the sentence is true or false."
+            }
+          }
+        },
+        {
+          "unit_id": "Q5",
+          "input": "choice",
+          "prompt": "In the story, what does 'honest' mean?",
+          "options": [
+            "telling the truth and not keeping things that are not yours",
+            "very quick at running",
+            "always happy",
+            "good at flying kites"
+          ],
+          "answer": "telling the truth and not keeping things that are not yours",
+          "explanation": "Mr Chan calls Mei honest because she did not keep his wallet.",
+          "option_feedback": {
+            "very quick at running": "Mei did not run in the story. Mr Chan means that she did the right thing.",
+            "always happy": "Honest is about telling the truth and doing the right thing, not about being happy.",
+            "good at flying kites": "The kite is only part of the morning. 'Honest' is about Mei's choice with the wallet."
+          },
+          "example": "An honest person gives back things that are not theirs.",
+          "feedback": {
+            "correct": "Correct! The answer is **telling the truth and not keeping things that are not yours**.\nMr Chan calls Mei honest because she did not keep his wallet.\nExample: An honest person gives back things that are not theirs.",
+            "wrong": {
+              "very quick at running": "Not correct. The answer is **telling the truth and not keeping things that are not yours**.\nMei did not run in the story. Mr Chan means that she did the right thing.\nMr Chan calls Mei honest because she did not keep his wallet.\nExample: An honest person gives back things that are not theirs.",
+              "always happy": "Not correct. The answer is **telling the truth and not keeping things that are not yours**.\nHonest is about telling the truth and doing the right thing, not about being happy.\nMr Chan calls Mei honest because she did not keep his wallet.\nExample: An honest person gives back things that are not theirs.",
+              "good at flying kites": "Not correct. The answer is **telling the truth and not keeping things that are not yours**.\nThe kite is only part of the morning. 'Honest' is about Mei's choice with the wallet.\nMr Chan calls Mei honest because she did not keep his wallet.\nExample: An honest person gives back things that are not theirs."
+            }
+          }
+        },
+        {
+          "unit_id": "Q6",
+          "input": "order_items",
+          "prompt": "Put the events in order. Tap them from first to last.",
+          "items": [
+            {
+              "label": "A",
+              "text": "Mei took the wallet to the park guard."
+            },
+            {
+              "label": "B",
+              "text": "Mei found a wallet under a bench."
+            },
+            {
+              "label": "C",
+              "text": "Mr Chan thanked Mei."
+            },
+            {
+              "label": "D",
+              "text": "The guard called Mr Chan."
+            }
+          ],
+          "answer_order": [
+            "B",
+            "A",
+            "D",
+            "C"
+          ],
+          "answer": "B, A, D, C",
+          "explanation": "First Mei found the wallet, then she took it to the guard. The guard called Mr Chan, and at the end Mr Chan thanked Mei.",
+          "example": "First, then, next and finally show the order.",
+          "feedback": {
+            "correct": "Correct! The answer is **B, A, D, C**.\nFirst Mei found the wallet, then she took it to the guard. The guard called Mr Chan, and at the end Mr Chan thanked Mei.\nExample: First, then, next and finally show the order.",
+            "wrong": {
+              "_any": "Not correct. The answer is **B, A, D, C**.\nSome events are in the wrong place. Look for words such as 'after lunch', 'ten minutes later' and what each person did next.\nFirst Mei found the wallet, then she took it to the guard. The guard called Mr Chan, and at the end Mr Chan thanked Mei.\nExample: First, then, next and finally show the order."
+            }
+          }
+        }
+      ],
+      "reference": "C1"
+    },
+    {
+      "activity_id": "C3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Make a story map",
+      "instruction": "Use the story to finish the sentences. Tap or drag words from the word box, or type them.",
+      "units": [
+        {
+          "unit_id": "Q7",
+          "input": "fill_blanks",
+          "prompt": "Mei found a ____ under a ____.",
+          "answer": [
+            "wallet",
+            "bench"
+          ],
+          "explanation": "The story says Mei saw a small brown wallet under a bench.",
+          "word_box": [
+            "wallet",
+            "bench",
+            "kite",
+            "tree",
+            "card"
+          ],
+          "allow_typing": true,
+          "accept": [
+            [
+              "wallet"
+            ],
+            [
+              "bench"
+            ]
+          ],
+          "example": "Mei found a wallet under a bench.",
+          "feedback": {
+            "correct": "Correct! The answers are **wallet** and **bench**.\nThe story says Mei saw a small brown wallet under a bench.\nExample: Mei found a wallet under a bench.",
+            "wrong": {
+              "_any": "Not correct. The answers are **wallet** and **bench**.\nLook at the second paragraph: it tells what Mei found and where.\nThe story says Mei saw a small brown wallet under a bench.\nExample: Mei found a wallet under a bench."
+            }
+          }
+        },
+        {
+          "unit_id": "Q8",
+          "input": "fill_blanks",
+          "prompt": "Mei felt ____ because she did the ____ thing.",
+          "answer": [
+            "proud",
+            "right"
+          ],
+          "explanation": "The story says 'She felt proud.' Mei did the right thing when she gave the wallet back.",
+          "word_box": [
+            "proud",
+            "right",
+            "angry",
+            "wrong",
+            "sad"
+          ],
+          "accept": [
+            [
+              "proud"
+            ],
+            [
+              "right"
+            ]
+          ],
+          "example": "I felt proud because I helped my friend.",
+          "feedback": {
+            "correct": "Correct! The answers are **proud** and **right**.\nThe story says 'She felt proud.' Mei did the right thing when she gave the wallet back.\nExample: I felt proud because I helped my friend.",
+            "wrong": {
+              "_any": "Not correct. The answers are **proud** and **right**.\nLook at the end of the story: it tells how Mei felt and why.\nThe story says 'She felt proud.' Mei did the right thing when she gave the wallet back.\nExample: I felt proud because I helped my friend."
+            }
+          }
+        }
+      ],
+      "reference": "C1"
+    },
+    {
+      "activity_id": "C4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can find facts in a story.",
+        "I can say if a sentence is true, false or not stated.",
+        "I can put events in order and say how a character feels."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "Mei's Story Map",
+    "lines": [
+      "Place: Mei found a wallet under a bench in the park.",
+      "Action: Mei took the wallet to the park guard.",
+      "Result: The guard called Mr Chan, and he thanked Mei.",
+      "Feeling: Mei felt proud because she did the right thing."
+    ]
+  },
+  "content_version": "2.0",
+  "review_status": "draft_for_teacher_review"
+}

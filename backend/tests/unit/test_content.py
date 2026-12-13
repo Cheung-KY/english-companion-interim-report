@@ -126,6 +126,22 @@ class SeedContentTests(unittest.TestCase):
             self.assertEqual(pub["total_marks"], total_marks(item))
             self.assertEqual(product_view(item)["lines"], item["product_display"]["lines"])
 
+    def test_public_text_question_exposes_input_mode_without_answers(self):
+        item = copy.deepcopy(ITEMS["KS1-GR-P2-001"])
+        question = unit_of(item, "P1")
+        question["input"], question["answer"], question["allow_typing"] = "text", "cub", True
+        question["accept"] = ["cub", "a cub"]
+        question.pop("options")
+        question.pop("option_feedback")
+
+        published = next(
+            unit for activity in public_task(item)["activities"]
+            for unit in activity.get("units", []) if unit["unit_id"] == question["unit_id"]
+        )
+        self.assertEqual(published["input"], "text")
+        self.assertTrue(published["allow_typing"])
+        self.assertFalse({"answer", "accept"} & set(keys_in(published)))
+
     def test_correct_answers_score_full_marks(self):
         for item in ITEMS.values():
             for u in iter_units(item):
@@ -147,6 +163,35 @@ class SeedContentTests(unittest.TestCase):
 
 
 class GradingTests(unittest.TestCase):
+    def test_text_answers_accept_valid_variants(self):
+        question = {
+            "input": "text",
+            "answer": "cub",
+            "accept": ["cub", "a cub"],
+            "explanation": "A baby panda is a cub.",
+            "mistakes": {"kitten": "A kitten is a baby cat."},
+        }
+        self.assertTrue(check_unit(question, "A CUB")["correct"])
+        wrong = check_unit(question, "kitten")
+        self.assertFalse(wrong["correct"])
+        self.assertIn("baby cat", wrong["hint"])
+        with self.assertRaises(BadRequest):
+            check_unit(question, "")
+
+    def test_typed_blanks_accept_valid_variants(self):
+        question = {
+            "input": "fill_blanks",
+            "prompt": "We ____ home.",
+            "answer": ["went"],
+            "accept": [["went", "travelled"]],
+            "explanation": "Use the past tense.",
+            "mistakes": {"go": "Use the past tense of go."},
+        }
+        self.assertTrue(check_unit(question, ["travelled"])["correct"])
+        wrong = check_unit(question, ["go"])
+        self.assertFalse(wrong["correct"])
+        self.assertIn("past tense", wrong["hint"])
+
     def test_partial_credit_for_ordering(self):
         q3 = unit("KS1-RC-P3-001", "Q3")
         res = check_unit(q3, "B,A,C")
@@ -232,6 +277,38 @@ class SchemaTests(unittest.TestCase):
         self.assertTrue(any("word_box" in e for e in self.mutate(no_box)))
         self.assertTrue(any("word_box" in e for e in self.mutate(no_extra_word)))
 
+    def test_ks2_allows_typed_answers_and_self_check_activity(self):
+        item = copy.deepcopy(ITEMS["KS1-GR-P2-001"])
+        item["key_stage"], item["grade_level"] = "KS2", "P4"
+        item.pop("feedback")
+        item["activities"].append({
+            "activity_id": "SELF-CHECK",
+            "stage": "after",
+            "kind": "self_check",
+            "items": ["I can check my work."],
+        })
+        question = unit_of(item, "P1")
+        question["input"], question["prompt"], question["answer"] = "text", "Type an answer.", "cub"
+        question["accept"] = ["cub", "a cub"]
+        question.pop("options")
+        question.pop("option_feedback")
+        self.assertEqual(validate_item(item), [])
+
+    def test_ks2_fill_blanks_can_be_typed_without_a_word_box(self):
+        item = copy.deepcopy(ITEMS["KS1-GR-P2-001"])
+        item["key_stage"], item["grade_level"] = "KS2", "P4"
+        item.pop("feedback")
+        item["activities"].append({
+            "activity_id": "SELF-CHECK",
+            "stage": "after",
+            "kind": "self_check",
+            "items": ["I can check my work."],
+        })
+        question = unit_of(item, "H3")
+        question.pop("word_box")
+        question["allow_typing"] = True
+        self.assertEqual(validate_item(item), [])
+
     def test_p2_p3_need_examples_and_banned_words_are_rejected(self):
         def no_example(i): unit_of(i, "P1").pop("example")
         def banned(i): unit_of(i, "P1")["option_feedback"]["I like."] = "Nearly! Try again."
@@ -246,9 +323,13 @@ class SchemaTests(unittest.TestCase):
         self.assertTrue(any("reference" in e for e in self.mutate(later)))
 
     def test_rejects_old_question_types(self):
-        for old in ("text", "reveal"):
+        for old in ("reveal",):
             def f(i, old=old): unit_of(i, "P5")["input"] = old
             self.assertTrue(any("unknown question type" in e for e in self.mutate(f)))
+        self.assertTrue(any(
+            "typed answers are only allowed in KS2" in e
+            for e in self.mutate(lambda i: unit_of(i, "P5").update(input="text"))
+        ))
 
     def test_rejects_missing_required_keys(self):
         self.assertTrue(validate_item({"item_id": "x"}))

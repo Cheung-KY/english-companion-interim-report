@@ -1,0 +1,692 @@
+{
+  "item_id": "KS2-VO-P6-001",
+  "item_type": "vocabulary_exploration_task",
+  "key_stage": "KS2",
+  "grade_level": "P6",
+  "title": "Protecting Our Environment",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to explore, express and apply ideas",
+    "objectives_paraphrased": [
+      "Understand and use ten words about the environment",
+      "Match words with meanings and choose correct sentences",
+      "Use the words accurately in sentences by typing them"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils learn ten environment words and use them in sentences, so that they can talk and write about how to protect the environment (exploring, expressing and applying ideas).",
+    "context": "Your school is preparing an Eco Pledge for the Green Week assembly. Each pupil writes four sentences, and you need the right words to explain how to look after the environment.",
+    "mode_of_thinking_and_doing": "Thinking: use meanings and clues to decide which word fits. Doing: match, solve riddles, choose correct sentences and type words to complete sentences.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the ten words, five at a time. Look at each picture, meaning and two examples.",
+        "knowledge_and_skills_used": "Using pictures and definitions; reading example sentences"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Match five words with their meanings.",
+        "knowledge_and_skills_used": "Reading definitions; matching words and meanings"
+      },
+      {
+        "step": 3,
+        "stage": "during",
+        "student_action": "Solve three riddles and choose three correct sentences.",
+        "knowledge_and_skills_used": "Using clues; judging whether a sentence is true"
+      },
+      {
+        "step": 4,
+        "stage": "task",
+        "student_action": "Type the missing word in four Eco Pledge sentences. Each sentence has a hint.",
+        "knowledge_and_skills_used": "Using a word in a sentence; word forms and spelling"
+      },
+      {
+        "step": 5,
+        "stage": "after",
+        "student_action": "Read your finished Eco Pledge aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "An Eco Pledge with four finished sentences."
+  },
+  "language_focus": {
+    "vocabulary": [
+      "environment",
+      "recycle",
+      "pollution",
+      "waste",
+      "reduce",
+      "reuse",
+      "plastic",
+      "protect",
+      "litter",
+      "natural"
+    ],
+    "grammar_items": [
+      "Modal 'should' for advice",
+      "Passive with 'can be + past participle': can be recycled"
+    ],
+    "note": "Words are met with a picture, a meaning and two examples first, then practised and used."
+  },
+  "activities": [
+    {
+      "activity_id": "V1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Meet the environment words",
+      "instruction": "Look at the pictures. Read each meaning and the examples.",
+      "display": {
+        "type": "word_cards",
+        "per_page": 5,
+        "words": [
+          {
+            "word_id": "W1",
+            "word": "environment",
+            "part_of_speech": "noun",
+            "definition": "the land, air, water, plants and animals around us",
+            "example_sentences": [
+              "We should all take care of the environment.",
+              "Factories can harm the environment if they are not careful."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/environment.jpg",
+              "emoji": "🌍",
+              "alt": "environment"
+            }
+          },
+          {
+            "word_id": "W2",
+            "word": "recycle",
+            "part_of_speech": "verb",
+            "definition": "to change used things, such as paper or cans, into new things",
+            "example_sentences": [
+              "Our school collects paper and cans to recycle.",
+              "Please recycle your plastic bottles in the blue bin."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/recycle.jpg",
+              "emoji": "♻️",
+              "alt": "recycle"
+            }
+          },
+          {
+            "word_id": "W3",
+            "word": "pollution",
+            "part_of_speech": "noun",
+            "definition": "dirty or harmful things in the air, water or land",
+            "example_sentences": [
+              "Traffic causes air pollution in big cities.",
+              "Pollution in the sea is harmful to fish."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/pollution.jpg",
+              "emoji": "🏭",
+              "alt": "pollution"
+            }
+          },
+          {
+            "word_id": "W4",
+            "word": "waste",
+            "part_of_speech": "noun",
+            "definition": "things that we throw away because we no longer need them",
+            "example_sentences": [
+              "Food waste can be turned into plant food.",
+              "Plastic waste is a big problem for the ocean."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/waste.jpg",
+              "emoji": "🗑️",
+              "alt": "waste"
+            }
+          },
+          {
+            "word_id": "W5",
+            "word": "reduce",
+            "part_of_speech": "verb",
+            "definition": "to make something smaller or less",
+            "example_sentences": [
+              "We can reduce rubbish by bringing our own bags.",
+              "Walking to school helps to reduce traffic."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/reduce.jpg",
+              "emoji": "📉",
+              "alt": "reduce"
+            }
+          },
+          {
+            "word_id": "W6",
+            "word": "reuse",
+            "part_of_speech": "verb",
+            "definition": "to use something again instead of throwing it away",
+            "example_sentences": [
+              "I reuse glass jars to keep my pencils.",
+              "You can reuse old boxes to make toys."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/reuse.jpg",
+              "emoji": "🔄",
+              "alt": "reuse"
+            }
+          },
+          {
+            "word_id": "W7",
+            "word": "plastic",
+            "part_of_speech": "noun",
+            "definition": "a light material made in factories, used to make bags, bottles and toys",
+            "example_sentences": [
+              "Plastic bags take hundreds of years to break down.",
+              "My lunch box is made of plastic."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/plastic.jpg",
+              "emoji": "🧴",
+              "alt": "plastic"
+            }
+          },
+          {
+            "word_id": "W8",
+            "word": "protect",
+            "part_of_speech": "verb",
+            "definition": "to keep someone or something safe from harm",
+            "example_sentences": [
+              "Trees protect the soil and give us clean air.",
+              "We wear helmets to protect our heads."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/protect.jpg",
+              "emoji": "🛡️",
+              "alt": "protect"
+            }
+          },
+          {
+            "word_id": "W9",
+            "word": "litter",
+            "part_of_speech": "noun",
+            "definition": "rubbish left on the ground in a public place",
+            "example_sentences": [
+              "Please put your litter in the bin.",
+              "Litter on the beach can hurt sea animals."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/litter.jpg",
+              "emoji": "🍬",
+              "alt": "litter"
+            }
+          },
+          {
+            "word_id": "W10",
+            "word": "natural",
+            "part_of_speech": "adjective",
+            "definition": "made by nature, not by people",
+            "example_sentences": [
+              "Wind and water are natural sources of energy.",
+              "I prefer natural juice to sugary drinks."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/natural.jpg",
+              "emoji": "🌿",
+              "alt": "natural"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "V2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Match the word and its meaning",
+      "instruction": "Click the right meaning.",
+      "units": [
+        {
+          "unit_id": "M1",
+          "input": "choice",
+          "prompt": "What does 'environment' mean?",
+          "options": [
+            "the land, air, water, plants and animals around us",
+            "things that we throw away because we no longer need them",
+            "a light material made in factories, used to make bags, bottles and toys"
+          ],
+          "answer": "the land, air, water, plants and animals around us",
+          "explanation": "'Environment' means the land, air, water, plants and animals around us.",
+          "option_feedback": {
+            "things that we throw away because we no longer need them": "That meaning is for 'waste': things that we throw away because we no longer need them.",
+            "a light material made in factories, used to make bags, bottles and toys": "That meaning is for 'plastic': a light material made in factories, used to make bags, bottles and toys."
+          },
+          "example": "We should all take care of the environment.",
+          "feedback": {
+            "correct": "Correct! The answer is **the land, air, water, plants and animals around us**.\n'Environment' means the land, air, water, plants and animals around us.\nExample: We should all take care of the environment.",
+            "wrong": {
+              "things that we throw away because we no longer need them": "Not correct. The answer is **the land, air, water, plants and animals around us**.\nThat meaning is for 'waste': things that we throw away because we no longer need them.\n'Environment' means the land, air, water, plants and animals around us.\nExample: We should all take care of the environment.",
+              "a light material made in factories, used to make bags, bottles and toys": "Not correct. The answer is **the land, air, water, plants and animals around us**.\nThat meaning is for 'plastic': a light material made in factories, used to make bags, bottles and toys.\n'Environment' means the land, air, water, plants and animals around us.\nExample: We should all take care of the environment."
+            }
+          }
+        },
+        {
+          "unit_id": "M2",
+          "input": "choice",
+          "prompt": "What does 'waste' mean?",
+          "options": [
+            "rubbish left on the ground in a public place",
+            "to make something smaller or less",
+            "things that we throw away because we no longer need them"
+          ],
+          "answer": "things that we throw away because we no longer need them",
+          "explanation": "'Waste' means things that we throw away because we no longer need them.",
+          "option_feedback": {
+            "rubbish left on the ground in a public place": "That meaning is for 'litter': rubbish left on the ground in a public place.",
+            "to make something smaller or less": "That meaning is for 'reduce': to make something smaller or less."
+          },
+          "example": "Food waste can be turned into plant food.",
+          "feedback": {
+            "correct": "Correct! The answer is **things that we throw away because we no longer need them**.\n'Waste' means things that we throw away because we no longer need them.\nExample: Food waste can be turned into plant food.",
+            "wrong": {
+              "rubbish left on the ground in a public place": "Not correct. The answer is **things that we throw away because we no longer need them**.\nThat meaning is for 'litter': rubbish left on the ground in a public place.\n'Waste' means things that we throw away because we no longer need them.\nExample: Food waste can be turned into plant food.",
+              "to make something smaller or less": "Not correct. The answer is **things that we throw away because we no longer need them**.\nThat meaning is for 'reduce': to make something smaller or less.\n'Waste' means things that we throw away because we no longer need them.\nExample: Food waste can be turned into plant food."
+            }
+          }
+        },
+        {
+          "unit_id": "M3",
+          "input": "choice",
+          "prompt": "What does 'reduce' mean?",
+          "options": [
+            "to keep someone or something safe from harm",
+            "to make something smaller or less",
+            "to use something again instead of throwing it away"
+          ],
+          "answer": "to make something smaller or less",
+          "explanation": "'Reduce' means to make something smaller or less.",
+          "option_feedback": {
+            "to use something again instead of throwing it away": "That meaning is for 'reuse': to use something again instead of throwing it away.",
+            "to keep someone or something safe from harm": "That meaning is for 'protect': to keep someone or something safe from harm."
+          },
+          "example": "We can reduce rubbish by bringing our own bags.",
+          "feedback": {
+            "correct": "Correct! The answer is **to make something smaller or less**.\n'Reduce' means to make something smaller or less.\nExample: We can reduce rubbish by bringing our own bags.",
+            "wrong": {
+              "to use something again instead of throwing it away": "Not correct. The answer is **to make something smaller or less**.\nThat meaning is for 'reuse': to use something again instead of throwing it away.\n'Reduce' means to make something smaller or less.\nExample: We can reduce rubbish by bringing our own bags.",
+              "to keep someone or something safe from harm": "Not correct. The answer is **to make something smaller or less**.\nThat meaning is for 'protect': to keep someone or something safe from harm.\n'Reduce' means to make something smaller or less.\nExample: We can reduce rubbish by bringing our own bags."
+            }
+          }
+        },
+        {
+          "unit_id": "M4",
+          "input": "choice",
+          "prompt": "What does 'reuse' mean?",
+          "options": [
+            "to use something again instead of throwing it away",
+            "to change used things, such as paper or cans, into new things",
+            "made by nature, not by people"
+          ],
+          "answer": "to use something again instead of throwing it away",
+          "explanation": "'Reuse' means to use something again instead of throwing it away.",
+          "option_feedback": {
+            "to change used things, such as paper or cans, into new things": "That meaning is for 'recycle': to change used things, such as paper or cans, into new things.",
+            "made by nature, not by people": "That meaning is for 'natural': made by nature, not by people."
+          },
+          "example": "I reuse glass jars to keep my pencils.",
+          "feedback": {
+            "correct": "Correct! The answer is **to use something again instead of throwing it away**.\n'Reuse' means to use something again instead of throwing it away.\nExample: I reuse glass jars to keep my pencils.",
+            "wrong": {
+              "to change used things, such as paper or cans, into new things": "Not correct. The answer is **to use something again instead of throwing it away**.\nThat meaning is for 'recycle': to change used things, such as paper or cans, into new things.\n'Reuse' means to use something again instead of throwing it away.\nExample: I reuse glass jars to keep my pencils.",
+              "made by nature, not by people": "Not correct. The answer is **to use something again instead of throwing it away**.\nThat meaning is for 'natural': made by nature, not by people.\n'Reuse' means to use something again instead of throwing it away.\nExample: I reuse glass jars to keep my pencils."
+            }
+          }
+        },
+        {
+          "unit_id": "M5",
+          "input": "choice",
+          "prompt": "What does 'natural' mean?",
+          "options": [
+            "dirty or harmful things in the air, water or land",
+            "the land, air, water, plants and animals around us",
+            "made by nature, not by people"
+          ],
+          "answer": "made by nature, not by people",
+          "explanation": "'Natural' means made by nature, not by people.",
+          "option_feedback": {
+            "dirty or harmful things in the air, water or land": "That meaning is for 'pollution': dirty or harmful things in the air, water or land.",
+            "the land, air, water, plants and animals around us": "That meaning is for 'environment': the land, air, water, plants and animals around us."
+          },
+          "example": "Wind and water are natural sources of energy.",
+          "feedback": {
+            "correct": "Correct! The answer is **made by nature, not by people**.\n'Natural' means made by nature, not by people.\nExample: Wind and water are natural sources of energy.",
+            "wrong": {
+              "dirty or harmful things in the air, water or land": "Not correct. The answer is **made by nature, not by people**.\nThat meaning is for 'pollution': dirty or harmful things in the air, water or land.\n'Natural' means made by nature, not by people.\nExample: Wind and water are natural sources of energy.",
+              "the land, air, water, plants and animals around us": "Not correct. The answer is **made by nature, not by people**.\nThat meaning is for 'environment': the land, air, water, plants and animals around us.\n'Natural' means made by nature, not by people.\nExample: Wind and water are natural sources of energy."
+            }
+          }
+        }
+      ],
+      "style": "matching"
+    },
+    {
+      "activity_id": "V3",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Riddles",
+      "instruction": "Read the riddle. Click the word.",
+      "units": [
+        {
+          "unit_id": "R1",
+          "input": "choice",
+          "prompt": "Cars and factories make the air dirty. What do we call this harmful dirt in the air, water or land?",
+          "options": [
+            "pollution",
+            "litter",
+            "plastic",
+            "waste"
+          ],
+          "answer": "pollution",
+          "explanation": "Pollution means dirty or harmful things in the air, water or land.",
+          "option_feedback": {
+            "litter": "Litter is rubbish left on the ground in a public place, not dirt in the air or water.",
+            "plastic": "Plastic is a material. It is not the harmful dirt itself.",
+            "waste": "Waste is things we throw away. The riddle describes harmful dirt in the air."
+          },
+          "example": "Traffic causes air pollution in big cities.",
+          "feedback": {
+            "correct": "Correct! The answer is **pollution**.\nPollution means dirty or harmful things in the air, water or land.\nExample: Traffic causes air pollution in big cities.",
+            "wrong": {
+              "litter": "Not correct. The answer is **pollution**.\nLitter is rubbish left on the ground in a public place, not dirt in the air or water.\nPollution means dirty or harmful things in the air, water or land.\nExample: Traffic causes air pollution in big cities.",
+              "plastic": "Not correct. The answer is **pollution**.\nPlastic is a material. It is not the harmful dirt itself.\nPollution means dirty or harmful things in the air, water or land.\nExample: Traffic causes air pollution in big cities.",
+              "waste": "Not correct. The answer is **pollution**.\nWaste is things we throw away. The riddle describes harmful dirt in the air.\nPollution means dirty or harmful things in the air, water or land.\nExample: Traffic causes air pollution in big cities."
+            }
+          }
+        },
+        {
+          "unit_id": "R2",
+          "input": "choice",
+          "prompt": "Paper, cans and glass bottles can be changed into new things. What do we do with them?",
+          "options": [
+            "recycle",
+            "reduce",
+            "protect",
+            "litter"
+          ],
+          "answer": "recycle",
+          "explanation": "To recycle means to change used things into new things.",
+          "option_feedback": {
+            "reduce": "To reduce means to make something less, not to change it into a new thing.",
+            "protect": "To protect means to keep something safe from harm.",
+            "litter": "Litter is rubbish left on the ground, not something we do."
+          },
+          "example": "Please recycle your plastic bottles in the blue bin.",
+          "feedback": {
+            "correct": "Correct! The answer is **recycle**.\nTo recycle means to change used things into new things.\nExample: Please recycle your plastic bottles in the blue bin.",
+            "wrong": {
+              "reduce": "Not correct. The answer is **recycle**.\nTo reduce means to make something less, not to change it into a new thing.\nTo recycle means to change used things into new things.\nExample: Please recycle your plastic bottles in the blue bin.",
+              "protect": "Not correct. The answer is **recycle**.\nTo protect means to keep something safe from harm.\nTo recycle means to change used things into new things.\nExample: Please recycle your plastic bottles in the blue bin.",
+              "litter": "Not correct. The answer is **recycle**.\nLitter is rubbish left on the ground, not something we do.\nTo recycle means to change used things into new things.\nExample: Please recycle your plastic bottles in the blue bin."
+            }
+          }
+        },
+        {
+          "unit_id": "R3",
+          "input": "choice",
+          "prompt": "A pupil drops a sweet wrapper on the beach. What do we call the rubbish on the ground?",
+          "options": [
+            "litter",
+            "natural",
+            "reuse",
+            "protect"
+          ],
+          "answer": "litter",
+          "explanation": "Litter is rubbish left on the ground in a public place, such as a beach.",
+          "option_feedback": {
+            "natural": "'Natural' describes things made by nature. A wrapper is made by people.",
+            "reuse": "To reuse is to use something again. It does not name rubbish on the ground.",
+            "protect": "To protect is to keep something safe from harm. It does not name rubbish."
+          },
+          "example": "Litter on the beach can hurt sea animals.",
+          "feedback": {
+            "correct": "Correct! The answer is **litter**.\nLitter is rubbish left on the ground in a public place, such as a beach.\nExample: Litter on the beach can hurt sea animals.",
+            "wrong": {
+              "natural": "Not correct. The answer is **litter**.\n'Natural' describes things made by nature. A wrapper is made by people.\nLitter is rubbish left on the ground in a public place, such as a beach.\nExample: Litter on the beach can hurt sea animals.",
+              "reuse": "Not correct. The answer is **litter**.\nTo reuse is to use something again. It does not name rubbish on the ground.\nLitter is rubbish left on the ground in a public place, such as a beach.\nExample: Litter on the beach can hurt sea animals.",
+              "protect": "Not correct. The answer is **litter**.\nTo protect is to keep something safe from harm. It does not name rubbish.\nLitter is rubbish left on the ground in a public place, such as a beach.\nExample: Litter on the beach can hurt sea animals."
+            }
+          }
+        }
+      ],
+      "style": "riddle"
+    },
+    {
+      "activity_id": "V4",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Choose the correct sentence",
+      "instruction": "Click the sentence that is correct.",
+      "units": [
+        {
+          "unit_id": "C1",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Plastic bags take a very long time to break down.",
+            "Plastic bags are made by nature.",
+            "Plastic bags are a kind of fresh fruit."
+          ],
+          "answer": "Plastic bags take a very long time to break down.",
+          "explanation": "This sentence is true: plastic stays in the environment for hundreds of years.",
+          "option_feedback": {
+            "Plastic bags are made by nature.": "Plastic is made in factories, not by nature.",
+            "Plastic bags are a kind of fresh fruit.": "Plastic bags are a material made by people. They are not food."
+          },
+          "example": "Plastic bags take hundreds of years to break down.",
+          "feedback": {
+            "correct": "Correct! The answer is **Plastic bags take a very long time to break down.**\nThis sentence is true: plastic stays in the environment for hundreds of years.\nExample: Plastic bags take hundreds of years to break down.",
+            "wrong": {
+              "Plastic bags are made by nature.": "Not correct. The answer is **Plastic bags take a very long time to break down.**\nPlastic is made in factories, not by nature.\nThis sentence is true: plastic stays in the environment for hundreds of years.\nExample: Plastic bags take hundreds of years to break down.",
+              "Plastic bags are a kind of fresh fruit.": "Not correct. The answer is **Plastic bags take a very long time to break down.**\nPlastic bags are a material made by people. They are not food.\nThis sentence is true: plastic stays in the environment for hundreds of years.\nExample: Plastic bags take hundreds of years to break down."
+            }
+          }
+        },
+        {
+          "unit_id": "C2",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "We can reduce waste by bringing our own bags.",
+            "We can reduce waste by throwing more things away.",
+            "We can reduce waste by leaving litter on the street."
+          ],
+          "answer": "We can reduce waste by bringing our own bags.",
+          "explanation": "To reduce means to make something less, and our own bags help us use fewer plastic bags.",
+          "option_feedback": {
+            "We can reduce waste by throwing more things away.": "Throwing more things away makes more waste, not less.",
+            "We can reduce waste by leaving litter on the street.": "Leaving litter on the street makes pollution and does not reduce waste."
+          },
+          "example": "We can reduce rubbish by bringing our own bags.",
+          "feedback": {
+            "correct": "Correct! The answer is **We can reduce waste by bringing our own bags.**\nTo reduce means to make something less, and our own bags help us use fewer plastic bags.\nExample: We can reduce rubbish by bringing our own bags.",
+            "wrong": {
+              "We can reduce waste by throwing more things away.": "Not correct. The answer is **We can reduce waste by bringing our own bags.**\nThrowing more things away makes more waste, not less.\nTo reduce means to make something less, and our own bags help us use fewer plastic bags.\nExample: We can reduce rubbish by bringing our own bags.",
+              "We can reduce waste by leaving litter on the street.": "Not correct. The answer is **We can reduce waste by bringing our own bags.**\nLeaving litter on the street makes pollution and does not reduce waste.\nTo reduce means to make something less, and our own bags help us use fewer plastic bags.\nExample: We can reduce rubbish by bringing our own bags."
+            }
+          }
+        },
+        {
+          "unit_id": "C3",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Trees protect the soil and give us clean air.",
+            "Trees cause air pollution in big cities.",
+            "Trees are made in factories."
+          ],
+          "answer": "Trees protect the soil and give us clean air.",
+          "explanation": "To protect means to keep something safe from harm, and trees keep soil safe and give clean air.",
+          "option_feedback": {
+            "Trees cause air pollution in big cities.": "Trees help to clean the air. They do not cause pollution.",
+            "Trees are made in factories.": "Trees are natural. They grow in nature and are not made in factories."
+          },
+          "example": "Trees protect the soil and give us clean air.",
+          "feedback": {
+            "correct": "Correct! The answer is **Trees protect the soil and give us clean air.**\nTo protect means to keep something safe from harm, and trees keep soil safe and give clean air.\nExample: Trees protect the soil and give us clean air.",
+            "wrong": {
+              "Trees cause air pollution in big cities.": "Not correct. The answer is **Trees protect the soil and give us clean air.**\nTrees help to clean the air. They do not cause pollution.\nTo protect means to keep something safe from harm, and trees keep soil safe and give clean air.\nExample: Trees protect the soil and give us clean air.",
+              "Trees are made in factories.": "Not correct. The answer is **Trees protect the soil and give us clean air.**\nTrees are natural. They grow in nature and are not made in factories.\nTo protect means to keep something safe from harm, and trees keep soil safe and give clean air.\nExample: Trees protect the soil and give us clean air."
+            }
+          }
+        }
+      ],
+      "style": "correct_sentence"
+    },
+    {
+      "activity_id": "V5",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Complete the Eco Pledge",
+      "instruction": "Type the missing word. Use a word from this lesson. Read the hint.",
+      "units": [
+        {
+          "unit_id": "F1",
+          "input": "fill_blanks",
+          "prompt": "Please put your ____ in the bin instead of leaving it on the street.",
+          "answer": [
+            "litter"
+          ],
+          "explanation": "Litter is rubbish left on the ground in a public place, so we should put it in a bin.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "litter"
+            ]
+          ],
+          "hint": "The word starts with l.",
+          "mistakes": {
+            "rubbish": "'Rubbish' is also a good word, but this lesson's word for rubbish left on the ground is 'litter'.",
+            "waste": "Waste means things we throw away. The word for rubbish left on the street is 'litter'."
+          },
+          "example": "Please put your litter in the bin.",
+          "feedback": {
+            "correct": "Correct! The answer is **litter**.\nLitter is rubbish left on the ground in a public place, so we should put it in a bin.\nExample: Please put your litter in the bin.",
+            "wrong": {
+              "_any": "Not correct. The answer is **litter**.\nThink about the word for rubbish left on the ground.\nLitter is rubbish left on the ground in a public place, so we should put it in a bin.\nExample: Please put your litter in the bin.",
+              "rubbish": "Not correct. The answer is **litter**.\n'Rubbish' is also a good word, but this lesson's word for rubbish left on the ground is 'litter'.\nLitter is rubbish left on the ground in a public place, so we should put it in a bin.\nExample: Please put your litter in the bin.",
+              "waste": "Not correct. The answer is **litter**.\nWaste means things we throw away. The word for rubbish left on the street is 'litter'.\nLitter is rubbish left on the ground in a public place, so we should put it in a bin.\nExample: Please put your litter in the bin."
+            }
+          }
+        },
+        {
+          "unit_id": "F2",
+          "input": "fill_blanks",
+          "prompt": "We should ____ old glass jars, for example by keeping pencils in them.",
+          "answer": [
+            "reuse"
+          ],
+          "explanation": "To reuse means to use something again instead of throwing it away, and a jar can hold pencils.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "reuse"
+            ]
+          ],
+          "hint": "The word starts with reu.",
+          "mistakes": {
+            "recycle": "To recycle means to change used things into new things. Keeping pencils in a jar uses it again, so it is 'reuse'.",
+            "reduce": "To reduce means to make something less. Keeping pencils in a jar uses it again.",
+            "reused": "After 'should' we need the base form 'reuse'."
+          },
+          "example": "I reuse glass jars to keep my pencils.",
+          "feedback": {
+            "correct": "Correct! The answer is **reuse**.\nTo reuse means to use something again instead of throwing it away, and a jar can hold pencils.\nExample: I reuse glass jars to keep my pencils.",
+            "wrong": {
+              "_any": "Not correct. The answer is **reuse**.\nThink about using something again.\nTo reuse means to use something again instead of throwing it away, and a jar can hold pencils.\nExample: I reuse glass jars to keep my pencils.",
+              "recycle": "Not correct. The answer is **reuse**.\nTo recycle means to change used things into new things. Keeping pencils in a jar uses it again, so it is 'reuse'.\nTo reuse means to use something again instead of throwing it away, and a jar can hold pencils.\nExample: I reuse glass jars to keep my pencils.",
+              "reduce": "Not correct. The answer is **reuse**.\nTo reduce means to make something less. Keeping pencils in a jar uses it again.\nTo reuse means to use something again instead of throwing it away, and a jar can hold pencils.\nExample: I reuse glass jars to keep my pencils.",
+              "reused": "Not correct. The answer is **reuse**.\nAfter 'should' we need the base form 'reuse'.\nTo reuse means to use something again instead of throwing it away, and a jar can hold pencils.\nExample: I reuse glass jars to keep my pencils."
+            }
+          }
+        },
+        {
+          "unit_id": "F3",
+          "input": "fill_blanks",
+          "prompt": "Cars and factories cause air ____.",
+          "answer": [
+            "pollution"
+          ],
+          "explanation": "Pollution means dirty or harmful things in the air, water or land, and cars and factories make the air dirty.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "pollution"
+            ]
+          ],
+          "hint": "The word starts with p.",
+          "mistakes": {
+            "polluted": "'Polluted' is an adjective. After 'air' in this sentence we need the noun 'pollution'.",
+            "waste": "Waste means things we throw away. The word for harmful dirt in the air is 'pollution'."
+          },
+          "example": "Traffic causes air pollution in big cities.",
+          "feedback": {
+            "correct": "Correct! The answer is **pollution**.\nPollution means dirty or harmful things in the air, water or land, and cars and factories make the air dirty.\nExample: Traffic causes air pollution in big cities.",
+            "wrong": {
+              "_any": "Not correct. The answer is **pollution**.\nThink about the noun for harmful dirt in the air.\nPollution means dirty or harmful things in the air, water or land, and cars and factories make the air dirty.\nExample: Traffic causes air pollution in big cities.",
+              "polluted": "Not correct. The answer is **pollution**.\n'Polluted' is an adjective. After 'air' in this sentence we need the noun 'pollution'.\nPollution means dirty or harmful things in the air, water or land, and cars and factories make the air dirty.\nExample: Traffic causes air pollution in big cities.",
+              "waste": "Not correct. The answer is **pollution**.\nWaste means things we throw away. The word for harmful dirt in the air is 'pollution'.\nPollution means dirty or harmful things in the air, water or land, and cars and factories make the air dirty.\nExample: Traffic causes air pollution in big cities."
+            }
+          }
+        },
+        {
+          "unit_id": "F4",
+          "input": "fill_blanks",
+          "prompt": "Paper, cans and glass bottles can be ____ into new things.",
+          "answer": [
+            "recycled"
+          ],
+          "explanation": "After 'can be' we use the past participle. The past participle of 'recycle' is 'recycled'.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "recycled"
+            ]
+          ],
+          "hint": "Use the -ed form of 'recycle'.",
+          "mistakes": {
+            "recycle": "After 'can be' we need the past participle, not the base form.",
+            "recycling": "After 'can be' we need the past participle 'recycled', not the -ing form."
+          },
+          "example": "Old paper can be recycled into new notebooks.",
+          "feedback": {
+            "correct": "Correct! The answer is **recycled**.\nAfter 'can be' we use the past participle. The past participle of 'recycle' is 'recycled'.\nExample: Old paper can be recycled into new notebooks.",
+            "wrong": {
+              "_any": "Not correct. The answer is **recycled**.\nUse the -ed form of 'recycle'.\nAfter 'can be' we use the past participle. The past participle of 'recycle' is 'recycled'.\nExample: Old paper can be recycled into new notebooks.",
+              "recycle": "Not correct. The answer is **recycled**.\nAfter 'can be' we need the past participle, not the base form.\nAfter 'can be' we use the past participle. The past participle of 'recycle' is 'recycled'.\nExample: Old paper can be recycled into new notebooks.",
+              "recycling": "Not correct. The answer is **recycled**.\nAfter 'can be' we need the past participle 'recycled', not the -ing form.\nAfter 'can be' we use the past participle. The past participle of 'recycle' is 'recycled'.\nExample: Old paper can be recycled into new notebooks."
+            }
+          }
+        }
+      ],
+      "style": "word_box"
+    },
+    {
+      "activity_id": "V6",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can say what ten environment words mean.",
+        "I can choose the correct sentence about the environment.",
+        "I can type the right word form to finish a sentence."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "My Eco Pledge",
+    "lines": [
+      "Please put your litter in the bin instead of leaving it on the street.",
+      "We should reuse old glass jars, for example by keeping pencils in them.",
+      "Cars and factories cause air pollution.",
+      "Paper, cans and glass bottles can be recycled into new things."
+    ]
+  },
+  "content_version": "2.0",
+  "review_status": "draft_for_teacher_review"
+}

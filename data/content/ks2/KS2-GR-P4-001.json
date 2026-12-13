@@ -1,0 +1,437 @@
+{
+  "item_id": "KS2-GR-P4-001",
+  "item_type": "grammar_task",
+  "key_stage": "KS2",
+  "grade_level": "P4",
+  "title": "My Weekend Diary",
+  "learning_targets": {
+    "strand": "Experience Strand",
+    "target_wording_from_guide": "to respond and give expression to real and imaginative experience",
+    "objectives_paraphrased": [
+      "Use the past simple of regular verbs (-ed) and common irregular verbs to talk about finished actions",
+      "Put words in order to make correct past simple sentences",
+      "Write short diary sentences about a weekend"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils use the past simple tense to tell what someone did last weekend, so that they can share past experiences clearly in a diary (responding to and expressing real experience).",
+    "context": "Your class is making a Weekend Diary book. Kelvin's diary is the model. Then you help to finish a diary page for Mei, using notes her mum wrote down.",
+    "mode_of_thinking_and_doing": "Thinking: notice which verbs add -ed and which change their spelling, then decide which form fits. Doing: choose, put words in order, and complete sentences from a word box (you may also type).",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read Kelvin's diary and look at the pictures.",
+        "knowledge_and_skills_used": "Reading for meaning; noticing verbs that tell about the past"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Answer five questions about the past tense forms in the diary. The diary stays on the screen.",
+        "knowledge_and_skills_used": "Regular and irregular verbs; word order in past simple sentences"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Use Mei's notes to complete four diary sentences. You can use the word box or type.",
+        "knowledge_and_skills_used": "Choosing the correct past form; spelling of common irregular verbs"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Read Mei's finished diary page aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A Weekend Diary page for Mei with four correct past simple sentences."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Past simple of regular verbs: played, visited, watched, helped",
+      "Past simple of common irregular verbs: went, ate, made, swam, read"
+    ],
+    "vocabulary": [
+      "weekend",
+      "cousin",
+      "noodles",
+      "egg tart",
+      "film"
+    ],
+    "note": "Grammar is met in a diary first, then practised and used."
+  },
+  "activities": [
+    {
+      "activity_id": "A1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the diary",
+      "instruction": "Read the diary. Look at the verbs that tell what Kelvin did.",
+      "display": {
+        "type": "passage",
+        "title": "Kelvin's Weekend Diary",
+        "text": "Last Saturday, I got up early. I played football with my cousins in the park. Then we went to a noodle shop and ate lunch. In the afternoon, I visited my grandmother. She made egg tarts and I helped her. At night, I watched a film and went to bed at ten o'clock. It was a happy weekend.",
+        "pictures": [
+          {
+            "emoji": "⚽🌳",
+            "alt": "Kelvin plays football in the park"
+          },
+          {
+            "emoji": "🍜",
+            "alt": "A bowl of noodles for lunch"
+          },
+          {
+            "emoji": "👵🥧",
+            "alt": "Grandmother and egg tarts"
+          }
+        ],
+        "vocabulary_support": [
+          {
+            "word": "cousin",
+            "meaning": "the child of your aunt or uncle"
+          },
+          {
+            "word": "egg tart",
+            "meaning": "a small sweet pie with a soft egg filling"
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "A2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Notice the past tense",
+      "instruction": "Look at the diary. Then answer.",
+      "units": [
+        {
+          "unit_id": "N1",
+          "input": "choice",
+          "prompt": "Which word in the diary is the past tense of 'go'?",
+          "options": [
+            "went",
+            "goed",
+            "gone",
+            "going"
+          ],
+          "answer": "went",
+          "explanation": "'Go' is an irregular verb, so it does not take -ed. Its past tense is 'went'.",
+          "option_feedback": {
+            "goed": "'Goed' is not a real English word. Irregular verbs change their spelling instead of adding -ed.",
+            "gone": "'Gone' is the past participle. We use it after 'has' or 'have', for example 'She has gone'.",
+            "going": "'Going' is the -ing form. It is used with 'am', 'is' or 'are'."
+          },
+          "example": "Last Sunday, we went to the beach.",
+          "feedback": {
+            "correct": "Correct! The answer is **went**.\n'Go' is an irregular verb, so it does not take -ed. Its past tense is 'went'.\nExample: Last Sunday, we went to the beach.",
+            "wrong": {
+              "goed": "Not correct. The answer is **went**.\n'Goed' is not a real English word. Irregular verbs change their spelling instead of adding -ed.\n'Go' is an irregular verb, so it does not take -ed. Its past tense is 'went'.\nExample: Last Sunday, we went to the beach.",
+              "gone": "Not correct. The answer is **went**.\n'Gone' is the past participle. We use it after 'has' or 'have', for example 'She has gone'.\n'Go' is an irregular verb, so it does not take -ed. Its past tense is 'went'.\nExample: Last Sunday, we went to the beach.",
+              "going": "Not correct. The answer is **went**.\n'Going' is the -ing form. It is used with 'am', 'is' or 'are'.\n'Go' is an irregular verb, so it does not take -ed. Its past tense is 'went'.\nExample: Last Sunday, we went to the beach."
+            }
+          }
+        },
+        {
+          "unit_id": "N2",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "I eated noodles for lunch.",
+            "I ate noodles for lunch.",
+            "I eat noodles for lunch yesterday."
+          ],
+          "answer": "I ate noodles for lunch.",
+          "explanation": "'Eat' is an irregular verb. Its past tense is 'ate'. The diary is about last Saturday, so we need the past tense.",
+          "option_feedback": {
+            "I eated noodles for lunch.": "We do not add -ed to 'eat'. The correct past tense is 'ate'.",
+            "I eat noodles for lunch yesterday.": "'Eat' is present tense, but 'yesterday' tells us the action is finished. We need 'ate'."
+          },
+          "example": "My sister ate two egg tarts.",
+          "feedback": {
+            "correct": "Correct! The answer is **I ate noodles for lunch.**\n'Eat' is an irregular verb. Its past tense is 'ate'. The diary is about last Saturday, so we need the past tense.\nExample: My sister ate two egg tarts.",
+            "wrong": {
+              "I eated noodles for lunch.": "Not correct. The answer is **I ate noodles for lunch.**\nWe do not add -ed to 'eat'. The correct past tense is 'ate'.\n'Eat' is an irregular verb. Its past tense is 'ate'. The diary is about last Saturday, so we need the past tense.\nExample: My sister ate two egg tarts.",
+              "I eat noodles for lunch yesterday.": "Not correct. The answer is **I ate noodles for lunch.**\n'Eat' is present tense, but 'yesterday' tells us the action is finished. We need 'ate'.\n'Eat' is an irregular verb. Its past tense is 'ate'. The diary is about last Saturday, so we need the past tense.\nExample: My sister ate two egg tarts."
+            }
+          }
+        },
+        {
+          "unit_id": "N3",
+          "input": "choice",
+          "prompt": "Which verb adds -ed in the past simple?",
+          "options": [
+            "visit",
+            "make",
+            "go",
+            "eat"
+          ],
+          "answer": "visit",
+          "explanation": "'Visit' is a regular verb, so we add -ed to make 'visited'.",
+          "option_feedback": {
+            "make": "'Make' is irregular. Its past tense is 'made'.",
+            "go": "'Go' is irregular. Its past tense is 'went'.",
+            "eat": "'Eat' is irregular. Its past tense is 'ate'."
+          },
+          "example": "I visited my aunt last week.",
+          "feedback": {
+            "correct": "Correct! The answer is **visit**.\n'Visit' is a regular verb, so we add -ed to make 'visited'.\nExample: I visited my aunt last week.",
+            "wrong": {
+              "make": "Not correct. The answer is **visit**.\n'Make' is irregular. Its past tense is 'made'.\n'Visit' is a regular verb, so we add -ed to make 'visited'.\nExample: I visited my aunt last week.",
+              "go": "Not correct. The answer is **visit**.\n'Go' is irregular. Its past tense is 'went'.\n'Visit' is a regular verb, so we add -ed to make 'visited'.\nExample: I visited my aunt last week.",
+              "eat": "Not correct. The answer is **visit**.\n'Eat' is irregular. Its past tense is 'ate'.\n'Visit' is a regular verb, so we add -ed to make 'visited'.\nExample: I visited my aunt last week."
+            }
+          }
+        },
+        {
+          "unit_id": "N4",
+          "input": "fill_blanks",
+          "prompt": "I ____ football with my cousins, and then we ____ to a noodle shop.",
+          "answer": [
+            "played",
+            "went"
+          ],
+          "explanation": "'Play' is regular, so we say 'played'. 'Go' is irregular, so we say 'went'. Both verbs must be in the past tense because Kelvin writes about last Saturday.",
+          "word_box": [
+            "played",
+            "went",
+            "goed",
+            "play",
+            "go"
+          ],
+          "accept": [
+            [
+              "played"
+            ],
+            [
+              "went"
+            ]
+          ],
+          "example": "We played games and went home.",
+          "feedback": {
+            "correct": "Correct! The answers are **played** and **went**.\n'Play' is regular, so we say 'played'. 'Go' is irregular, so we say 'went'. Both verbs must be in the past tense because Kelvin writes about last Saturday.\nExample: We played games and went home.",
+            "wrong": {
+              "_any": "Not correct. The answers are **played** and **went**.\nBoth blanks need the past tense of the verb, because the diary tells us about last Saturday.\n'Play' is regular, so we say 'played'. 'Go' is irregular, so we say 'went'. Both verbs must be in the past tense because Kelvin writes about last Saturday.\nExample: We played games and went home."
+            }
+          }
+        },
+        {
+          "unit_id": "N5",
+          "input": "order",
+          "prompt": "Put the words in order.",
+          "tiles": [
+            "Yesterday,",
+            "I",
+            "visited",
+            "my",
+            "grandmother."
+          ],
+          "answer": "Yesterday, I visited my grandmother.",
+          "explanation": "In a past simple sentence the verb comes after the subject: 'I visited'. A time word such as 'Yesterday' can start the sentence.",
+          "example": "Last week, we visited the museum.",
+          "feedback": {
+            "correct": "Correct! The answer is **Yesterday, I visited my grandmother.**\nIn a past simple sentence the verb comes after the subject: 'I visited'. A time word such as 'Yesterday' can start the sentence.\nExample: Last week, we visited the museum.",
+            "wrong": {
+              "_any": "Not correct. The answer is **Yesterday, I visited my grandmother.**\nStart with the time word, then say who did it, then the verb and the object.\nIn a past simple sentence the verb comes after the subject: 'I visited'. A time word such as 'Yesterday' can start the sentence.\nExample: Last week, we visited the museum."
+            }
+          }
+        }
+      ],
+      "reference": "A1"
+    },
+    {
+      "activity_id": "A3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Complete Mei's diary page",
+      "instruction": "Use Mei's notes to finish each sentence. Tap or drag a word from the word box, or type the word.",
+      "units": [
+        {
+          "unit_id": "D1",
+          "input": "fill_blanks",
+          "prompt": "Mei ____ in the pool.",
+          "answer": [
+            "swam"
+          ],
+          "explanation": "'Swim' is irregular. Its past tense is 'swam'.",
+          "word_box": [
+            "swam",
+            "swimmed",
+            "swim",
+            "swum"
+          ],
+          "allow_typing": true,
+          "accept": [
+            [
+              "swam"
+            ]
+          ],
+          "mistakes": {
+            "swimmed": "'Swim' is irregular, so we do not add -ed.",
+            "swim": "'Swim' is the present tense. Mei's diary is about last Saturday.",
+            "swum": "'Swum' is the past participle ('has swum'). The simple past is 'swam'."
+          },
+          "example": "Last summer, my brother swam in the sea.",
+          "feedback": {
+            "correct": "Correct! The answer is **swam**.\n'Swim' is irregular. Its past tense is 'swam'.\nExample: Last summer, my brother swam in the sea.",
+            "wrong": {
+              "_any": "Not correct. The answer is **swam**.\nCheck the verb form.\n'Swim' is irregular. Its past tense is 'swam'.\nExample: Last summer, my brother swam in the sea.",
+              "swimmed": "Not correct. The answer is **swam**.\n'Swim' is irregular, so we do not add -ed.\n'Swim' is irregular. Its past tense is 'swam'.\nExample: Last summer, my brother swam in the sea.",
+              "swim": "Not correct. The answer is **swam**.\n'Swim' is the present tense. Mei's diary is about last Saturday.\n'Swim' is irregular. Its past tense is 'swam'.\nExample: Last summer, my brother swam in the sea.",
+              "swum": "Not correct. The answer is **swam**.\n'Swum' is the past participle ('has swum'). The simple past is 'swam'.\n'Swim' is irregular. Its past tense is 'swam'.\nExample: Last summer, my brother swam in the sea."
+            }
+          }
+        },
+        {
+          "unit_id": "D2",
+          "input": "fill_blanks",
+          "prompt": "Mei ____ noodles for lunch.",
+          "answer": [
+            "ate"
+          ],
+          "explanation": "'Eat' is irregular. Its past tense is 'ate'.",
+          "word_box": [
+            "ate",
+            "eated",
+            "eaten",
+            "eat"
+          ],
+          "allow_typing": true,
+          "accept": [
+            [
+              "ate"
+            ]
+          ],
+          "mistakes": {
+            "eated": "We do not add -ed to 'eat'. The past tense is 'ate'.",
+            "eaten": "'Eaten' is the past participle ('has eaten'). The simple past is 'ate'.",
+            "eat": "'Eat' is the present tense. Mei's diary is about last Saturday."
+          },
+          "example": "We ate rice and fish for dinner.",
+          "feedback": {
+            "correct": "Correct! The answer is **ate**.\n'Eat' is irregular. Its past tense is 'ate'.\nExample: We ate rice and fish for dinner.",
+            "wrong": {
+              "_any": "Not correct. The answer is **ate**.\nCheck the verb form.\n'Eat' is irregular. Its past tense is 'ate'.\nExample: We ate rice and fish for dinner.",
+              "eated": "Not correct. The answer is **ate**.\nWe do not add -ed to 'eat'. The past tense is 'ate'.\n'Eat' is irregular. Its past tense is 'ate'.\nExample: We ate rice and fish for dinner.",
+              "eaten": "Not correct. The answer is **ate**.\n'Eaten' is the past participle ('has eaten'). The simple past is 'ate'.\n'Eat' is irregular. Its past tense is 'ate'.\nExample: We ate rice and fish for dinner.",
+              "eat": "Not correct. The answer is **ate**.\n'Eat' is the present tense. Mei's diary is about last Saturday.\n'Eat' is irregular. Its past tense is 'ate'.\nExample: We ate rice and fish for dinner."
+            }
+          }
+        },
+        {
+          "unit_id": "D3",
+          "input": "fill_blanks",
+          "prompt": "Mei ____ a book in the afternoon.",
+          "answer": [
+            "read"
+          ],
+          "explanation": "'Read' is irregular in sound. The spelling stays the same in the past tense, but we say it like 'red'.",
+          "word_box": [
+            "read",
+            "readed",
+            "reads",
+            "reading"
+          ],
+          "accept": [
+            [
+              "read"
+            ]
+          ],
+          "mistakes": {
+            "readed": "'Read' does not take -ed. The past tense has the same spelling: 'read'.",
+            "reads": "'Reads' is the present tense for one person. The diary is about last Saturday.",
+            "reading": "'Reading' is the -ing form. We need the past simple."
+          },
+          "example": "I read three books last month.",
+          "feedback": {
+            "correct": "Correct! The answer is **read**.\n'Read' is irregular in sound. The spelling stays the same in the past tense, but we say it like 'red'.\nExample: I read three books last month.",
+            "wrong": {
+              "_any": "Not correct. The answer is **read**.\nCheck the verb form.\n'Read' is irregular in sound. The spelling stays the same in the past tense, but we say it like 'red'.\nExample: I read three books last month.",
+              "readed": "Not correct. The answer is **read**.\n'Read' does not take -ed. The past tense has the same spelling: 'read'.\n'Read' is irregular in sound. The spelling stays the same in the past tense, but we say it like 'red'.\nExample: I read three books last month.",
+              "reads": "Not correct. The answer is **read**.\n'Reads' is the present tense for one person. The diary is about last Saturday.\n'Read' is irregular in sound. The spelling stays the same in the past tense, but we say it like 'red'.\nExample: I read three books last month.",
+              "reading": "Not correct. The answer is **read**.\n'Reading' is the -ing form. We need the past simple.\n'Read' is irregular in sound. The spelling stays the same in the past tense, but we say it like 'red'.\nExample: I read three books last month."
+            }
+          }
+        },
+        {
+          "unit_id": "D4",
+          "input": "fill_blanks",
+          "prompt": "Mei ____ a film at night.",
+          "answer": [
+            "watched"
+          ],
+          "explanation": "'Watch' is a regular verb, so we add -ed to make 'watched'.",
+          "word_box": [
+            "watched",
+            "watch",
+            "watching",
+            "wached"
+          ],
+          "accept": [
+            [
+              "watched"
+            ]
+          ],
+          "mistakes": {
+            "watch": "'Watch' is the present tense. Mei's diary is about last Saturday.",
+            "watching": "'Watching' is the -ing form. We need the past simple.",
+            "wached": "Check the spelling. 'Watch' already ends in -ch, so we add -ed: 'watched'."
+          },
+          "example": "We watched a football match on TV.",
+          "feedback": {
+            "correct": "Correct! The answer is **watched**.\n'Watch' is a regular verb, so we add -ed to make 'watched'.\nExample: We watched a football match on TV.",
+            "wrong": {
+              "_any": "Not correct. The answer is **watched**.\nCheck the verb form.\n'Watch' is a regular verb, so we add -ed to make 'watched'.\nExample: We watched a football match on TV.",
+              "watch": "Not correct. The answer is **watched**.\n'Watch' is the present tense. Mei's diary is about last Saturday.\n'Watch' is a regular verb, so we add -ed to make 'watched'.\nExample: We watched a football match on TV.",
+              "watching": "Not correct. The answer is **watched**.\n'Watching' is the -ing form. We need the past simple.\n'Watch' is a regular verb, so we add -ed to make 'watched'.\nExample: We watched a football match on TV.",
+              "wached": "Not correct. The answer is **watched**.\nCheck the spelling. 'Watch' already ends in -ch, so we add -ed: 'watched'.\n'Watch' is a regular verb, so we add -ed to make 'watched'.\nExample: We watched a football match on TV."
+            }
+          }
+        }
+      ],
+      "card": {
+        "title": "Mei's Saturday",
+        "note": "Mei's mum wrote down what Mei did last Saturday.",
+        "rows": [
+          {
+            "label": "🏊 swim",
+            "value": "in the pool"
+          },
+          {
+            "label": "🍜 eat",
+            "value": "noodles for lunch"
+          },
+          {
+            "label": "📖 read",
+            "value": "a book in the afternoon"
+          },
+          {
+            "label": "🎬 watch",
+            "value": "a film at night"
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "A4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can use the past simple for finished actions.",
+        "I can write regular and irregular past tense verbs.",
+        "I can put words in order to make a past simple sentence."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "Mei's Saturday Diary",
+    "lines": [
+      "Mei swam in the pool.",
+      "Mei ate noodles for lunch.",
+      "Mei read a book in the afternoon.",
+      "Mei watched a film at night."
+    ]
+  },
+  "content_version": "2.0",
+  "review_status": "draft_for_teacher_review"
+}

@@ -1,0 +1,453 @@
+{
+  "item_id": "KS2-RP-P6-001",
+  "item_type": "role_play_scenario",
+  "key_stage": "KS2",
+  "grade_level": "P6",
+  "title": "Student Council Meeting: Recycling Day",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to solve problems",
+    "objectives_paraphrased": [
+      "Give an opinion with a reason and respond politely to other opinions",
+      "Make suggestions with 'I suggest + -ing'",
+      "Reach a decision and agree the next steps in a meeting"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils take part in a student council meeting to choose a date and decide what to collect for Recycling Day, so that the group can solve a problem and make a clear plan together (solving problems).",
+    "context": "The Student Council is planning a Recycling Day for the whole school. Kelvin chairs the meeting and Ms Chan advises. You choose to be Mandy or Eddie, and the companion plays the other three characters.",
+    "mode_of_thinking_and_doing": "Thinking: read the agenda, weigh up opinions and decide how to respond politely. Doing: act out the meeting by choosing or typing the right words for each turn.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the agenda and the useful phrases.",
+        "knowledge_and_skills_used": "Reading an agenda; meeting language"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Check two facts about the meeting. The agenda stays on the screen.",
+        "knowledge_and_skills_used": "Finding information; numbers"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Choose to be Mandy or Eddie and act out the meeting. On your turns, choose or type the right words. The agenda and phrases stay on the screen.",
+        "knowledge_and_skills_used": "Opinions with reasons; polite disagreement; suggestions; agreeing next steps"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Read your finished meeting aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A meeting record in which the council chooses a date, decides what to collect and agrees the next step."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Opinions: In my opinion, we should ... because ...",
+      "Polite disagreement: I see your point, but ...",
+      "Suggestions: I suggest + -ing; Shall we ...?"
+    ],
+    "vocabulary": [
+      "agenda",
+      "chairperson",
+      "vote",
+      "opinion",
+      "suggest"
+    ],
+    "note": "Phrases are practised inside a meeting with four characters."
+  },
+  "activities": [
+    {
+      "activity_id": "D1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Agenda and useful phrases",
+      "instruction": "Read the agenda. Read the useful phrases aloud.",
+      "display": {
+        "type": "key_phrases",
+        "title": "Agenda and useful phrases",
+        "notes": [
+          "Student Council Meeting (20 minutes)",
+          "1. Choose a date for Recycling Day",
+          "2. Decide what to collect",
+          "3. Choose who will help"
+        ],
+        "key_language_points": [
+          {
+            "pattern": "In my opinion, we should ..., because ...",
+            "meaning": "giving your opinion with a reason",
+            "example": "In my opinion, we should choose Friday, because many students can stay after school."
+          },
+          {
+            "pattern": "I see your point, but ...",
+            "meaning": "disagreeing politely",
+            "example": "I see your point, but some students have clubs on Fridays."
+          },
+          {
+            "pattern": "I suggest + -ing",
+            "meaning": "making a suggestion",
+            "example": "I suggest collecting paper and cans."
+          },
+          {
+            "pattern": "Let's vote.",
+            "meaning": "asking the group to decide",
+            "example": "Let's vote on the date."
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "D2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Check the agenda",
+      "instruction": "Look at the agenda. Then choose.",
+      "units": [
+        {
+          "unit_id": "O1",
+          "input": "choice",
+          "prompt": "What must the council decide first?",
+          "options": [
+            "a date for Recycling Day",
+            "what to collect",
+            "who will help"
+          ],
+          "answer": "a date for Recycling Day",
+          "explanation": "The agenda lists 'Choose a date for Recycling Day' as the first item.",
+          "option_feedback": {
+            "what to collect": "'Decide what to collect' is the second item on the agenda.",
+            "who will help": "'Choose who will help' is the third item on the agenda."
+          },
+          "example": "First, we choose the date.",
+          "feedback": {
+            "correct": "Correct! The answer is **a date for Recycling Day**.\nThe agenda lists 'Choose a date for Recycling Day' as the first item.\nExample: First, we choose the date.",
+            "wrong": {
+              "what to collect": "Not correct. The answer is **a date for Recycling Day**.\n'Decide what to collect' is the second item on the agenda.\nThe agenda lists 'Choose a date for Recycling Day' as the first item.\nExample: First, we choose the date.",
+              "who will help": "Not correct. The answer is **a date for Recycling Day**.\n'Choose who will help' is the third item on the agenda.\nThe agenda lists 'Choose a date for Recycling Day' as the first item.\nExample: First, we choose the date."
+            }
+          }
+        },
+        {
+          "unit_id": "O2",
+          "input": "choice",
+          "prompt": "How long is the meeting?",
+          "options": [
+            "10 minutes",
+            "20 minutes",
+            "40 minutes"
+          ],
+          "answer": "20 minutes",
+          "explanation": "The agenda says 'Student Council Meeting (20 minutes)'.",
+          "option_feedback": {
+            "10 minutes": "The meeting is longer than 10 minutes. The agenda says 20 minutes.",
+            "40 minutes": "The meeting is shorter than 40 minutes. The agenda says 20 minutes."
+          },
+          "example": "The meeting is 20 minutes long.",
+          "feedback": {
+            "correct": "Correct! The answer is **20 minutes**.\nThe agenda says 'Student Council Meeting (20 minutes)'.\nExample: The meeting is 20 minutes long.",
+            "wrong": {
+              "10 minutes": "Not correct. The answer is **20 minutes**.\nThe meeting is longer than 10 minutes. The agenda says 20 minutes.\nThe agenda says 'Student Council Meeting (20 minutes)'.\nExample: The meeting is 20 minutes long.",
+              "40 minutes": "Not correct. The answer is **20 minutes**.\nThe meeting is shorter than 40 minutes. The agenda says 20 minutes.\nThe agenda says 'Student Council Meeting (20 minutes)'.\nExample: The meeting is 20 minutes long."
+            }
+          }
+        }
+      ],
+      "reference": "D1"
+    },
+    {
+      "activity_id": "D3",
+      "stage": "task",
+      "kind": "role_play",
+      "title": "Role play: The Recycling Day meeting",
+      "instruction": "Choose Mandy or Eddie. The companion plays the other characters. On your turns, choose or type the right words.",
+      "roles": [
+        {
+          "role_id": "K",
+          "name": "Kelvin",
+          "description": "the chairperson",
+          "learner_role": false
+        },
+        {
+          "role_id": "M",
+          "name": "Mandy",
+          "description": "suggests a date and offers help",
+          "learner_role": true
+        },
+        {
+          "role_id": "E",
+          "name": "Eddie",
+          "description": "suggests what to collect",
+          "learner_role": true
+        },
+        {
+          "role_id": "C",
+          "name": "Ms Chan",
+          "description": "the teacher adviser",
+          "learner_role": false
+        }
+      ],
+      "script": [
+        {
+          "turn": 1,
+          "role": "K",
+          "line": "Welcome, everyone. First, we must choose a date for Recycling Day. Mandy, would you like to start?",
+          "function": "opening the meeting"
+        },
+        {
+          "turn": 2,
+          "role": "M",
+          "line": "Thank you, Kelvin. In my opinion, we should choose Friday, because many students can stay after school.",
+          "function": "giving an opinion with a reason",
+          "unit_id": "T2"
+        },
+        {
+          "turn": 3,
+          "role": "E",
+          "line": "I see your point, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?",
+          "function": "disagreeing politely and suggesting",
+          "unit_id": "T3"
+        },
+        {
+          "turn": 4,
+          "role": "C",
+          "line": "Both ideas have good points. Mandy, what do you think about Thursday?",
+          "function": "asking for a response"
+        },
+        {
+          "turn": 5,
+          "role": "M",
+          "line": "That is a fair point, Eddie. I am happy with Thursday if we start at 3:30 p.m.",
+          "function": "accepting with a condition",
+          "unit_id": "T5"
+        },
+        {
+          "turn": 6,
+          "role": "K",
+          "line": "Good. Let's vote. Thursday at 3:30 p.m. has the most votes. Next, what shall we collect?",
+          "function": "voting and moving on"
+        },
+        {
+          "turn": 7,
+          "role": "E",
+          "line": "I suggest collecting paper, cans and plastic bottles, because they are easy to recycle.",
+          "function": "making a suggestion",
+          "unit_id": "T7"
+        },
+        {
+          "turn": 8,
+          "role": "C",
+          "line": "That is a clear plan. Who will help on the day?",
+          "function": "asking about the next step"
+        },
+        {
+          "turn": 9,
+          "role": "M",
+          "line": "Our class can make posters and tell the whole school about it.",
+          "function": "offering help",
+          "unit_id": "T9"
+        },
+        {
+          "turn": 10,
+          "role": "K",
+          "line": "Excellent. Thank you, everyone. The meeting is closed.",
+          "function": "closing the meeting"
+        },
+        {
+          "turn": 11,
+          "role": "E and M",
+          "line": "Thank you, Kelvin and Ms Chan. We will start our posters tomorrow.",
+          "function": "thanking and saying the next step",
+          "unit_id": "T11"
+        }
+      ],
+      "units": [
+        {
+          "unit_id": "T2",
+          "input": "choice",
+          "prompt": "Mandy wants to give her opinion about the date and give a reason. What does she say?",
+          "options": [
+            "Thank you, Kelvin. In my opinion, we should choose Friday, because many students can stay after school.",
+            "Friday. That is all.",
+            "Thank you, Kelvin. We should choose Friday because I like it."
+          ],
+          "answer": "Thank you, Kelvin. In my opinion, we should choose Friday, because many students can stay after school.",
+          "explanation": "It thanks the chairperson, gives an opinion with 'In my opinion' and a reason that helps many students.",
+          "option_feedback": {
+            "Friday. That is all.": "This gives no reason and does not use a polite meeting phrase. An opinion needs a reason.",
+            "Thank you, Kelvin. We should choose Friday because I like it.": "The reason is only personal. A council needs a reason that helps many students."
+          },
+          "example": "In my opinion, we should hold it in the hall, because it is big.",
+          "feedback": {
+            "correct": "Correct! The answer is **Thank you, Kelvin. In my opinion, we should choose Friday, because many students can stay after school.**\nIt thanks the chairperson, gives an opinion with 'In my opinion' and a reason that helps many students.\nExample: In my opinion, we should hold it in the hall, because it is big.",
+            "wrong": {
+              "Friday. That is all.": "Not correct. The answer is **Thank you, Kelvin. In my opinion, we should choose Friday, because many students can stay after school.**\nThis gives no reason and does not use a polite meeting phrase. An opinion needs a reason.\nIt thanks the chairperson, gives an opinion with 'In my opinion' and a reason that helps many students.\nExample: In my opinion, we should hold it in the hall, because it is big.",
+              "Thank you, Kelvin. We should choose Friday because I like it.": "Not correct. The answer is **Thank you, Kelvin. In my opinion, we should choose Friday, because many students can stay after school.**\nThe reason is only personal. A council needs a reason that helps many students.\nIt thanks the chairperson, gives an opinion with 'In my opinion' and a reason that helps many students.\nExample: In my opinion, we should hold it in the hall, because it is big."
+            }
+          }
+        },
+        {
+          "unit_id": "T3",
+          "input": "fill_blanks",
+          "prompt": "I see your ____, Mandy, but some students have club activities on Fridays.",
+          "answer": [
+            "point"
+          ],
+          "explanation": "'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "point"
+            ]
+          ],
+          "hint": "The phrase is 'I see your ____, but ...'.",
+          "mistakes": {
+            "opinion": "'I see your opinion' is not the fixed phrase. We say 'I see your point'.",
+            "view": "'I see your view' is understandable, but the usual phrase for disagreeing politely is 'I see your point'.",
+            "idea": "'I see your idea' is not the fixed phrase. We say 'I see your point'."
+          },
+          "example": "I see your point, but I think we need more time.",
+          "feedback": {
+            "correct": "Correct! The answer is **point**.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time.",
+            "wrong": {
+              "_any": "Not correct. The answer is **point**.\nThink about the fixed phrase for disagreeing politely.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time.",
+              "opinion": "Not correct. The answer is **point**.\n'I see your opinion' is not the fixed phrase. We say 'I see your point'.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time.",
+              "view": "Not correct. The answer is **point**.\n'I see your view' is understandable, but the usual phrase for disagreeing politely is 'I see your point'.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time.",
+              "idea": "Not correct. The answer is **point**.\n'I see your idea' is not the fixed phrase. We say 'I see your point'.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time."
+            }
+          }
+        },
+        {
+          "unit_id": "T5",
+          "input": "choice",
+          "prompt": "Mandy wants to accept Eddie's suggestion politely and add one condition. What does she say?",
+          "options": [
+            "That is a fair point, Eddie. I am happy with Thursday if we start at 3:30 p.m.",
+            "No, Thursday is a terrible day.",
+            "I do not care about the date."
+          ],
+          "answer": "That is a fair point, Eddie. I am happy with Thursday if we start at 3:30 p.m.",
+          "explanation": "It accepts Eddie's idea politely and adds a clear condition with 'if'.",
+          "option_feedback": {
+            "No, Thursday is a terrible day.": "This is rude and gives no reason. Mandy wants to accept Eddie's suggestion.",
+            "I do not care about the date.": "This shows no interest. A council member should help to make the decision."
+          },
+          "example": "I am happy with that, if we finish before five o'clock.",
+          "feedback": {
+            "correct": "Correct! The answer is **That is a fair point, Eddie. I am happy with Thursday if we start at 3:30 p.m.**\nIt accepts Eddie's idea politely and adds a clear condition with 'if'.\nExample: I am happy with that, if we finish before five o'clock.",
+            "wrong": {
+              "No, Thursday is a terrible day.": "Not correct. The answer is **That is a fair point, Eddie. I am happy with Thursday if we start at 3:30 p.m.**\nThis is rude and gives no reason. Mandy wants to accept Eddie's suggestion.\nIt accepts Eddie's idea politely and adds a clear condition with 'if'.\nExample: I am happy with that, if we finish before five o'clock.",
+              "I do not care about the date.": "Not correct. The answer is **That is a fair point, Eddie. I am happy with Thursday if we start at 3:30 p.m.**\nThis shows no interest. A council member should help to make the decision.\nIt accepts Eddie's idea politely and adds a clear condition with 'if'.\nExample: I am happy with that, if we finish before five o'clock."
+            }
+          }
+        },
+        {
+          "unit_id": "T7",
+          "input": "fill_blanks",
+          "prompt": "I suggest ____ paper, cans and plastic bottles, because they are easy to recycle.",
+          "answer": [
+            "collecting"
+          ],
+          "explanation": "After 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "collecting"
+            ]
+          ],
+          "hint": "Use the -ing form of 'collect'.",
+          "mistakes": {
+            "collect": "After 'suggest' we need the -ing form, not the base form.",
+            "to collect": "We do not use 'to' after 'suggest'. We use the -ing form.",
+            "collected": "'Collected' is the past tense. A suggestion for the future uses the -ing form."
+          },
+          "example": "I suggest meeting at the school gate.",
+          "feedback": {
+            "correct": "Correct! The answer is **collecting**.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate.",
+            "wrong": {
+              "_any": "Not correct. The answer is **collecting**.\nThink about the verb form that follows 'suggest'.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate.",
+              "collect": "Not correct. The answer is **collecting**.\nAfter 'suggest' we need the -ing form, not the base form.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate.",
+              "to collect": "Not correct. The answer is **collecting**.\nWe do not use 'to' after 'suggest'. We use the -ing form.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate.",
+              "collected": "Not correct. The answer is **collecting**.\n'Collected' is the past tense. A suggestion for the future uses the -ing form.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate."
+            }
+          }
+        },
+        {
+          "unit_id": "T9",
+          "input": "choice",
+          "prompt": "Mandy wants to offer her class's help. What does she say?",
+          "options": [
+            "Our class can make posters and tell the whole school about it.",
+            "We will help if you give us money.",
+            "Maybe someone else can do it."
+          ],
+          "answer": "Our class can make posters and tell the whole school about it.",
+          "explanation": "It offers a clear, useful way to help with the day.",
+          "option_feedback": {
+            "We will help if you give us money.": "This is not appropriate for a school council. Pupils help because they care about the project.",
+            "Maybe someone else can do it.": "This does not offer any help. Mandy wants to support the plan."
+          },
+          "example": "Our class can collect the cans on the day.",
+          "feedback": {
+            "correct": "Correct! The answer is **Our class can make posters and tell the whole school about it.**\nIt offers a clear, useful way to help with the day.\nExample: Our class can collect the cans on the day.",
+            "wrong": {
+              "We will help if you give us money.": "Not correct. The answer is **Our class can make posters and tell the whole school about it.**\nThis is not appropriate for a school council. Pupils help because they care about the project.\nIt offers a clear, useful way to help with the day.\nExample: Our class can collect the cans on the day.",
+              "Maybe someone else can do it.": "Not correct. The answer is **Our class can make posters and tell the whole school about it.**\nThis does not offer any help. Mandy wants to support the plan.\nIt offers a clear, useful way to help with the day.\nExample: Our class can collect the cans on the day."
+            }
+          }
+        },
+        {
+          "unit_id": "T11",
+          "input": "choice",
+          "prompt": "Eddie and Mandy want to thank the chairperson and the teacher and say what they will do next. What do they say?",
+          "options": [
+            "Thank you, Kelvin and Ms Chan. We will start our posters tomorrow.",
+            "Finally, the meeting is over.",
+            "See you next year."
+          ],
+          "answer": "Thank you, Kelvin and Ms Chan. We will start our posters tomorrow.",
+          "explanation": "It thanks both people politely and says the next step.",
+          "option_feedback": {
+            "Finally, the meeting is over.": "This is not polite, and it does not thank Kelvin or Ms Chan.",
+            "See you next year.": "Recycling Day is soon. This does not say what Eddie and Mandy will do next."
+          },
+          "example": "Thank you, everyone. We will email the plan tonight.",
+          "feedback": {
+            "correct": "Correct! The answer is **Thank you, Kelvin and Ms Chan. We will start our posters tomorrow.**\nIt thanks both people politely and says the next step.\nExample: Thank you, everyone. We will email the plan tonight.",
+            "wrong": {
+              "Finally, the meeting is over.": "Not correct. The answer is **Thank you, Kelvin and Ms Chan. We will start our posters tomorrow.**\nThis is not polite, and it does not thank Kelvin or Ms Chan.\nIt thanks both people politely and says the next step.\nExample: Thank you, everyone. We will email the plan tonight.",
+              "See you next year.": "Not correct. The answer is **Thank you, Kelvin and Ms Chan. We will start our posters tomorrow.**\nRecycling Day is soon. This does not say what Eddie and Mandy will do next.\nIt thanks both people politely and says the next step.\nExample: Thank you, everyone. We will email the plan tonight."
+            }
+          }
+        }
+      ],
+      "reference": "D1"
+    },
+    {
+      "activity_id": "D4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can give an opinion with a reason.",
+        "I can disagree politely and make a suggestion.",
+        "I can agree the next step in a meeting."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "Recycling Day Meeting Record",
+    "lines": [
+      "Date and time: Thursday at 3:30 p.m.",
+      "What to collect: paper, cans and plastic bottles",
+      "Who will help: Mandy's class will make posters",
+      "Next step: tell the whole school about Recycling Day"
+    ]
+  },
+  "content_version": "2.0",
+  "review_status": "draft_for_teacher_review"
+}

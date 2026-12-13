@@ -210,6 +210,23 @@ function unitView(unit, onDone) {
     });
     onDone(res);
   }
+  function renderTypedAnswers(unit) {
+    const answerCount = unit.input === "text" ? 1 : unit.prompt.split("____").length - 1;
+    const fields = Array.from({ length: answerCount }, (_, i) =>
+      el("input", { type: "text", autocomplete: "off", "aria-label": answerCount === 1 ? "Your answer" : `Blank ${i + 1}` }));
+    const check = el("button", { type: "button" }, "Check");
+    check.addEventListener("click", () => {
+      const answers = fields.map((field) => field.value.trim());
+      if (answers.some((answer) => !answer)) {
+        set(feedback, note("info", "Please fill in every answer."));
+        return;
+      }
+      send(unit.input === "text" ? answers[0] : answers, [check, ...fields]);
+    });
+    return el("div", { class: "typed-answers" },
+      fields.map((field, i) => el("label", {}, answerCount === 1 ? "Your answer" : `Blank ${i + 1}`, field)),
+      check);
+  }
   let input;
   if (unit.input === "choice") {
     const buttons = unit.options.map((o) => {
@@ -280,7 +297,7 @@ function unitView(unit, onDone) {
     } }, `${it.label}. ${it.text}`));
     input = el("div", {}, el("div", { class: "choices" }, buttons), out);
   }
-  else if (unit.input === "fill_blanks") {
+  else if (unit.input === "fill_blanks" && unit.word_box?.length) {
     const parts = unit.prompt.split("____");
     const slots = [];
     const line = el("p", { class: "prompt blanks" });
@@ -316,12 +333,18 @@ function unitView(unit, onDone) {
       }
     });
     go.addEventListener("click", () => {
-      if (go.disabled) return;
+      if (locked || go.disabled) return;
       go.disabled = true;
       chips.forEach((c) => c.disabled = true);
       send(slots.map((s) => s.chip.textContent), null);
     });
     input = el("div", {}, line, el("div", { class: "wordbox" }, el("b", {}, "Word box: "), ...chips), go);
+    if (unit.allow_typing) {
+      input.append(el("p", { class: "muted small" }, "Or type your answer(s):"), renderTypedAnswers(unit));
+    }
+  }
+  else if (unit.input === "text" || unit.input === "fill_blanks") {
+    input = renderTypedAnswers(unit);
   }
 
   return el("div", {}, input, feedback);
@@ -332,10 +355,11 @@ function runUnits(act) {
   let i = 0;
   const show = () => {
     const u = act.units[i], area = el("div");
+    const hasWordBox = u.input === "fill_blanks" && u.word_box?.length;
     const view = unitView(u, () => set(area, el("button", { onclick: () => { i += 1; if (i < act.units.length) show(); else advance(); } }, i === act.units.length - 1 ? "Continue" : "Next")));
     set(holder, el("p", { class: "progress" }, `Question ${i + 1} of ${act.units.length}`),
       el("div", { class: "card" }, pictureFrame(u.picture),
-        u.input !== "fill_blanks" && el("p", { class: "prompt" }, u.prompt), view, area));
+        !hasWordBox && el("p", { class: "prompt" }, u.prompt), view, area));
   };
   show();
   return el("div", {}, act.card && renderCard(act.card), holder);

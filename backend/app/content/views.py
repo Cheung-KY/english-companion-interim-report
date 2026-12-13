@@ -5,7 +5,7 @@ from __future__ import annotations
 from app.content.grading import unit_marks
 from app.content.schema import iter_units
 
-_UNIT_KEYS = ("unit_id", "input", "prompt", "options", "tiles", "items", "picture", "picture_options", "option_media", "word_box")  # never: answer, explanation, example, feedback
+_UNIT_KEYS = ("unit_id", "input", "prompt", "options", "tiles", "items", "picture", "picture_options", "option_media", "word_box", "allow_typing")  # never: answer, explanation, example, feedback
 _ACT_KEYS = ("activity_id", "stage", "kind", "style", "title", "instruction", "card", "reference")
 
 

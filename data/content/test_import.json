@@ -1,0 +1,99 @@
+{
+  "items": [
+    {
+      "item_id": "TEST-KS1-001",
+      "item_type": "grammar_task",
+      "key_stage": "KS1",
+      "grade_level": "P2",
+      "title": "Test Import Task",
+      "learning_targets": {
+        "strand": "Interpersonal Strand",
+        "target_wording_from_guide": "to exchange ideas",
+        "objectives_paraphrased": ["Say what you like"]
+      },
+      "task_features": {
+        "purpose": "Test that import works.",
+        "context": "A simple test.",
+        "mode_of_thinking_and_doing": "Thinking and clicking.",
+        "process": [
+          {
+            "step": 1,
+            "stage": "before",
+            "student_action": "Read the sentence.",
+            "knowledge_and_skills_used": "Reading"
+          },
+          {
+            "step": 2,
+            "stage": "task",
+            "student_action": "Choose the answer.",
+            "knowledge_and_skills_used": "Choosing"
+          },
+          {
+            "step": 3,
+            "stage": "after",
+            "student_action": "Tick the box.",
+            "knowledge_and_skills_used": "Self-check"
+          }
+        ],
+        "product": "A finished test."
+      },
+      "language_focus": {
+        "grammar_items": ["I like ..."],
+        "vocabulary": ["apples"]
+      },
+      "feedback": {
+        "self_check_smileys": ["I can do the test."]
+      },
+      "activities": [
+        {
+          "activity_id": "A1",
+          "stage": "before",
+          "kind": "read",
+          "title": "Read",
+          "instruction": "Read this.",
+          "display": {
+            "type": "dialogue",
+            "turns": [
+              {"turn": 1, "speaker": "Amy", "line": "I like apples."}
+            ]
+          }
+        },
+        {
+          "activity_id": "A2",
+          "stage": "task",
+          "kind": "questions",
+          "title": "Choose",
+          "instruction": "Choose the right answer.",
+          "units": [
+            {
+              "unit_id": "U1",
+              "input": "choice",
+              "prompt": "I like ____.",
+              "options": ["apples", "bananas"],
+              "answer": "apples",
+              "explanation": "The sentence says apples.",
+              "option_feedback": {
+                "bananas": "The sentence says apples."
+              },
+              "example": "I like milk."
+            }
+          ]
+        },
+        {
+          "activity_id": "A3",
+          "stage": "after",
+          "kind": "self_check",
+          "title": "Check",
+          "instruction": "Tick.",
+          "items": ["I can do the test."]
+        }
+      ],
+      "product_display": {
+        "title": "Test Result",
+        "lines": ["I like apples."]
+      }
+    }
+  ]
+}
+
+

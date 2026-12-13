@@ -1,8 +1,8 @@
 """Validation of content items before they enter the database. Returns a list of human-readable errors.
 
-Task rules enforced here: Key Stage 1 only; all five essential task features; a product; every question has
+Task rules enforced here: Key Stage 1 and Key Stage 2; all five essential task features; a product; every question has
 exactly one best answer and every other option is explained; fill-in questions have one slot per blank and are
-answered by tapping words from a word box (no typing); P2/P3 questions have an example for the feedback; feedback
+answered by tapping words from a word box in KS1; KS2 may use typed answers; P2/P3 questions have an example for the feedback; feedback
 text never uses the banned words; questions that refer back to a dialogue/story/menu point to it with `reference`; vocabulary tasks follow the
 grade rules in VOCAB_RULES (set size, words shown at a time, sentence length, allowed activity types, pictures)."""
 from __future__ import annotations
@@ -12,12 +12,12 @@ from app.content.grading import BLANK, normalize
 from app.core.text import grade_rank
 
 REQUIRED = ["item_id", "item_type", "key_stage", "grade_level", "title", "learning_targets", "task_features",
-            "language_focus", "feedback", "activities", "product_display"]
+            "language_focus", "activities", "product_display"]
 ITEM_TYPES = {"grammar_task", "vocabulary_exploration_task", "reading_comprehension_task", "role_play_scenario"}
 FEATURES = ["purpose", "context", "mode_of_thinking_and_doing", "process", "product"]
 STAGES = {"before", "during", "task", "after"}
 KINDS = {"read", "questions", "role_play", "self_check"}
-INPUTS = {"choice", "order", "order_items", "fill_blanks"}
+INPUTS = {"choice", "order", "order_items", "fill_blanks", "text"}
 
 # Grade rules for vocabulary tasks (one set = one task). Sentence lengths are counted in words.
 VOCAB_RULES = {
@@ -94,11 +94,17 @@ def iter_units(item: dict):
         yield from a.get("units", [])
 
 
-def _check_unit(u: dict, where: str, errs: list[str]) -> None:
+def _check_unit(u: dict, where: str, errs: list[str], key_stage: str) -> None:
     kind = u.get("input")
     if kind not in INPUTS:
         errs.append(f"{where}: unknown question type '{kind}'")
         return
+    if kind == "text" and key_stage != "KS2":
+        errs.append(f"{where}: typed answers are only allowed in KS2")
+        return
+    typing_allowed = key_stage == "KS2" and u.get("allow_typing") is True
+    if u.get("allow_typing") and not typing_allowed:
+        errs.append(f"{where}: allow_typing is only allowed in KS2")
     prompt = str(u.get("prompt", ""))
     if not prompt.strip():
         errs.append(f"{where}: missing prompt")
@@ -108,7 +114,8 @@ def _check_unit(u: dict, where: str, errs: list[str]) -> None:
         errs.append(f"{where}: marks must be a positive integer")
     if not str(u.get("explanation", "")).strip():
         errs.append(f"{where}: missing explanation of the best answer")
-    texts = [u.get("explanation", ""), u.get("example", ""), *(u.get("option_feedback") or {}).values(), *(u.get("blank_feedback") or {}).values()]
+    texts = [u.get("explanation", ""), u.get("example", ""), *(u.get("option_feedback") or {}).values(),
+             *(u.get("blank_feedback") or {}).values(), *(u.get("mistakes") or {}).values()]
     for tx in texts:
         low = str(tx).lower()
         bad = [b for b in BANNED if b in low]
@@ -154,16 +161,45 @@ def _check_unit(u: dict, where: str, errs: list[str]) -> None:
             errs.append(f"{where}: needs one answer per blank ('{BLANK}'); the prompt has {n}")
             return
         box = u.get("word_box")
-        if not box or len(box) <= len(ans):
+        if (not isinstance(box, list) or not box or len(box) <= len(ans)) and not typing_allowed:
             errs.append(f"{where}: fill-in questions need a word_box with at least one extra word (learners tap words; no typing)")
-        else:
+        if isinstance(box, list) and box:
             nb = {normalize(w) for w in box}
             if not {normalize(a) for a in ans} <= nb:
                 errs.append(f"{where}: every answer must be in the word box")
             wrong = nb - {normalize(a) for a in ans}
             fb = {normalize(k) for k in (u.get("blank_feedback") or {})}
-            if wrong - fb:
+            fb.update(normalize(k) for k in (u.get("mistakes") or {}))
+            legacy_wrong = ((u.get("feedback") or {}).get("wrong") or {})
+            fb.update(normalize(k) for k in legacy_wrong if k != "_any")
+            if wrong - fb and not legacy_wrong.get("_any"):
                 errs.append(f"{where}: explain why these word-box words are not correct: {sorted(wrong - fb)}")
+        accepts = u.get("accept")
+        if accepts is not None and (
+            not isinstance(accepts, list)
+            or len(accepts) != len(ans)
+            or any(
+                not isinstance(options, list)
+                or not options
+                or not all(isinstance(option, str) and option.strip() for option in options)
+                or normalize(ans[i]) not in {normalize(option) for option in options}
+                for i, options in enumerate(accepts)
+            )
+        ):
+            errs.append(f"{where}: accept must list valid answers for each blank")
+    elif kind == "text":
+        answer = u.get("answer")
+        if not isinstance(answer, str) or not answer.strip():
+            errs.append(f"{where}: text questions need a non-empty answer")
+            return
+        accepts = u.get("accept", [answer])
+        if (
+            not isinstance(accepts, list)
+            or not accepts
+            or not all(isinstance(option, str) and option.strip() for option in accepts)
+            or normalize(answer) not in {normalize(option) for option in accepts}
+        ):
+            errs.append(f"{where}: accept must include the answer and any accepted alternatives")
 
 
 def validate_item(item: dict) -> list[str]:
@@ -175,8 +211,19 @@ def validate_item(item: dict) -> list[str]:
         return errs
     if item["item_type"] not in ITEM_TYPES:
         errs.append(f"item_type must be one of {sorted(ITEM_TYPES)}")
-    if item["key_stage"] != "KS1" or not (1 <= grade_rank(item["grade_level"], 0) <= 3):
-        errs.append("only Key Stage 1 (P1 to P3) content is allowed")
+    # if item["key_stage"] != "KS1" or not (1 <= grade_rank(item["grade_level"], 0) <= 3):
+    #     errs.append("only Key Stage 1 (P1 to P3) content is allowed")
+    ks = item["key_stage"]
+    rank = grade_rank(item["grade_level"], 0)
+    if ks == "KS1":
+        if not (1 <= rank <= 3):
+            errs.append(f"grade_level {item['grade_level']} is not allowed for {ks}. Key Stage 1 content must be P1, P2 or P3.")
+    elif ks == "KS2":
+        if not (4 <= rank <= 6):
+            errs.append(f"grade_level {item['grade_level']} is not allowed for {ks}. Key Stage 2 content must be P4, P5 or P6.")
+    else:
+        errs.append(f"key_stage {ks} is not allowed. Only Key Stage 1 and Key Stage 2 content is allowed.")        
+
     tf = item["task_features"]
     for f in FEATURES:
         if not tf.get(f):
@@ -185,7 +232,11 @@ def validate_item(item: dict) -> list[str]:
         if not (s.get("student_action") and s.get("knowledge_and_skills_used")):
             errs.append("each process step needs student_action and knowledge_and_skills_used")
             break
-    if not item["feedback"].get("self_check_smileys"):
+    feedback = item.get("feedback")
+    has_self_check = any(a.get("kind") == "self_check" for a in item["activities"])
+    if not (isinstance(feedback, dict) and feedback.get("self_check_smileys")) and (
+        item["key_stage"] != "KS2" or not has_self_check
+    ):
         errs.append("feedback.self_check_smileys is missing")
     pd = item["product_display"]
     if not (isinstance(pd, dict) and pd.get("title") and pd.get("lines")):
@@ -222,8 +273,8 @@ def validate_item(item: dict) -> list[str]:
         if uid in seen_u:
             errs.append(f"duplicate unit_id {uid}")
         seen_u.add(uid)
-        _check_unit(u, f"unit {uid}", errs)
-        if grade_rank(item["grade_level"], 3) >= 2 and not str(u.get("example", "")).strip():
+        _check_unit(u, f"unit {uid}", errs, item["key_stage"])
+        if item["key_stage"] == "KS1" and grade_rank(item["grade_level"], 3) >= 2 and not str(u.get("example", "")).strip():
             errs.append(f"unit {uid}: P2 and P3 questions need an 'example' for the feedback")
     for a in acts:  # role-play scripts must point at real units
         for t in a.get("script", []):

@@ -1,0 +1,692 @@
+{
+  "item_id": "KS2-VO-P5-001",
+  "item_type": "vocabulary_exploration_task",
+  "key_stage": "KS2",
+  "grade_level": "P5",
+  "title": "Healthy Living",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to explore, express and apply ideas",
+    "objectives_paraphrased": [
+      "Understand and use ten words about a healthy lifestyle",
+      "Match words with meanings and choose correct sentences",
+      "Use the new words in sentences by typing them"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils learn ten words about healthy living and use them in sentences, so that they can talk and write about healthy habits (exploring, expressing and applying ideas).",
+    "context": "Your class is making a Healthy Living Card to share with younger pupils. You need the right words to explain how to stay healthy.",
+    "mode_of_thinking_and_doing": "Thinking: use meanings and clues to decide which word fits. Doing: match, solve riddles, choose correct sentences and type words to complete sentences.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the ten words, five at a time. Look at each picture, meaning and two examples.",
+        "knowledge_and_skills_used": "Using pictures and definitions; reading example sentences"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Match five words with their meanings.",
+        "knowledge_and_skills_used": "Reading definitions; matching words and meanings"
+      },
+      {
+        "step": 3,
+        "stage": "during",
+        "student_action": "Solve three riddles and choose three correct sentences.",
+        "knowledge_and_skills_used": "Using clues; judging whether a sentence is true"
+      },
+      {
+        "step": 4,
+        "stage": "task",
+        "student_action": "Type the missing word in four sentences. Each sentence has a hint.",
+        "knowledge_and_skills_used": "Using a word in a sentence; spelling"
+      },
+      {
+        "step": 5,
+        "stage": "after",
+        "student_action": "Read the finished Healthy Living Card aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A Healthy Living Card with four finished sentences."
+  },
+  "language_focus": {
+    "vocabulary": [
+      "exercise",
+      "vegetables",
+      "sugar",
+      "energy",
+      "habit",
+      "relax",
+      "balanced",
+      "tired",
+      "strong",
+      "fresh"
+    ],
+    "grammar_items": [
+      "Present simple for habits and facts",
+      "Quantifiers: too much sugar, a balanced diet"
+    ],
+    "note": "Words are met with a picture, a meaning and two examples first, then practised and used."
+  },
+  "activities": [
+    {
+      "activity_id": "V1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Meet the healthy living words",
+      "instruction": "Look at the pictures. Read each meaning and the examples.",
+      "display": {
+        "type": "word_cards",
+        "per_page": 5,
+        "words": [
+          {
+            "word_id": "W1",
+            "word": "exercise",
+            "part_of_speech": "noun",
+            "definition": "activity that keeps your body strong, such as running or swimming",
+            "example_sentences": [
+              "I do exercise for thirty minutes every morning.",
+              "Exercise helps your heart and your muscles."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/exercise.jpg",
+              "emoji": "🏃",
+              "alt": "exercise"
+            }
+          },
+          {
+            "word_id": "W2",
+            "word": "vegetables",
+            "part_of_speech": "noun",
+            "definition": "plants that we eat, such as carrots, spinach and broccoli",
+            "example_sentences": [
+              "Mum cooks vegetables with our dinner every day.",
+              "Carrots and spinach are my favourite vegetables."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/vegetables.jpg",
+              "emoji": "🥦",
+              "alt": "vegetables"
+            }
+          },
+          {
+            "word_id": "W3",
+            "word": "sugar",
+            "part_of_speech": "noun",
+            "definition": "a sweet substance found in cakes, sweets and many drinks",
+            "example_sentences": [
+              "There is too much sugar in this drink.",
+              "Too much sugar is bad for your teeth."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/sugar.jpg",
+              "emoji": "🍬",
+              "alt": "sugar"
+            }
+          },
+          {
+            "word_id": "W4",
+            "word": "energy",
+            "part_of_speech": "noun",
+            "definition": "the power that your body needs to move, think and grow",
+            "example_sentences": [
+              "Breakfast gives me energy for the whole morning.",
+              "After a long run, I have no energy left."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/energy.jpg",
+              "emoji": "⚡",
+              "alt": "energy"
+            }
+          },
+          {
+            "word_id": "W5",
+            "word": "habit",
+            "part_of_speech": "noun",
+            "definition": "something you do often without needing to think about it",
+            "example_sentences": [
+              "Brushing your teeth twice a day is a good habit.",
+              "Going to bed late is a bad habit."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/habit.jpg",
+              "emoji": "🔁",
+              "alt": "habit"
+            }
+          },
+          {
+            "word_id": "W6",
+            "word": "relax",
+            "part_of_speech": "verb",
+            "definition": "to rest and feel calm, without worry",
+            "example_sentences": [
+              "I like to relax with a book after school.",
+              "Music helps me relax when I feel nervous."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/relax.jpg",
+              "emoji": "🛋️",
+              "alt": "relax"
+            }
+          },
+          {
+            "word_id": "W7",
+            "word": "balanced",
+            "part_of_speech": "adjective",
+            "definition": "having the right amounts of different things, such as different kinds of food",
+            "example_sentences": [
+              "A balanced meal has rice, meat and vegetables.",
+              "Try to eat a balanced diet every day."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/balanced.jpg",
+              "emoji": "⚖️",
+              "alt": "balanced"
+            }
+          },
+          {
+            "word_id": "W8",
+            "word": "tired",
+            "part_of_speech": "adjective",
+            "definition": "needing to rest or sleep",
+            "example_sentences": [
+              "I feel tired after the school sports day.",
+              "The baby is tired, so he is sleeping."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/tired.jpg",
+              "emoji": "😴",
+              "alt": "tired"
+            }
+          },
+          {
+            "word_id": "W9",
+            "word": "strong",
+            "part_of_speech": "adjective",
+            "definition": "having a lot of power in your body",
+            "example_sentences": [
+              "Milk helps to make our bones strong.",
+              "My dad is strong enough to lift the box."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/strong.jpg",
+              "emoji": "💪",
+              "alt": "strong"
+            }
+          },
+          {
+            "word_id": "W10",
+            "word": "fresh",
+            "part_of_speech": "adjective",
+            "definition": "new, clean and not old, such as fruit just picked from a tree",
+            "example_sentences": [
+              "We buy fresh fruit from the market every week.",
+              "Open the window to let in fresh air."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ks2/fresh.jpg",
+              "emoji": "🍎",
+              "alt": "fresh"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "V2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Match the word and its meaning",
+      "instruction": "Click the right meaning.",
+      "units": [
+        {
+          "unit_id": "M1",
+          "input": "choice",
+          "prompt": "What does 'exercise' mean?",
+          "options": [
+            "activity that keeps your body strong, such as running or swimming",
+            "a sweet substance found in cakes, sweets and many drinks",
+            "something you do often without needing to think about it"
+          ],
+          "answer": "activity that keeps your body strong, such as running or swimming",
+          "explanation": "'Exercise' means activity that keeps your body strong, such as running or swimming.",
+          "option_feedback": {
+            "a sweet substance found in cakes, sweets and many drinks": "That meaning is for 'sugar': a sweet substance found in cakes, sweets and many drinks.",
+            "something you do often without needing to think about it": "That meaning is for 'habit': something you do often without needing to think about it."
+          },
+          "example": "I do exercise for thirty minutes every morning.",
+          "feedback": {
+            "correct": "Correct! The answer is **activity that keeps your body strong, such as running or swimming**.\n'Exercise' means activity that keeps your body strong, such as running or swimming.\nExample: I do exercise for thirty minutes every morning.",
+            "wrong": {
+              "a sweet substance found in cakes, sweets and many drinks": "Not correct. The answer is **activity that keeps your body strong, such as running or swimming**.\nThat meaning is for 'sugar': a sweet substance found in cakes, sweets and many drinks.\n'Exercise' means activity that keeps your body strong, such as running or swimming.\nExample: I do exercise for thirty minutes every morning.",
+              "something you do often without needing to think about it": "Not correct. The answer is **activity that keeps your body strong, such as running or swimming**.\nThat meaning is for 'habit': something you do often without needing to think about it.\n'Exercise' means activity that keeps your body strong, such as running or swimming.\nExample: I do exercise for thirty minutes every morning."
+            }
+          }
+        },
+        {
+          "unit_id": "M2",
+          "input": "choice",
+          "prompt": "What does 'sugar' mean?",
+          "options": [
+            "to rest and feel calm, without worry",
+            "new, clean and not old, such as fruit just picked from a tree",
+            "a sweet substance found in cakes, sweets and many drinks"
+          ],
+          "answer": "a sweet substance found in cakes, sweets and many drinks",
+          "explanation": "'Sugar' means a sweet substance found in cakes, sweets and many drinks.",
+          "option_feedback": {
+            "to rest and feel calm, without worry": "That meaning is for 'relax': to rest and feel calm, without worry.",
+            "new, clean and not old, such as fruit just picked from a tree": "That meaning is for 'fresh': new, clean and not old, such as fruit just picked from a tree."
+          },
+          "example": "There is too much sugar in this drink.",
+          "feedback": {
+            "correct": "Correct! The answer is **a sweet substance found in cakes, sweets and many drinks**.\n'Sugar' means a sweet substance found in cakes, sweets and many drinks.\nExample: There is too much sugar in this drink.",
+            "wrong": {
+              "to rest and feel calm, without worry": "Not correct. The answer is **a sweet substance found in cakes, sweets and many drinks**.\nThat meaning is for 'relax': to rest and feel calm, without worry.\n'Sugar' means a sweet substance found in cakes, sweets and many drinks.\nExample: There is too much sugar in this drink.",
+              "new, clean and not old, such as fruit just picked from a tree": "Not correct. The answer is **a sweet substance found in cakes, sweets and many drinks**.\nThat meaning is for 'fresh': new, clean and not old, such as fruit just picked from a tree.\n'Sugar' means a sweet substance found in cakes, sweets and many drinks.\nExample: There is too much sugar in this drink."
+            }
+          }
+        },
+        {
+          "unit_id": "M3",
+          "input": "choice",
+          "prompt": "What does 'habit' mean?",
+          "options": [
+            "having the right amounts of different things, such as different kinds of food",
+            "something you do often without needing to think about it",
+            "activity that keeps your body strong, such as running or swimming"
+          ],
+          "answer": "something you do often without needing to think about it",
+          "explanation": "'Habit' means something you do often without needing to think about it.",
+          "option_feedback": {
+            "activity that keeps your body strong, such as running or swimming": "That meaning is for 'exercise': activity that keeps your body strong, such as running or swimming.",
+            "having the right amounts of different things, such as different kinds of food": "That meaning is for 'balanced': having the right amounts of different things, such as different kinds of food."
+          },
+          "example": "Brushing your teeth twice a day is a good habit.",
+          "feedback": {
+            "correct": "Correct! The answer is **something you do often without needing to think about it**.\n'Habit' means something you do often without needing to think about it.\nExample: Brushing your teeth twice a day is a good habit.",
+            "wrong": {
+              "activity that keeps your body strong, such as running or swimming": "Not correct. The answer is **something you do often without needing to think about it**.\nThat meaning is for 'exercise': activity that keeps your body strong, such as running or swimming.\n'Habit' means something you do often without needing to think about it.\nExample: Brushing your teeth twice a day is a good habit.",
+              "having the right amounts of different things, such as different kinds of food": "Not correct. The answer is **something you do often without needing to think about it**.\nThat meaning is for 'balanced': having the right amounts of different things, such as different kinds of food.\n'Habit' means something you do often without needing to think about it.\nExample: Brushing your teeth twice a day is a good habit."
+            }
+          }
+        },
+        {
+          "unit_id": "M4",
+          "input": "choice",
+          "prompt": "What does 'balanced' mean?",
+          "options": [
+            "having the right amounts of different things, such as different kinds of food",
+            "needing to rest or sleep",
+            "the power that your body needs to move, think and grow"
+          ],
+          "answer": "having the right amounts of different things, such as different kinds of food",
+          "explanation": "'Balanced' means having the right amounts of different things, such as different kinds of food.",
+          "option_feedback": {
+            "needing to rest or sleep": "That meaning is for 'tired': needing to rest or sleep.",
+            "the power that your body needs to move, think and grow": "That meaning is for 'energy': the power that your body needs to move, think and grow."
+          },
+          "example": "A balanced meal has rice, meat and vegetables.",
+          "feedback": {
+            "correct": "Correct! The answer is **having the right amounts of different things, such as different kinds of food**.\n'Balanced' means having the right amounts of different things, such as different kinds of food.\nExample: A balanced meal has rice, meat and vegetables.",
+            "wrong": {
+              "needing to rest or sleep": "Not correct. The answer is **having the right amounts of different things, such as different kinds of food**.\nThat meaning is for 'tired': needing to rest or sleep.\n'Balanced' means having the right amounts of different things, such as different kinds of food.\nExample: A balanced meal has rice, meat and vegetables.",
+              "the power that your body needs to move, think and grow": "Not correct. The answer is **having the right amounts of different things, such as different kinds of food**.\nThat meaning is for 'energy': the power that your body needs to move, think and grow.\n'Balanced' means having the right amounts of different things, such as different kinds of food.\nExample: A balanced meal has rice, meat and vegetables."
+            }
+          }
+        },
+        {
+          "unit_id": "M5",
+          "input": "choice",
+          "prompt": "What does 'fresh' mean?",
+          "options": [
+            "having a lot of power in your body",
+            "to rest and feel calm, without worry",
+            "new, clean and not old, such as fruit just picked from a tree"
+          ],
+          "answer": "new, clean and not old, such as fruit just picked from a tree",
+          "explanation": "'Fresh' means new, clean and not old, such as fruit just picked from a tree.",
+          "option_feedback": {
+            "having a lot of power in your body": "That meaning is for 'strong': having a lot of power in your body.",
+            "to rest and feel calm, without worry": "That meaning is for 'relax': to rest and feel calm, without worry."
+          },
+          "example": "We buy fresh fruit from the market every week.",
+          "feedback": {
+            "correct": "Correct! The answer is **new, clean and not old, such as fruit just picked from a tree**.\n'Fresh' means new, clean and not old, such as fruit just picked from a tree.\nExample: We buy fresh fruit from the market every week.",
+            "wrong": {
+              "having a lot of power in your body": "Not correct. The answer is **new, clean and not old, such as fruit just picked from a tree**.\nThat meaning is for 'strong': having a lot of power in your body.\n'Fresh' means new, clean and not old, such as fruit just picked from a tree.\nExample: We buy fresh fruit from the market every week.",
+              "to rest and feel calm, without worry": "Not correct. The answer is **new, clean and not old, such as fruit just picked from a tree**.\nThat meaning is for 'relax': to rest and feel calm, without worry.\n'Fresh' means new, clean and not old, such as fruit just picked from a tree.\nExample: We buy fresh fruit from the market every week."
+            }
+          }
+        }
+      ],
+      "style": "matching"
+    },
+    {
+      "activity_id": "V3",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Riddles",
+      "instruction": "Read the riddle. Click the word.",
+      "units": [
+        {
+          "unit_id": "R1",
+          "input": "choice",
+          "prompt": "Your body needs me to run, think and grow. I come from the food you eat. What am I?",
+          "options": [
+            "energy",
+            "sugar",
+            "exercise",
+            "habit"
+          ],
+          "answer": "energy",
+          "explanation": "Energy is the power that your body needs to move, think and grow.",
+          "option_feedback": {
+            "sugar": "Sugar is a sweet substance. The riddle describes the power your body uses.",
+            "exercise": "Exercise is an activity. It uses energy but is not the power itself.",
+            "habit": "A habit is something you do often. It is not a kind of power."
+          },
+          "example": "Breakfast gives me energy for the whole morning.",
+          "feedback": {
+            "correct": "Correct! The answer is **energy**.\nEnergy is the power that your body needs to move, think and grow.\nExample: Breakfast gives me energy for the whole morning.",
+            "wrong": {
+              "sugar": "Not correct. The answer is **energy**.\nSugar is a sweet substance. The riddle describes the power your body uses.\nEnergy is the power that your body needs to move, think and grow.\nExample: Breakfast gives me energy for the whole morning.",
+              "exercise": "Not correct. The answer is **energy**.\nExercise is an activity. It uses energy but is not the power itself.\nEnergy is the power that your body needs to move, think and grow.\nExample: Breakfast gives me energy for the whole morning.",
+              "habit": "Not correct. The answer is **energy**.\nA habit is something you do often. It is not a kind of power.\nEnergy is the power that your body needs to move, think and grow.\nExample: Breakfast gives me energy for the whole morning."
+            }
+          }
+        },
+        {
+          "unit_id": "R2",
+          "input": "choice",
+          "prompt": "You do this when you rest and feel calm after a busy day. Which word is it?",
+          "options": [
+            "relax",
+            "exercise",
+            "balanced",
+            "fresh"
+          ],
+          "answer": "relax",
+          "explanation": "To relax means to rest and feel calm, without worry.",
+          "option_feedback": {
+            "exercise": "Exercise makes your body work. The riddle is about resting.",
+            "balanced": "'Balanced' describes things with the right amounts, such as a meal.",
+            "fresh": "'Fresh' describes things that are new and clean, such as fruit."
+          },
+          "example": "I like to relax with a book after school.",
+          "feedback": {
+            "correct": "Correct! The answer is **relax**.\nTo relax means to rest and feel calm, without worry.\nExample: I like to relax with a book after school.",
+            "wrong": {
+              "exercise": "Not correct. The answer is **relax**.\nExercise makes your body work. The riddle is about resting.\nTo relax means to rest and feel calm, without worry.\nExample: I like to relax with a book after school.",
+              "balanced": "Not correct. The answer is **relax**.\n'Balanced' describes things with the right amounts, such as a meal.\nTo relax means to rest and feel calm, without worry.\nExample: I like to relax with a book after school.",
+              "fresh": "Not correct. The answer is **relax**.\n'Fresh' describes things that are new and clean, such as fruit.\nTo relax means to rest and feel calm, without worry.\nExample: I like to relax with a book after school."
+            }
+          }
+        },
+        {
+          "unit_id": "R3",
+          "input": "choice",
+          "prompt": "Carrots, spinach and broccoli belong to this group of food. What are they?",
+          "options": [
+            "vegetables",
+            "sugar",
+            "habit",
+            "energy"
+          ],
+          "answer": "vegetables",
+          "explanation": "Carrots, spinach and broccoli are plants that we eat, so they are vegetables.",
+          "option_feedback": {
+            "sugar": "Sugar is a sweet substance, not a group of plants.",
+            "habit": "A habit is something we do often, not a food.",
+            "energy": "Energy is a kind of power, not a food group."
+          },
+          "example": "Carrots and spinach are my favourite vegetables.",
+          "feedback": {
+            "correct": "Correct! The answer is **vegetables**.\nCarrots, spinach and broccoli are plants that we eat, so they are vegetables.\nExample: Carrots and spinach are my favourite vegetables.",
+            "wrong": {
+              "sugar": "Not correct. The answer is **vegetables**.\nSugar is a sweet substance, not a group of plants.\nCarrots, spinach and broccoli are plants that we eat, so they are vegetables.\nExample: Carrots and spinach are my favourite vegetables.",
+              "habit": "Not correct. The answer is **vegetables**.\nA habit is something we do often, not a food.\nCarrots, spinach and broccoli are plants that we eat, so they are vegetables.\nExample: Carrots and spinach are my favourite vegetables.",
+              "energy": "Not correct. The answer is **vegetables**.\nEnergy is a kind of power, not a food group.\nCarrots, spinach and broccoli are plants that we eat, so they are vegetables.\nExample: Carrots and spinach are my favourite vegetables."
+            }
+          }
+        }
+      ],
+      "style": "riddle"
+    },
+    {
+      "activity_id": "V4",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Choose the correct sentence",
+      "instruction": "Click the sentence that is correct.",
+      "units": [
+        {
+          "unit_id": "C1",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Exercise keeps our bodies strong.",
+            "Sugar is a kind of exercise.",
+            "A habit is a drink made of fruit."
+          ],
+          "answer": "Exercise keeps our bodies strong.",
+          "explanation": "This sentence is true: activities such as running and swimming keep our bodies strong.",
+          "option_feedback": {
+            "Sugar is a kind of exercise.": "Sugar is a sweet substance, not an activity.",
+            "A habit is a drink made of fruit.": "A habit is something we do often. It is not a drink."
+          },
+          "example": "Exercise helps your heart and your muscles.",
+          "feedback": {
+            "correct": "Correct! The answer is **Exercise keeps our bodies strong.**\nThis sentence is true: activities such as running and swimming keep our bodies strong.\nExample: Exercise helps your heart and your muscles.",
+            "wrong": {
+              "Sugar is a kind of exercise.": "Not correct. The answer is **Exercise keeps our bodies strong.**\nSugar is a sweet substance, not an activity.\nThis sentence is true: activities such as running and swimming keep our bodies strong.\nExample: Exercise helps your heart and your muscles.",
+              "A habit is a drink made of fruit.": "Not correct. The answer is **Exercise keeps our bodies strong.**\nA habit is something we do often. It is not a drink.\nThis sentence is true: activities such as running and swimming keep our bodies strong.\nExample: Exercise helps your heart and your muscles."
+            }
+          }
+        },
+        {
+          "unit_id": "C2",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "A balanced meal has different kinds of food.",
+            "A balanced meal has only sweets.",
+            "A balanced meal is always cold."
+          ],
+          "answer": "A balanced meal has different kinds of food.",
+          "explanation": "'Balanced' means having the right amounts of different things, so a balanced meal has different kinds of food.",
+          "option_feedback": {
+            "A balanced meal has only sweets.": "A meal with only sweets does not have the right amounts of different foods.",
+            "A balanced meal is always cold.": "'Balanced' is about the kinds and amounts of food, not the temperature."
+          },
+          "example": "A balanced meal has rice, meat and vegetables.",
+          "feedback": {
+            "correct": "Correct! The answer is **A balanced meal has different kinds of food.**\n'Balanced' means having the right amounts of different things, so a balanced meal has different kinds of food.\nExample: A balanced meal has rice, meat and vegetables.",
+            "wrong": {
+              "A balanced meal has only sweets.": "Not correct. The answer is **A balanced meal has different kinds of food.**\nA meal with only sweets does not have the right amounts of different foods.\n'Balanced' means having the right amounts of different things, so a balanced meal has different kinds of food.\nExample: A balanced meal has rice, meat and vegetables.",
+              "A balanced meal is always cold.": "Not correct. The answer is **A balanced meal has different kinds of food.**\n'Balanced' is about the kinds and amounts of food, not the temperature.\n'Balanced' means having the right amounts of different things, so a balanced meal has different kinds of food.\nExample: A balanced meal has rice, meat and vegetables."
+            }
+          }
+        },
+        {
+          "unit_id": "C3",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "When I am tired, I need to rest.",
+            "When I am tired, I run a long race.",
+            "When I am tired, I have a lot of energy."
+          ],
+          "answer": "When I am tired, I need to rest.",
+          "explanation": "'Tired' means needing to rest or sleep, so resting is the sensible thing to do.",
+          "option_feedback": {
+            "When I am tired, I run a long race.": "A tired person needs to rest. Running a long race would not be a sensible choice.",
+            "When I am tired, I have a lot of energy.": "These ideas do not fit. A tired person has little energy."
+          },
+          "example": "I feel tired after the school sports day.",
+          "feedback": {
+            "correct": "Correct! The answer is **When I am tired, I need to rest.**\n'Tired' means needing to rest or sleep, so resting is the sensible thing to do.\nExample: I feel tired after the school sports day.",
+            "wrong": {
+              "When I am tired, I run a long race.": "Not correct. The answer is **When I am tired, I need to rest.**\nA tired person needs to rest. Running a long race would not be a sensible choice.\n'Tired' means needing to rest or sleep, so resting is the sensible thing to do.\nExample: I feel tired after the school sports day.",
+              "When I am tired, I have a lot of energy.": "Not correct. The answer is **When I am tired, I need to rest.**\nThese ideas do not fit. A tired person has little energy.\n'Tired' means needing to rest or sleep, so resting is the sensible thing to do.\nExample: I feel tired after the school sports day."
+            }
+          }
+        }
+      ],
+      "style": "correct_sentence"
+    },
+    {
+      "activity_id": "V5",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Finish the sentences",
+      "instruction": "Type the missing word. Use a word from this lesson. Read the hint.",
+      "units": [
+        {
+          "unit_id": "F1",
+          "input": "fill_blanks",
+          "prompt": "A ____ meal has rice, meat, vegetables and fruit.",
+          "answer": [
+            "balanced"
+          ],
+          "explanation": "A balanced meal has the right amounts of different kinds of food, such as rice, meat, vegetables and fruit.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "balanced"
+            ]
+          ],
+          "hint": "The word starts with b.",
+          "mistakes": {
+            "healthy": "'Healthy' is a good word, but this lesson's word for the right mix of foods is 'balanced'.",
+            "fresh": "'Fresh' means new and clean. It does not describe the mix of foods in a meal."
+          },
+          "example": "A balanced meal has rice, meat and vegetables.",
+          "feedback": {
+            "correct": "Correct! The answer is **balanced**.\nA balanced meal has the right amounts of different kinds of food, such as rice, meat, vegetables and fruit.\nExample: A balanced meal has rice, meat and vegetables.",
+            "wrong": {
+              "_any": "Not correct. The answer is **balanced**.\nThink about the word that means having the right amounts of different foods.\nA balanced meal has the right amounts of different kinds of food, such as rice, meat, vegetables and fruit.\nExample: A balanced meal has rice, meat and vegetables.",
+              "healthy": "Not correct. The answer is **balanced**.\n'Healthy' is a good word, but this lesson's word for the right mix of foods is 'balanced'.\nA balanced meal has the right amounts of different kinds of food, such as rice, meat, vegetables and fruit.\nExample: A balanced meal has rice, meat and vegetables.",
+              "fresh": "Not correct. The answer is **balanced**.\n'Fresh' means new and clean. It does not describe the mix of foods in a meal.\nA balanced meal has the right amounts of different kinds of food, such as rice, meat, vegetables and fruit.\nExample: A balanced meal has rice, meat and vegetables."
+            }
+          }
+        },
+        {
+          "unit_id": "F2",
+          "input": "fill_blanks",
+          "prompt": "Running and swimming are two kinds of ____.",
+          "answer": [
+            "exercise"
+          ],
+          "explanation": "Running and swimming are activities that keep your body strong, so they are kinds of exercise.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "exercise"
+            ]
+          ],
+          "hint": "The word starts with e.",
+          "mistakes": {
+            "energy": "Energy is the power your body needs. Running and swimming are activities.",
+            "habit": "A habit is something you do often. Running and swimming are activities.",
+            "sport": "'Sport' is also a good word, but this lesson's word for activities that keep your body strong is 'exercise'."
+          },
+          "example": "I do exercise for thirty minutes every morning.",
+          "feedback": {
+            "correct": "Correct! The answer is **exercise**.\nRunning and swimming are activities that keep your body strong, so they are kinds of exercise.\nExample: I do exercise for thirty minutes every morning.",
+            "wrong": {
+              "_any": "Not correct. The answer is **exercise**.\nThink about the word for activities that keep your body strong.\nRunning and swimming are activities that keep your body strong, so they are kinds of exercise.\nExample: I do exercise for thirty minutes every morning.",
+              "energy": "Not correct. The answer is **exercise**.\nEnergy is the power your body needs. Running and swimming are activities.\nRunning and swimming are activities that keep your body strong, so they are kinds of exercise.\nExample: I do exercise for thirty minutes every morning.",
+              "habit": "Not correct. The answer is **exercise**.\nA habit is something you do often. Running and swimming are activities.\nRunning and swimming are activities that keep your body strong, so they are kinds of exercise.\nExample: I do exercise for thirty minutes every morning.",
+              "sport": "Not correct. The answer is **exercise**.\n'Sport' is also a good word, but this lesson's word for activities that keep your body strong is 'exercise'.\nRunning and swimming are activities that keep your body strong, so they are kinds of exercise.\nExample: I do exercise for thirty minutes every morning."
+            }
+          }
+        },
+        {
+          "unit_id": "F3",
+          "input": "fill_blanks",
+          "prompt": "Eating too much ____ is bad for your teeth.",
+          "answer": [
+            "sugar"
+          ],
+          "explanation": "Sugar is a sweet substance found in cakes, sweets and many drinks, and too much of it harms your teeth.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "sugar"
+            ]
+          ],
+          "hint": "The word starts with s.",
+          "mistakes": {
+            "sugary": "'Sugary' is an adjective. The sentence needs the noun: 'sugar'.",
+            "sweets": "'Sweets' is possible in everyday English, but this lesson's word is 'sugar'."
+          },
+          "example": "Too much sugar is bad for your teeth.",
+          "feedback": {
+            "correct": "Correct! The answer is **sugar**.\nSugar is a sweet substance found in cakes, sweets and many drinks, and too much of it harms your teeth.\nExample: Too much sugar is bad for your teeth.",
+            "wrong": {
+              "_any": "Not correct. The answer is **sugar**.\nThink about the sweet substance in cakes and sweets.\nSugar is a sweet substance found in cakes, sweets and many drinks, and too much of it harms your teeth.\nExample: Too much sugar is bad for your teeth.",
+              "sugary": "Not correct. The answer is **sugar**.\n'Sugary' is an adjective. The sentence needs the noun: 'sugar'.\nSugar is a sweet substance found in cakes, sweets and many drinks, and too much of it harms your teeth.\nExample: Too much sugar is bad for your teeth.",
+              "sweets": "Not correct. The answer is **sugar**.\n'Sweets' is possible in everyday English, but this lesson's word is 'sugar'.\nSugar is a sweet substance found in cakes, sweets and many drinks, and too much of it harms your teeth.\nExample: Too much sugar is bad for your teeth."
+            }
+          }
+        },
+        {
+          "unit_id": "F4",
+          "input": "fill_blanks",
+          "prompt": "After a long day at school, I feel ____ and want to go to bed early.",
+          "answer": [
+            "tired"
+          ],
+          "explanation": "'Tired' means needing to rest or sleep, so it fits a pupil who wants to go to bed early.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "tired"
+            ]
+          ],
+          "hint": "The word starts with t.",
+          "mistakes": {
+            "sleepy": "'Sleepy' is also possible in everyday English, but this lesson's word is 'tired'.",
+            "tire": "Check the form. After 'feel' we need the adjective 'tired'."
+          },
+          "example": "I feel tired after the school sports day.",
+          "feedback": {
+            "correct": "Correct! The answer is **tired**.\n'Tired' means needing to rest or sleep, so it fits a pupil who wants to go to bed early.\nExample: I feel tired after the school sports day.",
+            "wrong": {
+              "_any": "Not correct. The answer is **tired**.\nThink about the word for needing to rest or sleep.\n'Tired' means needing to rest or sleep, so it fits a pupil who wants to go to bed early.\nExample: I feel tired after the school sports day.",
+              "sleepy": "Not correct. The answer is **tired**.\n'Sleepy' is also possible in everyday English, but this lesson's word is 'tired'.\n'Tired' means needing to rest or sleep, so it fits a pupil who wants to go to bed early.\nExample: I feel tired after the school sports day.",
+              "tire": "Not correct. The answer is **tired**.\nCheck the form. After 'feel' we need the adjective 'tired'.\n'Tired' means needing to rest or sleep, so it fits a pupil who wants to go to bed early.\nExample: I feel tired after the school sports day."
+            }
+          }
+        }
+      ],
+      "style": "word_box"
+    },
+    {
+      "activity_id": "V6",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can say what ten healthy living words mean.",
+        "I can choose the correct sentence about health.",
+        "I can type the right word to finish a sentence."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "My Healthy Living Card",
+    "lines": [
+      "A balanced meal has rice, meat, vegetables and fruit.",
+      "Running and swimming are two kinds of exercise.",
+      "Eating too much sugar is bad for your teeth.",
+      "After a long day at school, I feel tired and want to go to bed early."
+    ]
+  },
+  "content_version": "2.0",
+  "review_status": "draft_for_teacher_review"
+}

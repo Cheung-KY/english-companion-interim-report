@@ -1,0 +1,485 @@
+{
+  "item_id": "KS2-RC-P6-001",
+  "item_type": "reading_comprehension_task",
+  "key_stage": "KS2",
+  "grade_level": "P6",
+  "title": "One Day Without Plastic",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to provide or find out, interpret and use information",
+    "objectives_paraphrased": [
+      "Find the main idea and understand why characters act and feel as they do",
+      "Decide whether a statement is true, false or not stated",
+      "Summarise a text by completing key sentences"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils read a text about a school challenge to understand what happens and why, then use key facts and ideas to write a summary (finding out, interpreting and using information).",
+    "context": "Your school is celebrating Green Week. The librarian asks pupils to write short summaries of stories about caring for the environment, and yours is about Ella's challenge.",
+    "mode_of_thinking_and_doing": "Thinking: find the main idea, work out feelings and reasons, decide what the text does and does not say, and order events. Doing: answer questions and type the missing words in the summary.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Look at the title and pictures. Think about where we find plastic every day.",
+        "knowledge_and_skills_used": "Predicting from pictures; using background knowledge"
+      },
+      {
+        "step": 2,
+        "stage": "before",
+        "student_action": "Read the text and the word help.",
+        "knowledge_and_skills_used": "Reading longer paragraphs; using context clues"
+      },
+      {
+        "step": 3,
+        "stage": "during",
+        "student_action": "Answer eight questions. The text stays on the screen.",
+        "knowledge_and_skills_used": "Main idea; detail; inference; true, false or not stated; vocabulary in context; sequencing"
+      },
+      {
+        "step": 4,
+        "stage": "task",
+        "student_action": "Type the missing words to finish the summary. The text stays on the screen.",
+        "knowledge_and_skills_used": "Selecting key information; spelling; summarising"
+      },
+      {
+        "step": 5,
+        "stage": "after",
+        "student_action": "Read your finished summary aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A four-sentence summary of Ella's challenge."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Simple past in a narrative",
+      "Reporting: She said that ...",
+      "Result clauses: so ... that ..."
+    ],
+    "vocabulary": [
+      "challenge",
+      "plastic",
+      "loose",
+      "difference",
+      "worried"
+    ],
+    "note": "Questions move from main idea to detail to inference."
+  },
+  "activities": [
+    {
+      "activity_id": "C1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the text",
+      "instruction": "Look at the pictures. Read the text. Look at the word help.",
+      "display": {
+        "type": "passage",
+        "title": "One Day Without Plastic",
+        "text": "Last month, eleven-year-old Ella took part in a school challenge called \"One Day Without Plastic\". She thought it would be easy. She was wrong.\nIn the morning, she found plastic everywhere. Her toothbrush was plastic. Her breakfast cereal came in a plastic bag. Even her school water bottle was made of plastic. Ella had never noticed this before. Ella decided to use a metal bottle and to bring her lunch in a glass box.\nAt the supermarket after school, she wanted some fruit. Most apples and grapes were packed in plastic boxes. Finally, she found loose apples and put them in a paper bag. She felt proud, but she also felt worried. \"If one day is so difficult, what about the whole year?\" she asked her mother. Her mother smiled and said that was a very good question.\nThat evening, Ella wrote a short report. She said, \"We cannot stop using plastic suddenly, but we can use less. Small changes can make a big difference.\" Her teacher liked the report so much that the whole class decided to try the challenge next week.",
+        "pictures": [
+          {
+            "emoji": "🪥🥣",
+            "alt": "A toothbrush and a cereal bag made of plastic"
+          },
+          {
+            "emoji": "🍎🛍️",
+            "alt": "Loose apples in a paper bag at the supermarket"
+          },
+          {
+            "emoji": "📝🙂",
+            "alt": "Ella writes her report"
+          }
+        ],
+        "vocabulary_support": [
+          {
+            "word": "challenge",
+            "meaning": "something difficult that you try to do"
+          },
+          {
+            "word": "loose",
+            "meaning": "not packed in a box or bag"
+          },
+          {
+            "word": "difference",
+            "meaning": "a change that matters"
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "C2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Answer the questions",
+      "instruction": "Look at the text. Then answer.",
+      "units": [
+        {
+          "unit_id": "Q1",
+          "input": "choice",
+          "prompt": "What is the text mainly about?",
+          "options": [
+            "Ella finds that avoiding plastic for one day is difficult and learns that small changes matter.",
+            "Ella wins a prize for the best school report.",
+            "Ella's mother teaches her how to cook.",
+            "A supermarket changes all its plastic boxes."
+          ],
+          "answer": "Ella finds that avoiding plastic for one day is difficult and learns that small changes matter.",
+          "explanation": "The text follows Ella's challenge, shows how difficult it is and ends with her message that small changes can make a big difference.",
+          "option_feedback": {
+            "Ella wins a prize for the best school report.": "A prize is not mentioned. Her teacher only liked the report.",
+            "Ella's mother teaches her how to cook.": "Cooking is not mentioned. Her mother only asks a question at the end of the day.",
+            "A supermarket changes all its plastic boxes.": "The supermarket does not change anything. Ella only looks for fruit without plastic."
+          },
+          "example": "The main idea covers the whole text, not just one detail.",
+          "feedback": {
+            "correct": "Correct! The answer is **Ella finds that avoiding plastic for one day is difficult and learns that small changes matter.**\nThe text follows Ella's challenge, shows how difficult it is and ends with her message that small changes can make a big difference.\nExample: The main idea covers the whole text, not just one detail.",
+            "wrong": {
+              "Ella wins a prize for the best school report.": "Not correct. The answer is **Ella finds that avoiding plastic for one day is difficult and learns that small changes matter.**\nA prize is not mentioned. Her teacher only liked the report.\nThe text follows Ella's challenge, shows how difficult it is and ends with her message that small changes can make a big difference.\nExample: The main idea covers the whole text, not just one detail.",
+              "Ella's mother teaches her how to cook.": "Not correct. The answer is **Ella finds that avoiding plastic for one day is difficult and learns that small changes matter.**\nCooking is not mentioned. Her mother only asks a question at the end of the day.\nThe text follows Ella's challenge, shows how difficult it is and ends with her message that small changes can make a big difference.\nExample: The main idea covers the whole text, not just one detail.",
+              "A supermarket changes all its plastic boxes.": "Not correct. The answer is **Ella finds that avoiding plastic for one day is difficult and learns that small changes matter.**\nThe supermarket does not change anything. Ella only looks for fruit without plastic.\nThe text follows Ella's challenge, shows how difficult it is and ends with her message that small changes can make a big difference.\nExample: The main idea covers the whole text, not just one detail."
+            }
+          }
+        },
+        {
+          "unit_id": "Q2",
+          "input": "choice",
+          "prompt": "Why did Ella put loose apples in a paper bag?",
+          "options": [
+            "She wanted to avoid plastic.",
+            "Plastic bags were too expensive.",
+            "The shop only sold paper bags.",
+            "She liked the colour of the paper."
+          ],
+          "answer": "She wanted to avoid plastic.",
+          "explanation": "Ella was doing the 'One Day Without Plastic' challenge, so she chose loose apples and a paper bag.",
+          "option_feedback": {
+            "Plastic bags were too expensive.": "The text says nothing about the price. It says most fruit was packed in plastic boxes.",
+            "The shop only sold paper bags.": "The text does not say this. Ella chose paper because she wanted to avoid plastic.",
+            "She liked the colour of the paper.": "The text does not mention colour. Her reason was the challenge."
+          },
+          "example": "People bring cloth bags to avoid plastic bags.",
+          "feedback": {
+            "correct": "Correct! The answer is **She wanted to avoid plastic.**\nElla was doing the 'One Day Without Plastic' challenge, so she chose loose apples and a paper bag.\nExample: People bring cloth bags to avoid plastic bags.",
+            "wrong": {
+              "Plastic bags were too expensive.": "Not correct. The answer is **She wanted to avoid plastic.**\nThe text says nothing about the price. It says most fruit was packed in plastic boxes.\nElla was doing the 'One Day Without Plastic' challenge, so she chose loose apples and a paper bag.\nExample: People bring cloth bags to avoid plastic bags.",
+              "The shop only sold paper bags.": "Not correct. The answer is **She wanted to avoid plastic.**\nThe text does not say this. Ella chose paper because she wanted to avoid plastic.\nElla was doing the 'One Day Without Plastic' challenge, so she chose loose apples and a paper bag.\nExample: People bring cloth bags to avoid plastic bags.",
+              "She liked the colour of the paper.": "Not correct. The answer is **She wanted to avoid plastic.**\nThe text does not mention colour. Her reason was the challenge.\nElla was doing the 'One Day Without Plastic' challenge, so she chose loose apples and a paper bag.\nExample: People bring cloth bags to avoid plastic bags."
+            }
+          }
+        },
+        {
+          "unit_id": "Q3",
+          "input": "choice",
+          "prompt": "How did Ella feel at the supermarket?",
+          "options": [
+            "Proud but also worried",
+            "Angry and bored",
+            "Excited and relaxed",
+            "Sad and lonely"
+          ],
+          "answer": "Proud but also worried",
+          "explanation": "The text says: 'She felt proud, but she also felt worried.' She worried about doing the challenge for a whole year.",
+          "option_feedback": {
+            "Angry and bored": "The text does not say Ella was angry or bored. She felt proud and worried.",
+            "Excited and relaxed": "Ella was worried, so she was not relaxed.",
+            "Sad and lonely": "The text does not say Ella felt sad or lonely."
+          },
+          "example": "I felt proud but nervous before the show.",
+          "feedback": {
+            "correct": "Correct! The answer is **Proud but also worried**.\nThe text says: 'She felt proud, but she also felt worried.' She worried about doing the challenge for a whole year.\nExample: I felt proud but nervous before the show.",
+            "wrong": {
+              "Angry and bored": "Not correct. The answer is **Proud but also worried**.\nThe text does not say Ella was angry or bored. She felt proud and worried.\nThe text says: 'She felt proud, but she also felt worried.' She worried about doing the challenge for a whole year.\nExample: I felt proud but nervous before the show.",
+              "Excited and relaxed": "Not correct. The answer is **Proud but also worried**.\nElla was worried, so she was not relaxed.\nThe text says: 'She felt proud, but she also felt worried.' She worried about doing the challenge for a whole year.\nExample: I felt proud but nervous before the show.",
+              "Sad and lonely": "Not correct. The answer is **Proud but also worried**.\nThe text does not say Ella felt sad or lonely.\nThe text says: 'She felt proud, but she also felt worried.' She worried about doing the challenge for a whole year.\nExample: I felt proud but nervous before the show."
+            }
+          }
+        },
+        {
+          "unit_id": "Q4",
+          "input": "choice",
+          "prompt": "True, false or not stated? At the start of the day, Ella's school water bottle was made of metal.",
+          "options": [
+            "True",
+            "False",
+            "Not stated"
+          ],
+          "answer": "False",
+          "explanation": "The text says her school water bottle was made of plastic. She then decided to use a metal one.",
+          "option_feedback": {
+            "True": "The text says 'Even her school water bottle was made of plastic', so it was not metal at the start.",
+            "Not stated": "The text does state this: her bottle was plastic, and she chose a metal one later."
+          },
+          "feedback": {
+            "correct": "Correct! The answer is **False**.\nThe text says her school water bottle was made of plastic. She then decided to use a metal one.",
+            "wrong": {
+              "True": "Not correct. The answer is **False**.\nThe text says 'Even her school water bottle was made of plastic', so it was not metal at the start.\nThe text says her school water bottle was made of plastic. She then decided to use a metal one.",
+              "Not stated": "Not correct. The answer is **False**.\nThe text does state this: her bottle was plastic, and she chose a metal one later.\nThe text says her school water bottle was made of plastic. She then decided to use a metal one."
+            }
+          }
+        },
+        {
+          "unit_id": "Q5",
+          "input": "choice",
+          "prompt": "True, false or not stated? The whole class decided to try the challenge.",
+          "options": [
+            "True",
+            "False",
+            "Not stated"
+          ],
+          "answer": "True",
+          "explanation": "The last sentence says that the whole class decided to try the challenge next week.",
+          "option_feedback": {
+            "False": "The last sentence says the whole class decided to try the challenge.",
+            "Not stated": "The text does state this in the last sentence."
+          },
+          "feedback": {
+            "correct": "Correct! The answer is **True**.\nThe last sentence says that the whole class decided to try the challenge next week.",
+            "wrong": {
+              "False": "Not correct. The answer is **True**.\nThe last sentence says the whole class decided to try the challenge.\nThe last sentence says that the whole class decided to try the challenge next week.",
+              "Not stated": "Not correct. The answer is **True**.\nThe text does state this in the last sentence.\nThe last sentence says that the whole class decided to try the challenge next week."
+            }
+          }
+        },
+        {
+          "unit_id": "Q6",
+          "input": "choice",
+          "prompt": "True, false or not stated? Ella's mother also did the challenge.",
+          "options": [
+            "True",
+            "False",
+            "Not stated"
+          ],
+          "answer": "Not stated",
+          "explanation": "The text only says that Ella's mother smiled and called Ella's question a good one. It does not say she joined the challenge.",
+          "option_feedback": {
+            "True": "The text never says that her mother did the challenge, so we cannot say it is true.",
+            "False": "The text does not say her mother refused or did not join, so we cannot say it is false either."
+          },
+          "feedback": {
+            "correct": "Correct! The answer is **Not stated**.\nThe text only says that Ella's mother smiled and called Ella's question a good one. It does not say she joined the challenge.",
+            "wrong": {
+              "True": "Not correct. The answer is **Not stated**.\nThe text never says that her mother did the challenge, so we cannot say it is true.\nThe text only says that Ella's mother smiled and called Ella's question a good one. It does not say she joined the challenge.",
+              "False": "Not correct. The answer is **Not stated**.\nThe text does not say her mother refused or did not join, so we cannot say it is false either.\nThe text only says that Ella's mother smiled and called Ella's question a good one. It does not say she joined the challenge."
+            }
+          }
+        },
+        {
+          "unit_id": "Q7",
+          "input": "choice",
+          "prompt": "In the text, what does 'challenge' mean?",
+          "options": [
+            "something difficult that you try to do",
+            "a long holiday",
+            "a kind of report",
+            "a shopping bag"
+          ],
+          "answer": "something difficult that you try to do",
+          "explanation": "Ella thought the challenge would be easy but found it difficult, so a challenge is something difficult that you try to do.",
+          "option_feedback": {
+            "a long holiday": "The challenge lasts one day and is a school activity, not a holiday.",
+            "a kind of report": "Ella writes a report after the challenge. The challenge itself is the activity.",
+            "a shopping bag": "Ella uses a paper bag during the challenge, but 'challenge' does not mean a bag."
+          },
+          "example": "Climbing the mountain was a big challenge.",
+          "feedback": {
+            "correct": "Correct! The answer is **something difficult that you try to do**.\nElla thought the challenge would be easy but found it difficult, so a challenge is something difficult that you try to do.\nExample: Climbing the mountain was a big challenge.",
+            "wrong": {
+              "a long holiday": "Not correct. The answer is **something difficult that you try to do**.\nThe challenge lasts one day and is a school activity, not a holiday.\nElla thought the challenge would be easy but found it difficult, so a challenge is something difficult that you try to do.\nExample: Climbing the mountain was a big challenge.",
+              "a kind of report": "Not correct. The answer is **something difficult that you try to do**.\nElla writes a report after the challenge. The challenge itself is the activity.\nElla thought the challenge would be easy but found it difficult, so a challenge is something difficult that you try to do.\nExample: Climbing the mountain was a big challenge.",
+              "a shopping bag": "Not correct. The answer is **something difficult that you try to do**.\nElla uses a paper bag during the challenge, but 'challenge' does not mean a bag.\nElla thought the challenge would be easy but found it difficult, so a challenge is something difficult that you try to do.\nExample: Climbing the mountain was a big challenge."
+            }
+          }
+        },
+        {
+          "unit_id": "Q8",
+          "input": "order_items",
+          "prompt": "Put the events in order. Tap them from first to last.",
+          "items": [
+            {
+              "label": "A",
+              "text": "Ella wrote a short report."
+            },
+            {
+              "label": "B",
+              "text": "Ella chose a metal bottle for school."
+            },
+            {
+              "label": "C",
+              "text": "Ella found loose apples at the supermarket."
+            },
+            {
+              "label": "D",
+              "text": "The class decided to try the challenge."
+            }
+          ],
+          "answer_order": [
+            "B",
+            "C",
+            "A",
+            "D"
+          ],
+          "answer": "B, C, A, D",
+          "explanation": "In the morning Ella chose a metal bottle. After school she found loose apples. In the evening she wrote her report, and in the end the class decided to try the challenge.",
+          "example": "Words like 'then', 'that evening' and 'finally' show the order.",
+          "feedback": {
+            "correct": "Correct! The answer is **B, C, A, D**.\nIn the morning Ella chose a metal bottle. After school she found loose apples. In the evening she wrote her report, and in the end the class decided to try the challenge.\nExample: Words like 'then', 'that evening' and 'finally' show the order.",
+            "wrong": {
+              "_any": "Not correct. The answer is **B, C, A, D**.\nSome events are in the wrong place. Look for time words such as 'in the morning', 'after school', 'that evening' and 'next week'.\nIn the morning Ella chose a metal bottle. After school she found loose apples. In the evening she wrote her report, and in the end the class decided to try the challenge.\nExample: Words like 'then', 'that evening' and 'finally' show the order."
+            }
+          }
+        }
+      ],
+      "reference": "C1"
+    },
+    {
+      "activity_id": "C3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Write the summary",
+      "instruction": "Use the text to type the missing word.",
+      "units": [
+        {
+          "unit_id": "S1",
+          "input": "fill_blanks",
+          "prompt": "Ella found plastic ____ in the morning, even in her toothbrush and cereal bag.",
+          "answer": [
+            "everywhere"
+          ],
+          "explanation": "The text says: 'In the morning, she found plastic everywhere.'",
+          "allow_typing": true,
+          "accept": [
+            [
+              "everywhere"
+            ]
+          ],
+          "hint": "It starts with e and means 'in every place'.",
+          "mistakes": {
+            "anywhere": "'Anywhere' is not used in a positive statement like this. The text says 'everywhere'.",
+            "everything": "'Everything' means all things. The text says 'everywhere', meaning in every place."
+          },
+          "example": "There was snow everywhere in the park.",
+          "feedback": {
+            "correct": "Correct! The answer is **everywhere**.\nThe text says: 'In the morning, she found plastic everywhere.'\nExample: There was snow everywhere in the park.",
+            "wrong": {
+              "_any": "Not correct. The answer is **everywhere**.\nLook at the second paragraph.\nThe text says: 'In the morning, she found plastic everywhere.'\nExample: There was snow everywhere in the park.",
+              "anywhere": "Not correct. The answer is **everywhere**.\n'Anywhere' is not used in a positive statement like this. The text says 'everywhere'.\nThe text says: 'In the morning, she found plastic everywhere.'\nExample: There was snow everywhere in the park.",
+              "everything": "Not correct. The answer is **everywhere**.\n'Everything' means all things. The text says 'everywhere', meaning in every place.\nThe text says: 'In the morning, she found plastic everywhere.'\nExample: There was snow everywhere in the park."
+            }
+          }
+        },
+        {
+          "unit_id": "S2",
+          "input": "fill_blanks",
+          "prompt": "At the supermarket, she bought ____ apples and put them in a paper bag.",
+          "answer": [
+            "loose"
+          ],
+          "explanation": "Most fruit was packed in plastic, so Ella found 'loose apples', which were not packed in a box or bag.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "loose"
+            ]
+          ],
+          "hint": "It means 'not packed in a box or bag'.",
+          "mistakes": {
+            "fresh": "Fresh apples are possible, but the text says 'loose apples', meaning not packed in plastic.",
+            "red": "The text does not mention the colour. It says the apples were loose."
+          },
+          "example": "I bought loose tomatoes from the market.",
+          "feedback": {
+            "correct": "Correct! The answer is **loose**.\nMost fruit was packed in plastic, so Ella found 'loose apples', which were not packed in a box or bag.\nExample: I bought loose tomatoes from the market.",
+            "wrong": {
+              "_any": "Not correct. The answer is **loose**.\nLook at the third paragraph.\nMost fruit was packed in plastic, so Ella found 'loose apples', which were not packed in a box or bag.\nExample: I bought loose tomatoes from the market.",
+              "fresh": "Not correct. The answer is **loose**.\nFresh apples are possible, but the text says 'loose apples', meaning not packed in plastic.\nMost fruit was packed in plastic, so Ella found 'loose apples', which were not packed in a box or bag.\nExample: I bought loose tomatoes from the market.",
+              "red": "Not correct. The answer is **loose**.\nThe text does not mention the colour. It says the apples were loose.\nMost fruit was packed in plastic, so Ella found 'loose apples', which were not packed in a box or bag.\nExample: I bought loose tomatoes from the market."
+            }
+          }
+        },
+        {
+          "unit_id": "S3",
+          "input": "fill_blanks",
+          "prompt": "Ella said that small ____ can make a big difference.",
+          "answer": [
+            "changes"
+          ],
+          "explanation": "The text says: 'Small changes can make a big difference.'",
+          "allow_typing": true,
+          "accept": [
+            [
+              "changes"
+            ]
+          ],
+          "hint": "It is a plural noun.",
+          "mistakes": {
+            "change": "After 'small' the noun is plural here: 'small changes'.",
+            "things": "The text says 'small changes'. The word is about making a change in what we do."
+          },
+          "example": "Small changes in our habits can help the planet.",
+          "feedback": {
+            "correct": "Correct! The answer is **changes**.\nThe text says: 'Small changes can make a big difference.'\nExample: Small changes in our habits can help the planet.",
+            "wrong": {
+              "_any": "Not correct. The answer is **changes**.\nLook at the last paragraph.\nThe text says: 'Small changes can make a big difference.'\nExample: Small changes in our habits can help the planet.",
+              "change": "Not correct. The answer is **changes**.\nAfter 'small' the noun is plural here: 'small changes'.\nThe text says: 'Small changes can make a big difference.'\nExample: Small changes in our habits can help the planet.",
+              "things": "Not correct. The answer is **changes**.\nThe text says 'small changes'. The word is about making a change in what we do.\nThe text says: 'Small changes can make a big difference.'\nExample: Small changes in our habits can help the planet."
+            }
+          }
+        },
+        {
+          "unit_id": "S4",
+          "input": "fill_blanks",
+          "prompt": "Ella felt worried because she thought a whole ____ without plastic would be even more difficult.",
+          "answer": [
+            "year"
+          ],
+          "explanation": "Ella asked, 'If one day is so difficult, what about the whole year?', so she worried about a whole year.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "year"
+            ]
+          ],
+          "hint": "It is longer than a month.",
+          "mistakes": {
+            "day": "One day was already difficult. Ella worried about a longer time.",
+            "month": "The text says Ella asked about 'the whole year', not a month."
+          },
+          "example": "I have studied English for a whole year.",
+          "feedback": {
+            "correct": "Correct! The answer is **year**.\nElla asked, 'If one day is so difficult, what about the whole year?', so she worried about a whole year.\nExample: I have studied English for a whole year.",
+            "wrong": {
+              "_any": "Not correct. The answer is **year**.\nLook at what Ella asked her mother.\nElla asked, 'If one day is so difficult, what about the whole year?', so she worried about a whole year.\nExample: I have studied English for a whole year.",
+              "day": "Not correct. The answer is **year**.\nOne day was already difficult. Ella worried about a longer time.\nElla asked, 'If one day is so difficult, what about the whole year?', so she worried about a whole year.\nExample: I have studied English for a whole year.",
+              "month": "Not correct. The answer is **year**.\nThe text says Ella asked about 'the whole year', not a month.\nElla asked, 'If one day is so difficult, what about the whole year?', so she worried about a whole year.\nExample: I have studied English for a whole year."
+            }
+          }
+        }
+      ],
+      "reference": "C1"
+    },
+    {
+      "activity_id": "C4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can find the main idea of a text.",
+        "I can say why a character feels and acts a certain way.",
+        "I can summarise a text with key words."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "Ella's Challenge Summary",
+    "lines": [
+      "Ella found plastic everywhere in the morning, even in her toothbrush and cereal bag.",
+      "At the supermarket, she bought loose apples and put them in a paper bag.",
+      "Ella felt worried because she thought a whole year without plastic would be even more difficult.",
+      "Ella said that small changes can make a big difference."
+    ]
+  },
+  "content_version": "2.0",
+  "review_status": "draft_for_teacher_review"
+}

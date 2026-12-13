@@ -1,0 +1,445 @@
+{
+  "item_id": "KS2-RC-P5-001",
+  "item_type": "reading_comprehension_task",
+  "key_stage": "KS2",
+  "grade_level": "P5",
+  "title": "Giant Pandas",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to provide or find out, interpret and use information",
+    "objectives_paraphrased": [
+      "Find the main idea and key details in an information text",
+      "Decide whether a statement is true, false or not stated",
+      "Use information from the text to complete a fact file"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils read an information text about giant pandas to find out how they live, then use the facts to make a fact file (finding out, interpreting and using information).",
+    "context": "Your class is making a wall display about animals in danger. Each pupil writes a fact file for one animal, and yours is about the giant panda.",
+    "mode_of_thinking_and_doing": "Thinking: find the main idea, decide what the text says and does not say, work out the meaning of a word. Doing: answer questions and type the facts for the fact file.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Look at the title and pictures. Think about what you already know about pandas.",
+        "knowledge_and_skills_used": "Predicting from pictures; using background knowledge"
+      },
+      {
+        "step": 2,
+        "stage": "before",
+        "student_action": "Read the text and the word help.",
+        "knowledge_and_skills_used": "Reading paragraphs; using context clues for new words"
+      },
+      {
+        "step": 3,
+        "stage": "during",
+        "student_action": "Answer seven questions. The text stays on the screen.",
+        "knowledge_and_skills_used": "Main idea; details; true, false or not stated; vocabulary in context; short answers"
+      },
+      {
+        "step": 4,
+        "stage": "task",
+        "student_action": "Type the missing facts to complete the Panda Fact File. The text stays on the screen.",
+        "knowledge_and_skills_used": "Locating facts; copying and spelling key words accurately"
+      },
+      {
+        "step": 5,
+        "stage": "after",
+        "student_action": "Read your fact file aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A Panda Fact File with four facts from the text."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Present simple for facts",
+      "Passive-free simple sentences with because and so"
+    ],
+    "vocabulary": [
+      "bamboo",
+      "cub",
+      "reserve",
+      "protect",
+      "energy"
+    ],
+    "note": "Questions move from main idea to detail to words in context."
+  },
+  "activities": [
+    {
+      "activity_id": "C1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the text",
+      "instruction": "Look at the pictures. Read the text. Look at the word help.",
+      "display": {
+        "type": "passage",
+        "title": "Giant Pandas",
+        "text": "Giant pandas live in the mountain forests of China. They have thick black and white fur and round faces. An adult panda can weigh about 100 kilograms.\nPandas eat mostly bamboo. Bamboo does not give them much energy, so they must eat for about twelve hours every day. They also sleep a lot to save energy.\nA baby panda is called a cub. At birth, a cub is tiny. It weighs only about 100 grams, it cannot see, and it has very little fur. The mother panda looks after her cub for more than a year.\nThere are not many wild pandas today because people have cut down the forests where they live. Now China has special nature reserves, and many people are working hard to protect pandas and their homes.",
+        "pictures": [
+          {
+            "emoji": "🐼🎋",
+            "alt": "A giant panda eats bamboo"
+          },
+          {
+            "emoji": "🍼🐼",
+            "alt": "A tiny panda cub with its mother"
+          },
+          {
+            "emoji": "🏞️",
+            "alt": "A mountain forest in China"
+          }
+        ],
+        "vocabulary_support": [
+          {
+            "word": "bamboo",
+            "meaning": "a tall plant with hollow stems"
+          },
+          {
+            "word": "cub",
+            "meaning": "a baby panda or another young wild animal"
+          },
+          {
+            "word": "reserve",
+            "meaning": "a protected area for animals and plants"
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "C2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Answer the questions",
+      "instruction": "Look at the text. Then answer.",
+      "units": [
+        {
+          "unit_id": "Q1",
+          "input": "choice",
+          "prompt": "What is the best title for this text?",
+          "options": [
+            "All About Giant Pandas",
+            "How to Grow Bamboo",
+            "A Visit to the Zoo",
+            "The Life of a Mother Bear"
+          ],
+          "answer": "All About Giant Pandas",
+          "explanation": "The whole text gives facts about pandas: where they live, what they eat, their babies and how to protect them.",
+          "option_feedback": {
+            "How to Grow Bamboo": "The text mentions bamboo as panda food but does not explain how to grow it.",
+            "A Visit to the Zoo": "The text does not describe a zoo visit.",
+            "The Life of a Mother Bear": "Only one part of the text is about the mother panda. The whole text is about giant pandas."
+          },
+          "example": "A good title covers the whole text, not just one part.",
+          "feedback": {
+            "correct": "Correct! The answer is **All About Giant Pandas**.\nThe whole text gives facts about pandas: where they live, what they eat, their babies and how to protect them.\nExample: A good title covers the whole text, not just one part.",
+            "wrong": {
+              "How to Grow Bamboo": "Not correct. The answer is **All About Giant Pandas**.\nThe text mentions bamboo as panda food but does not explain how to grow it.\nThe whole text gives facts about pandas: where they live, what they eat, their babies and how to protect them.\nExample: A good title covers the whole text, not just one part.",
+              "A Visit to the Zoo": "Not correct. The answer is **All About Giant Pandas**.\nThe text does not describe a zoo visit.\nThe whole text gives facts about pandas: where they live, what they eat, their babies and how to protect them.\nExample: A good title covers the whole text, not just one part.",
+              "The Life of a Mother Bear": "Not correct. The answer is **All About Giant Pandas**.\nOnly one part of the text is about the mother panda. The whole text is about giant pandas.\nThe whole text gives facts about pandas: where they live, what they eat, their babies and how to protect them.\nExample: A good title covers the whole text, not just one part."
+            }
+          }
+        },
+        {
+          "unit_id": "Q2",
+          "input": "choice",
+          "prompt": "Why do pandas eat for about twelve hours every day?",
+          "options": [
+            "Bamboo does not give them much energy.",
+            "They like to eat more than other animals.",
+            "They are afraid of being hungry at night.",
+            "Their cubs need a lot of bamboo."
+          ],
+          "answer": "Bamboo does not give them much energy.",
+          "explanation": "The text says: 'Bamboo does not give them much energy, so they must eat for about twelve hours every day.'",
+          "option_feedback": {
+            "They like to eat more than other animals.": "The text gives a different reason: bamboo gives them little energy.",
+            "They are afraid of being hungry at night.": "The text never says pandas are afraid of being hungry.",
+            "Their cubs need a lot of bamboo.": "Cubs are not mentioned as the reason. The reason is the low energy in bamboo."
+          },
+          "example": "'So' joins the reason and the result.",
+          "feedback": {
+            "correct": "Correct! The answer is **Bamboo does not give them much energy.**\nThe text says: 'Bamboo does not give them much energy, so they must eat for about twelve hours every day.'\nExample: 'So' joins the reason and the result.",
+            "wrong": {
+              "They like to eat more than other animals.": "Not correct. The answer is **Bamboo does not give them much energy.**\nThe text gives a different reason: bamboo gives them little energy.\nThe text says: 'Bamboo does not give them much energy, so they must eat for about twelve hours every day.'\nExample: 'So' joins the reason and the result.",
+              "They are afraid of being hungry at night.": "Not correct. The answer is **Bamboo does not give them much energy.**\nThe text never says pandas are afraid of being hungry.\nThe text says: 'Bamboo does not give them much energy, so they must eat for about twelve hours every day.'\nExample: 'So' joins the reason and the result.",
+              "Their cubs need a lot of bamboo.": "Not correct. The answer is **Bamboo does not give them much energy.**\nCubs are not mentioned as the reason. The reason is the low energy in bamboo.\nThe text says: 'Bamboo does not give them much energy, so they must eat for about twelve hours every day.'\nExample: 'So' joins the reason and the result."
+            }
+          }
+        },
+        {
+          "unit_id": "Q3",
+          "input": "choice",
+          "prompt": "True, false or not stated? A newborn panda cub can see clearly.",
+          "options": [
+            "True",
+            "False",
+            "Not stated"
+          ],
+          "answer": "False",
+          "explanation": "The text says that at birth a cub 'cannot see', so the sentence is false.",
+          "option_feedback": {
+            "True": "The text says a newborn cub cannot see, so the sentence is not true.",
+            "Not stated": "The text does tell us about a cub's eyes: it cannot see at birth."
+          },
+          "feedback": {
+            "correct": "Correct! The answer is **False**.\nThe text says that at birth a cub 'cannot see', so the sentence is false.",
+            "wrong": {
+              "True": "Not correct. The answer is **False**.\nThe text says a newborn cub cannot see, so the sentence is not true.\nThe text says that at birth a cub 'cannot see', so the sentence is false.",
+              "Not stated": "Not correct. The answer is **False**.\nThe text does tell us about a cub's eyes: it cannot see at birth.\nThe text says that at birth a cub 'cannot see', so the sentence is false."
+            }
+          }
+        },
+        {
+          "unit_id": "Q4",
+          "input": "choice",
+          "prompt": "True, false or not stated? Pandas live in mountain forests in China.",
+          "options": [
+            "True",
+            "False",
+            "Not stated"
+          ],
+          "answer": "True",
+          "explanation": "The first sentence says: 'Giant pandas live in the mountain forests of China.'",
+          "option_feedback": {
+            "False": "The first sentence of the text says exactly this, so it is true.",
+            "Not stated": "The text does state this in the first sentence."
+          },
+          "feedback": {
+            "correct": "Correct! The answer is **True**.\nThe first sentence says: 'Giant pandas live in the mountain forests of China.'",
+            "wrong": {
+              "False": "Not correct. The answer is **True**.\nThe first sentence of the text says exactly this, so it is true.\nThe first sentence says: 'Giant pandas live in the mountain forests of China.'",
+              "Not stated": "Not correct. The answer is **True**.\nThe text does state this in the first sentence.\nThe first sentence says: 'Giant pandas live in the mountain forests of China.'"
+            }
+          }
+        },
+        {
+          "unit_id": "Q5",
+          "input": "choice",
+          "prompt": "True, false or not stated? Pandas can swim very fast.",
+          "options": [
+            "True",
+            "False",
+            "Not stated"
+          ],
+          "answer": "Not stated",
+          "explanation": "The text does not say anything about pandas swimming, so we cannot say the sentence is true or false.",
+          "option_feedback": {
+            "True": "There is no sentence about swimming, so we cannot say it is true.",
+            "False": "The text does not mention swimming, so we cannot say it is false either."
+          },
+          "feedback": {
+            "correct": "Correct! The answer is **Not stated**.\nThe text does not say anything about pandas swimming, so we cannot say the sentence is true or false.",
+            "wrong": {
+              "True": "Not correct. The answer is **Not stated**.\nThere is no sentence about swimming, so we cannot say it is true.\nThe text does not say anything about pandas swimming, so we cannot say the sentence is true or false.",
+              "False": "Not correct. The answer is **Not stated**.\nThe text does not mention swimming, so we cannot say it is false either.\nThe text does not say anything about pandas swimming, so we cannot say the sentence is true or false."
+            }
+          }
+        },
+        {
+          "unit_id": "Q6",
+          "input": "choice",
+          "prompt": "In the text, what does 'protect' mean?",
+          "options": [
+            "keep safe from harm",
+            "look at closely",
+            "carry to another place",
+            "count carefully"
+          ],
+          "answer": "keep safe from harm",
+          "explanation": "People build nature reserves so that pandas and their homes stay safe, so 'protect' means to keep safe from harm.",
+          "option_feedback": {
+            "look at closely": "People are not only looking at pandas. They are working to keep them safe.",
+            "carry to another place": "The text does not say that pandas are moved.",
+            "count carefully": "Counting pandas does not keep them safe, and the text does not talk about counting."
+          },
+          "example": "Seat belts protect us in a car.",
+          "feedback": {
+            "correct": "Correct! The answer is **keep safe from harm**.\nPeople build nature reserves so that pandas and their homes stay safe, so 'protect' means to keep safe from harm.\nExample: Seat belts protect us in a car.",
+            "wrong": {
+              "look at closely": "Not correct. The answer is **keep safe from harm**.\nPeople are not only looking at pandas. They are working to keep them safe.\nPeople build nature reserves so that pandas and their homes stay safe, so 'protect' means to keep safe from harm.\nExample: Seat belts protect us in a car.",
+              "carry to another place": "Not correct. The answer is **keep safe from harm**.\nThe text does not say that pandas are moved.\nPeople build nature reserves so that pandas and their homes stay safe, so 'protect' means to keep safe from harm.\nExample: Seat belts protect us in a car.",
+              "count carefully": "Not correct. The answer is **keep safe from harm**.\nCounting pandas does not keep them safe, and the text does not talk about counting.\nPeople build nature reserves so that pandas and their homes stay safe, so 'protect' means to keep safe from harm.\nExample: Seat belts protect us in a car."
+            }
+          }
+        },
+        {
+          "unit_id": "Q7",
+          "input": "text",
+          "prompt": "What is a baby panda called? Type your answer.",
+          "answer": "cub",
+          "accept": [
+            "cub",
+            "a cub",
+            "a panda cub",
+            "panda cub"
+          ],
+          "explanation": "The text says: 'A baby panda is called a cub.'",
+          "hint": "It has three letters.",
+          "mistakes": {
+            "kitten": "A kitten is a baby cat. A baby panda has a different name.",
+            "puppy": "A puppy is a baby dog. A baby panda has a different name."
+          },
+          "example": "A baby lion is also called a cub.",
+          "feedback": {
+            "correct": "Correct! The answer is **cub**.\nThe text says: 'A baby panda is called a cub.'\nExample: A baby lion is also called a cub.",
+            "wrong": {
+              "_any": "Not correct. The answer is **cub**.\nLook at the third paragraph, where the text names a baby panda.\nThe text says: 'A baby panda is called a cub.'\nExample: A baby lion is also called a cub.",
+              "kitten": "Not correct. The answer is **cub**.\nA kitten is a baby cat. A baby panda has a different name.\nThe text says: 'A baby panda is called a cub.'\nExample: A baby lion is also called a cub.",
+              "puppy": "Not correct. The answer is **cub**.\nA puppy is a baby dog. A baby panda has a different name.\nThe text says: 'A baby panda is called a cub.'\nExample: A baby lion is also called a cub."
+            }
+          }
+        }
+      ],
+      "reference": "C1"
+    },
+    {
+      "activity_id": "C3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Make a Panda Fact File",
+      "instruction": "Use the text to type the missing word or number.",
+      "units": [
+        {
+          "unit_id": "T1",
+          "input": "fill_blanks",
+          "prompt": "Home: the mountain ____ of China.",
+          "answer": [
+            "forests"
+          ],
+          "explanation": "The first sentence says pandas live in the mountain forests of China.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "forests",
+              "forest"
+            ]
+          ],
+          "mistakes": {
+            "hills": "The text says 'forests'. Hills are not mentioned.",
+            "mountains": "The text says 'mountain forests'. The missing word is the place where they live."
+          },
+          "example": "Pandas live in the mountain forests of China.",
+          "feedback": {
+            "correct": "Correct! The answer is **forests**.\nThe first sentence says pandas live in the mountain forests of China.\nExample: Pandas live in the mountain forests of China.",
+            "wrong": {
+              "_any": "Not correct. The answer is **forests**.\nLook at the first sentence of the text.\nThe first sentence says pandas live in the mountain forests of China.\nExample: Pandas live in the mountain forests of China.",
+              "hills": "Not correct. The answer is **forests**.\nThe text says 'forests'. Hills are not mentioned.\nThe first sentence says pandas live in the mountain forests of China.\nExample: Pandas live in the mountain forests of China.",
+              "mountains": "Not correct. The answer is **forests**.\nThe text says 'mountain forests'. The missing word is the place where they live.\nThe first sentence says pandas live in the mountain forests of China.\nExample: Pandas live in the mountain forests of China."
+            }
+          }
+        },
+        {
+          "unit_id": "T2",
+          "input": "fill_blanks",
+          "prompt": "Main food: ____",
+          "answer": [
+            "bamboo"
+          ],
+          "explanation": "The text says: 'Pandas eat mostly bamboo.'",
+          "allow_typing": true,
+          "accept": [
+            [
+              "bamboo"
+            ]
+          ],
+          "mistakes": {
+            "meat": "Pandas eat mostly bamboo, not meat.",
+            "fish": "The text does not say pandas eat fish. They eat mostly bamboo."
+          },
+          "example": "Cows eat mostly grass.",
+          "feedback": {
+            "correct": "Correct! The answer is **bamboo**.\nThe text says: 'Pandas eat mostly bamboo.'\nExample: Cows eat mostly grass.",
+            "wrong": {
+              "_any": "Not correct. The answer is **bamboo**.\nLook at the second paragraph.\nThe text says: 'Pandas eat mostly bamboo.'\nExample: Cows eat mostly grass.",
+              "meat": "Not correct. The answer is **bamboo**.\nPandas eat mostly bamboo, not meat.\nThe text says: 'Pandas eat mostly bamboo.'\nExample: Cows eat mostly grass.",
+              "fish": "Not correct. The answer is **bamboo**.\nThe text does not say pandas eat fish. They eat mostly bamboo.\nThe text says: 'Pandas eat mostly bamboo.'\nExample: Cows eat mostly grass."
+            }
+          }
+        },
+        {
+          "unit_id": "T3",
+          "input": "fill_blanks",
+          "prompt": "A newborn cub weighs only about ____ grams.",
+          "answer": [
+            "100"
+          ],
+          "explanation": "The text says a cub 'weighs only about 100 grams'.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "100",
+              "one hundred"
+            ]
+          ],
+          "mistakes": {
+            "1000": "That is ten times too heavy. The text says about 100 grams.",
+            "10": "That is too light. The text says about 100 grams."
+          },
+          "example": "A newborn kitten weighs about 100 grams.",
+          "feedback": {
+            "correct": "Correct! The answer is **100**.\nThe text says a cub 'weighs only about 100 grams'.\nExample: A newborn kitten weighs about 100 grams.",
+            "wrong": {
+              "_any": "Not correct. The answer is **100**.\nLook at the third paragraph for the number.\nThe text says a cub 'weighs only about 100 grams'.\nExample: A newborn kitten weighs about 100 grams.",
+              "1000": "Not correct. The answer is **100**.\nThat is ten times too heavy. The text says about 100 grams.\nThe text says a cub 'weighs only about 100 grams'.\nExample: A newborn kitten weighs about 100 grams.",
+              "10": "Not correct. The answer is **100**.\nThat is too light. The text says about 100 grams.\nThe text says a cub 'weighs only about 100 grams'.\nExample: A newborn kitten weighs about 100 grams."
+            }
+          }
+        },
+        {
+          "unit_id": "T4",
+          "input": "fill_blanks",
+          "prompt": "Special nature ____ help pandas live safely.",
+          "answer": [
+            "reserves"
+          ],
+          "explanation": "The last paragraph says China has special nature reserves to protect pandas and their homes.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "reserves",
+              "reserve"
+            ]
+          ],
+          "mistakes": {
+            "zoos": "The text talks about nature reserves, not zoos.",
+            "gardens": "The text talks about nature reserves, not gardens."
+          },
+          "example": "Many animals are safe in nature reserves.",
+          "feedback": {
+            "correct": "Correct! The answer is **reserves**.\nThe last paragraph says China has special nature reserves to protect pandas and their homes.\nExample: Many animals are safe in nature reserves.",
+            "wrong": {
+              "_any": "Not correct. The answer is **reserves**.\nLook at the last paragraph.\nThe last paragraph says China has special nature reserves to protect pandas and their homes.\nExample: Many animals are safe in nature reserves.",
+              "zoos": "Not correct. The answer is **reserves**.\nThe text talks about nature reserves, not zoos.\nThe last paragraph says China has special nature reserves to protect pandas and their homes.\nExample: Many animals are safe in nature reserves.",
+              "gardens": "Not correct. The answer is **reserves**.\nThe text talks about nature reserves, not gardens.\nThe last paragraph says China has special nature reserves to protect pandas and their homes.\nExample: Many animals are safe in nature reserves."
+            }
+          }
+        }
+      ],
+      "reference": "C1"
+    },
+    {
+      "activity_id": "C4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can find the main idea of a text.",
+        "I can say if a sentence is true, false or not stated.",
+        "I can use facts from a text in a fact file."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "Panda Fact File",
+    "lines": [
+      "Home: the mountain forests of China",
+      "Main food: bamboo",
+      "A newborn cub weighs only about 100 grams.",
+      "Special nature reserves help pandas live safely."
+    ]
+  },
+  "content_version": "2.0",
+  "review_status": "draft_for_teacher_review"
+}

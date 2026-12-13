@@ -1,0 +1,380 @@
+{
+  "item_id": "KS2-GR-P6-001",
+  "item_type": "grammar_task",
+  "key_stage": "KS2",
+  "grade_level": "P6",
+  "title": "Class Trip Plans",
+  "learning_targets": {
+    "strand": "Interpersonal Strand",
+    "target_wording_from_guide": "to get things done",
+    "objectives_paraphrased": [
+      "Use 'be going to' for plans that are already arranged",
+      "Use the first conditional (if + present simple, will + verb) for real possibilities",
+      "Write clear reminders for a school trip"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils read a trip notice and use 'be going to' and the first conditional to write clear reminders, so that classmates know the plan and what will happen in different situations (getting things done).",
+    "context": "Class 6A is going on a trip to the Science Museum. Mr Lau asks you to help write a reminder for the class using the information in the trip notice.",
+    "mode_of_thinking_and_doing": "Thinking: read the notice, decide whether a sentence is about a plan or a possible situation, and choose the correct verb forms. Doing: choose, put words in order and type the missing words.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the trip notice.",
+        "knowledge_and_skills_used": "Reading a notice; finding plans and conditions"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Answer five questions about future forms and 'if' sentences. The notice stays on the screen.",
+        "knowledge_and_skills_used": "Be going to; will; the first conditional; word order"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Type the missing words to finish the four sentences of the trip reminder. The notice stays on the screen.",
+        "knowledge_and_skills_used": "Using verb forms accurately; making a reminder from a notice"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Read the finished reminder aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A Class 6A trip reminder with four correct sentences about plans and conditions."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Plans: be going to + verb",
+      "Predictions and decisions: will + verb",
+      "First conditional: If + present simple, will + verb"
+    ],
+    "vocabulary": [
+      "permission letter",
+      "indoors",
+      "museum",
+      "leave",
+      "forget"
+    ],
+    "note": "Grammar is practised with a real notice."
+  },
+  "activities": [
+    {
+      "activity_id": "A1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the trip notice",
+      "instruction": "Read the notice. Look at the plans and the 'if' sentences.",
+      "display": {
+        "type": "notice",
+        "title": "Class 6A: Trip to the Science Museum",
+        "lines": [
+          "We are going to visit the Science Museum on Friday, 21 March.",
+          "We will leave school at 8:30 a.m. by bus.",
+          "If it rains, we will still go, because the museum is indoors.",
+          "If you forget your lunch, you will be hungry, because there is no shop in the museum.",
+          "Please give your permission letter to Mr Lau by Monday."
+        ]
+      }
+    },
+    {
+      "activity_id": "A2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Choose the correct form",
+      "instruction": "Look at the notice. Then answer.",
+      "units": [
+        {
+          "unit_id": "N1",
+          "input": "choice",
+          "prompt": "We ____ the Science Museum on Friday. (The plan is already arranged.)",
+          "options": [
+            "are going to visit",
+            "visited",
+            "visit yesterday",
+            "have visiting"
+          ],
+          "answer": "are going to visit",
+          "explanation": "We use 'be going to' for plans that are already made. The notice tells us the trip is arranged for Friday.",
+          "option_feedback": {
+            "visited": "'Visited' is the past tense, but the trip has not happened yet.",
+            "visit yesterday": "'Yesterday' is a past time word, but the trip is on Friday, in the future.",
+            "have visiting": "'Have visiting' is not a correct verb form in English."
+          },
+          "example": "I am going to visit my cousin next week.",
+          "feedback": {
+            "correct": "Correct! The answer is **are going to visit**.\nWe use 'be going to' for plans that are already made. The notice tells us the trip is arranged for Friday.\nExample: I am going to visit my cousin next week.",
+            "wrong": {
+              "visited": "Not correct. The answer is **are going to visit**.\n'Visited' is the past tense, but the trip has not happened yet.\nWe use 'be going to' for plans that are already made. The notice tells us the trip is arranged for Friday.\nExample: I am going to visit my cousin next week.",
+              "visit yesterday": "Not correct. The answer is **are going to visit**.\n'Yesterday' is a past time word, but the trip is on Friday, in the future.\nWe use 'be going to' for plans that are already made. The notice tells us the trip is arranged for Friday.\nExample: I am going to visit my cousin next week.",
+              "have visiting": "Not correct. The answer is **are going to visit**.\n'Have visiting' is not a correct verb form in English.\nWe use 'be going to' for plans that are already made. The notice tells us the trip is arranged for Friday.\nExample: I am going to visit my cousin next week."
+            }
+          }
+        },
+        {
+          "unit_id": "N2",
+          "input": "choice",
+          "prompt": "If it rains, we ____ still go to the museum.",
+          "options": [
+            "will",
+            "would",
+            "are",
+            "did"
+          ],
+          "answer": "will",
+          "explanation": "In a first conditional sentence we use 'if' + present simple, and then 'will' + a base verb for the result.",
+          "option_feedback": {
+            "would": "'Would' is used for unreal or imagined situations. Rain on Friday is a real possibility.",
+            "are": "'Are' cannot be followed directly by 'still go' here. The result needs 'will go'.",
+            "did": "'Did' is the past tense. The trip is in the future, so we need 'will'."
+          },
+          "example": "If it is sunny, we will play outside.",
+          "feedback": {
+            "correct": "Correct! The answer is **will**.\nIn a first conditional sentence we use 'if' + present simple, and then 'will' + a base verb for the result.\nExample: If it is sunny, we will play outside.",
+            "wrong": {
+              "would": "Not correct. The answer is **will**.\n'Would' is used for unreal or imagined situations. Rain on Friday is a real possibility.\nIn a first conditional sentence we use 'if' + present simple, and then 'will' + a base verb for the result.\nExample: If it is sunny, we will play outside.",
+              "are": "Not correct. The answer is **will**.\n'Are' cannot be followed directly by 'still go' here. The result needs 'will go'.\nIn a first conditional sentence we use 'if' + present simple, and then 'will' + a base verb for the result.\nExample: If it is sunny, we will play outside.",
+              "did": "Not correct. The answer is **will**.\n'Did' is the past tense. The trip is in the future, so we need 'will'.\nIn a first conditional sentence we use 'if' + present simple, and then 'will' + a base verb for the result.\nExample: If it is sunny, we will play outside."
+            }
+          }
+        },
+        {
+          "unit_id": "N3",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "If you forget your lunch, you will be hungry.",
+            "If you will forget your lunch, you are hungry.",
+            "If you forgot your lunch, you will be hungry tomorrow."
+          ],
+          "answer": "If you forget your lunch, you will be hungry.",
+          "explanation": "In a first conditional sentence we use 'if' + present simple and then 'will' + base verb for a real possibility.",
+          "option_feedback": {
+            "If you will forget your lunch, you are hungry.": "We do not use 'will' in the if-part. We use the present simple: 'If you forget'.",
+            "If you forgot your lunch, you will be hungry tomorrow.": "The if-part is in the past tense, which does not fit a real future possibility. Use 'If you forget'."
+          },
+          "example": "If you study hard, you will pass the test.",
+          "feedback": {
+            "correct": "Correct! The answer is **If you forget your lunch, you will be hungry.**\nIn a first conditional sentence we use 'if' + present simple and then 'will' + base verb for a real possibility.\nExample: If you study hard, you will pass the test.",
+            "wrong": {
+              "If you will forget your lunch, you are hungry.": "Not correct. The answer is **If you forget your lunch, you will be hungry.**\nWe do not use 'will' in the if-part. We use the present simple: 'If you forget'.\nIn a first conditional sentence we use 'if' + present simple and then 'will' + base verb for a real possibility.\nExample: If you study hard, you will pass the test.",
+              "If you forgot your lunch, you will be hungry tomorrow.": "Not correct. The answer is **If you forget your lunch, you will be hungry.**\nThe if-part is in the past tense, which does not fit a real future possibility. Use 'If you forget'.\nIn a first conditional sentence we use 'if' + present simple and then 'will' + base verb for a real possibility.\nExample: If you study hard, you will pass the test."
+            }
+          }
+        },
+        {
+          "unit_id": "N4",
+          "input": "order",
+          "prompt": "Put the words in order.",
+          "tiles": [
+            "We",
+            "will",
+            "leave",
+            "school",
+            "at",
+            "8:30",
+            "a.m."
+          ],
+          "answer": "We will leave school at 8:30 a.m.",
+          "explanation": "The notice uses 'will' + base verb for what will happen at a fixed time. The subject comes first, then 'will', then the verb.",
+          "example": "They will arrive at ten o'clock.",
+          "feedback": {
+            "correct": "Correct! The answer is **We will leave school at 8:30 a.m.**\nThe notice uses 'will' + base verb for what will happen at a fixed time. The subject comes first, then 'will', then the verb.\nExample: They will arrive at ten o'clock.",
+            "wrong": {
+              "_any": "Not correct. The answer is **We will leave school at 8:30 a.m.**\nStart with 'We', then 'will', then the verb, and put the time at the end.\nThe notice uses 'will' + base verb for what will happen at a fixed time. The subject comes first, then 'will', then the verb.\nExample: They will arrive at ten o'clock."
+            }
+          }
+        },
+        {
+          "unit_id": "N5",
+          "input": "fill_blanks",
+          "prompt": "If the bus ____ late, we will wait at the school gate.",
+          "answer": [
+            "is"
+          ],
+          "explanation": "After 'if' we use the present simple, even when we talk about the future. 'If the bus is late' is a real possibility.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "is"
+            ]
+          ],
+          "hint": "Use the present simple of 'be'.",
+          "mistakes": {
+            "will be": "We do not use 'will' in the if-part. After 'if' we use the present simple.",
+            "was": "'Was' is the past tense, but we are talking about a possible situation on Friday.",
+            "be": "After 'the bus' we need 'is', the present simple of 'be'."
+          },
+          "example": "If the weather is bad, we will stay at home.",
+          "feedback": {
+            "correct": "Correct! The answer is **is**.\nAfter 'if' we use the present simple, even when we talk about the future. 'If the bus is late' is a real possibility.\nExample: If the weather is bad, we will stay at home.",
+            "wrong": {
+              "_any": "Not correct. The answer is **is**.\nUse the present simple of 'be' after 'if'.\nAfter 'if' we use the present simple, even when we talk about the future. 'If the bus is late' is a real possibility.\nExample: If the weather is bad, we will stay at home.",
+              "will be": "Not correct. The answer is **is**.\nWe do not use 'will' in the if-part. After 'if' we use the present simple.\nAfter 'if' we use the present simple, even when we talk about the future. 'If the bus is late' is a real possibility.\nExample: If the weather is bad, we will stay at home.",
+              "was": "Not correct. The answer is **is**.\n'Was' is the past tense, but we are talking about a possible situation on Friday.\nAfter 'if' we use the present simple, even when we talk about the future. 'If the bus is late' is a real possibility.\nExample: If the weather is bad, we will stay at home.",
+              "be": "Not correct. The answer is **is**.\nAfter 'the bus' we need 'is', the present simple of 'be'.\nAfter 'if' we use the present simple, even when we talk about the future. 'If the bus is late' is a real possibility.\nExample: If the weather is bad, we will stay at home."
+            }
+          }
+        }
+      ],
+      "reference": "A1"
+    },
+    {
+      "activity_id": "A3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Write the trip reminder",
+      "instruction": "Look at the notice. Type the missing words.",
+      "units": [
+        {
+          "unit_id": "R1",
+          "input": "fill_blanks",
+          "prompt": "We are ____ to visit the museum on Friday.",
+          "answer": [
+            "going"
+          ],
+          "explanation": "We use 'be going to' for plans that are already arranged, so we say 'are going to visit'.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "going"
+            ]
+          ],
+          "hint": "It is a plan: we are ____ to visit.",
+          "mistakes": {
+            "go": "After 'are' we need the -ing form: 'going'.",
+            "will": "'Are' goes with 'going to', not with 'will'."
+          },
+          "example": "We are going to have a picnic on Sunday.",
+          "feedback": {
+            "correct": "Correct! The answer is **going**.\nWe use 'be going to' for plans that are already arranged, so we say 'are going to visit'.\nExample: We are going to have a picnic on Sunday.",
+            "wrong": {
+              "_any": "Not correct. The answer is **going**.\nThink about the plan that is already arranged.\nWe use 'be going to' for plans that are already arranged, so we say 'are going to visit'.\nExample: We are going to have a picnic on Sunday.",
+              "go": "Not correct. The answer is **going**.\nAfter 'are' we need the -ing form: 'going'.\nWe use 'be going to' for plans that are already arranged, so we say 'are going to visit'.\nExample: We are going to have a picnic on Sunday.",
+              "will": "Not correct. The answer is **going**.\n'Are' goes with 'going to', not with 'will'.\nWe use 'be going to' for plans that are already arranged, so we say 'are going to visit'.\nExample: We are going to have a picnic on Sunday."
+            }
+          }
+        },
+        {
+          "unit_id": "R2",
+          "input": "fill_blanks",
+          "prompt": "If you forget your lunch, you ____ be hungry.",
+          "answer": [
+            "will"
+          ],
+          "explanation": "The first conditional uses 'will' + base verb for the result of a real possibility.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "will"
+            ]
+          ],
+          "hint": "The result of a real possibility.",
+          "mistakes": {
+            "would": "'Would' is for unreal situations. Forgetting your lunch on Friday is a real possibility.",
+            "are": "'Are' cannot be followed directly by 'be'. We need 'will be'.",
+            "can": "'Can' is about ability or permission. A real result in the future uses 'will'."
+          },
+          "example": "If you run, you will be tired.",
+          "feedback": {
+            "correct": "Correct! The answer is **will**.\nThe first conditional uses 'will' + base verb for the result of a real possibility.\nExample: If you run, you will be tired.",
+            "wrong": {
+              "_any": "Not correct. The answer is **will**.\nThe result part needs the future form.\nThe first conditional uses 'will' + base verb for the result of a real possibility.\nExample: If you run, you will be tired.",
+              "would": "Not correct. The answer is **will**.\n'Would' is for unreal situations. Forgetting your lunch on Friday is a real possibility.\nThe first conditional uses 'will' + base verb for the result of a real possibility.\nExample: If you run, you will be tired.",
+              "are": "Not correct. The answer is **will**.\n'Are' cannot be followed directly by 'be'. We need 'will be'.\nThe first conditional uses 'will' + base verb for the result of a real possibility.\nExample: If you run, you will be tired.",
+              "can": "Not correct. The answer is **will**.\n'Can' is about ability or permission. A real result in the future uses 'will'.\nThe first conditional uses 'will' + base verb for the result of a real possibility.\nExample: If you run, you will be tired."
+            }
+          }
+        },
+        {
+          "unit_id": "R3",
+          "input": "fill_blanks",
+          "prompt": "If it ____ on Friday, we will still go.",
+          "answer": [
+            "rains"
+          ],
+          "explanation": "After 'if' we use the present simple. With 'it' the verb needs -s, so we write 'rains'.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "rains"
+            ]
+          ],
+          "hint": "Use the present simple of 'rain'.",
+          "mistakes": {
+            "rain": "With 'it' the present simple verb needs -s: 'rains'.",
+            "will rain": "We do not use 'will' in the if-part.",
+            "rained": "'Rained' is the past tense. We are talking about a possible situation on Friday."
+          },
+          "example": "If it snows, the school will close.",
+          "feedback": {
+            "correct": "Correct! The answer is **rains**.\nAfter 'if' we use the present simple. With 'it' the verb needs -s, so we write 'rains'.\nExample: If it snows, the school will close.",
+            "wrong": {
+              "_any": "Not correct. The answer is **rains**.\nUse the present simple of 'rain' after 'if'.\nAfter 'if' we use the present simple. With 'it' the verb needs -s, so we write 'rains'.\nExample: If it snows, the school will close.",
+              "rain": "Not correct. The answer is **rains**.\nWith 'it' the present simple verb needs -s: 'rains'.\nAfter 'if' we use the present simple. With 'it' the verb needs -s, so we write 'rains'.\nExample: If it snows, the school will close.",
+              "will rain": "Not correct. The answer is **rains**.\nWe do not use 'will' in the if-part.\nAfter 'if' we use the present simple. With 'it' the verb needs -s, so we write 'rains'.\nExample: If it snows, the school will close.",
+              "rained": "Not correct. The answer is **rains**.\n'Rained' is the past tense. We are talking about a possible situation on Friday.\nAfter 'if' we use the present simple. With 'it' the verb needs -s, so we write 'rains'.\nExample: If it snows, the school will close."
+            }
+          }
+        },
+        {
+          "unit_id": "R4",
+          "input": "fill_blanks",
+          "prompt": "If I give Mr Lau my letter on Monday, I ____ go on the trip.",
+          "answer": [
+            "will"
+          ],
+          "explanation": "In the result part of a first conditional sentence, we use 'will' + base verb.",
+          "allow_typing": true,
+          "accept": [
+            [
+              "will"
+            ]
+          ],
+          "hint": "The result part: ____ go.",
+          "mistakes": {
+            "would": "'Would' is for unreal situations. Giving the letter on Monday is a real possibility.",
+            "am": "'Am' cannot be followed directly by 'go' here. We need 'will go'.",
+            "going": "'Going' needs 'am' before it. The simple first conditional result uses 'will go'."
+          },
+          "example": "If I finish early, I will help you.",
+          "feedback": {
+            "correct": "Correct! The answer is **will**.\nIn the result part of a first conditional sentence, we use 'will' + base verb.\nExample: If I finish early, I will help you.",
+            "wrong": {
+              "_any": "Not correct. The answer is **will**.\nThe result part needs 'will' + the base verb.\nIn the result part of a first conditional sentence, we use 'will' + base verb.\nExample: If I finish early, I will help you.",
+              "would": "Not correct. The answer is **will**.\n'Would' is for unreal situations. Giving the letter on Monday is a real possibility.\nIn the result part of a first conditional sentence, we use 'will' + base verb.\nExample: If I finish early, I will help you.",
+              "am": "Not correct. The answer is **will**.\n'Am' cannot be followed directly by 'go' here. We need 'will go'.\nIn the result part of a first conditional sentence, we use 'will' + base verb.\nExample: If I finish early, I will help you.",
+              "going": "Not correct. The answer is **will**.\n'Going' needs 'am' before it. The simple first conditional result uses 'will go'.\nIn the result part of a first conditional sentence, we use 'will' + base verb.\nExample: If I finish early, I will help you."
+            }
+          }
+        }
+      ],
+      "reference": "A1"
+    },
+    {
+      "activity_id": "A4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can use 'be going to' for arranged plans.",
+        "I can write first conditional sentences.",
+        "I can write a clear reminder from a notice."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "Class 6A Trip Reminder",
+    "lines": [
+      "We are going to visit the Science Museum on Friday.",
+      "If you forget your lunch, you will be hungry.",
+      "If it rains on Friday, we will still go.",
+      "If I give Mr Lau my letter on Monday, I will go on the trip."
+    ]
+  },
+  "content_version": "2.0",
+  "review_status": "draft_for_teacher_review"
+}

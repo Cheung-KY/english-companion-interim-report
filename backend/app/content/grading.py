@@ -20,7 +20,7 @@ def unit_marks(unit: dict) -> int:
     if "marks" in unit:
         return int(unit["marks"])
     return {"choice": 1, "order": 1, "order_items": len(unit.get("items", [])),
-            "fill_blanks": len(unit.get("answer", []))}.get(unit["input"], 1)
+            "fill_blanks": len(unit.get("answer", [])), "text": 1}.get(unit["input"], 1)
 
 
 def fill_in(prompt: str, words: list[str]) -> str:
@@ -37,6 +37,15 @@ def _result(correct, awarded, possible, answer, explanation=None, option_feedbac
 
 def check_unit(unit: dict, response) -> dict:
     kind, marks, expl = unit["input"], unit_marks(unit), unit.get("explanation")
+
+    if kind == "text":
+        if not isinstance(response, str) or not response.strip():
+            raise BadRequest("Please type an answer.")
+        accepted = unit.get("accept") or [unit["answer"]]
+        ok = normalize(response) in {normalize(option) for option in accepted}
+        mistakes = {normalize(word): text for word, text in (unit.get("mistakes") or {}).items()}
+        return _result(ok, marks if ok else 0, marks, unit["answer"], expl,
+                       hint=mistakes.get(normalize(response)) or unit.get("hint"))
 
     if kind == "choice":
         by_norm = {normalize(o): o for o in unit["options"]}
@@ -64,8 +73,13 @@ def check_unit(unit: dict, response) -> dict:
         words = [str(w).strip() for w in (response if isinstance(response, list) else [response])]
         if len(words) != len(answer) or any(not w for w in words):
             raise BadRequest("Please fill in every box.")
-        right = [normalize(w) == normalize(a) for w, a in zip(words, answer)]
+        accepted = unit.get("accept") or [[a] for a in answer]
+        right = [
+            normalize(word) in {normalize(option) for option in accepted[i]}
+            for i, word in enumerate(words)
+        ]
         fb = {normalize(k): v for k, v in unit.get("blank_feedback", {}).items()}
+        fb.update({normalize(k): v for k, v in (unit.get("mistakes") or {}).items()})
         answers = {normalize(a) for a in answer}
         hints = []
         for w, good in zip(words, right):
