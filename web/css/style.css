@@ -7,8 +7,9 @@
   --hand:"Segoe Print","Bradley Hand","Marker Felt","Comic Sans MS",ui-rounded,cursive;
 }
 *{box-sizing:border-box}
-html{font-size:112.5%}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.5}
+/* html{font-size:112.5%} */
+html{font-size:112.5%; overflow-x: hidden}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.5; overflow-x: hidden; min-width: 0}
 h1,h2,h3{line-height:1.2;margin:0 0 .5rem}
 h1{font-size:2rem} h2{font-size:1.4rem} h3{font-size:1.1rem}
 p{margin:.4rem 0 .8rem;max-width:62ch}
@@ -23,7 +24,7 @@ a{color:var(--action)}
 .tabs a{padding:.45rem .8rem;border-radius:10px 10px 0 0;text-decoration:none;color:var(--soft);font-weight:700;border:2px solid transparent;border-bottom:0; font-size: .95rem}
 .tabs a:hover{color:var(--ink);background:var(--paper)}
 .tabs a[aria-current=page]{background:var(--paper);color:var(--ink);border-color:var(--margin);position:relative;top:2px}
-.page{max-width:60rem;margin:0 auto;padding:1.6rem 1.25rem 4rem}
+.page{max-width:60rem; width: 100%; margin:0 auto;padding:1.6rem 1.25rem 4rem}
 .muted{color:var(--soft)} .small{font-size:.85rem}
 
 /* tighter on small screens */
@@ -34,18 +35,18 @@ a{color:var(--action)}
 }
 
 /* four-line writing grid: the signature element */
-.fourline{--u:1.35rem;position:relative;height:calc(var(--u)*3 + 2px);min-width:12rem;margin:.6rem 0 1rem;
+.fourline{--u:1.35rem;container-type: inline-size;position:relative;height:calc(var(--u)*3 + 2px);width: 100%;min-width:0;max-width: 100%;margin:.6rem 0 1rem; overflow: hidden;
   background:
    linear-gradient(var(--rule),var(--rule)) 0 0/100% 2px no-repeat,
-   linear-gradient(var(--rule),var(--rule)) 0 var(--u)/100% 2px no-repeat,
+   linear-gradient(var(--margin),var(--margin)) 0 var(--u)/100% 2px no-repeat,
    linear-gradient(var(--margin),var(--margin)) 0 calc(var(--u)*2)/100% 2px no-repeat,
    linear-gradient(var(--rule),var(--rule)) 0 calc(var(--u)*3)/100% 2px no-repeat}
-.fourline span{position:absolute;left:.5rem;bottom:calc(var(--u) - .2em);font-family:var(--hand);font-size:calc(var(--u)*2.15);line-height:1;white-space:nowrap}
-.fourline.big{--u:1.9rem}
+.fourline span{position:absolute;left:.35rem; right:.5rem;bottom:calc(var(--u) - .2em);font-family:var(--hand);font-size:calc(var(--u) * 2.05);line-height:1;white-space:nowrap; text-align: left;text-overflow: ellipsis; letter-spacing: clamp(-.09em, 1.2cqw - 0.18em, 0.03em);}
+.fourline.big{--u:1.7rem}
 
 /* layout helpers */
-.card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:1.2rem 1.3rem;margin:0 0 1.2rem}
-.row { display: flex; gap: 0.75rem; align-items: flex-end; }
+.card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:1.2rem 1.3rem;margin:0 0 1.2rem; min-width:0;max-width:100%}
+.row { display: flex; gap: 0.75rem; align-items: flex-end; min-width: 0}
 button + button { margin-left: 0.5rem; }
 .grow{flex:1 1 14rem; min-width: 0; align-self: flex-start}
 label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.25rem}
@@ -94,7 +95,40 @@ button.chip[aria-pressed="true"]:hover {background: #dbe4f7}
 /* messages */
 .note{border-left:6px solid var(--rule);background:#fff;padding:.8rem 1rem;border-radius:8px;margin:1rem 0}
 .note.care{border-color:var(--try);background:var(--try-bg)} .note.good{border-color:var(--go);background:var(--go-bg)}
-.note.info{border-color:var(--action);background:#E8EFFD}
+/* .note.info{border-color:var(--action);background:#E8EFFD;position: sticky;top: 0; right: 1rem; z-index: 99;box-shadow: 0 1px rgba(19,41,43,.06); } */
+.note.info{
+  position: fixed; 
+  top: 1rem; 
+  right: 1rem; 
+  z-index: 200; 
+  margin: 0; 
+  max-width: 18rem; 
+  border-left: 5px solid var(--action);
+  background:#E8EFFD; 
+  color: var(--ink); 
+  padding: 0.7rem 1rem; 
+  border-radius: 10px; 
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(29,45,92,0.12); 
+  animation: saved-in-out 2s ease-out forwards;
+}
+
+@keyframes saved-in-out {
+  0%   { opacity: 0; transform: translateY(-8px); }
+  12%  { opacity: 1; transform: translateY(0); }
+  75%  { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-8px); }
+}
+
+@media (max-width: 40rem) {
+  .note.info {
+    top: 0.85rem;
+    right: 0.85rem;
+    left: 0.85rem;
+    max-width: none;
+    text-align: center;
+  }
+}
 
 /* home */
 .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;margin-bottom:2rem}
@@ -106,9 +140,12 @@ button.chip[aria-pressed="true"]:hover {background: #dbe4f7}
 /* practice */
 .choices {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  /* grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); */
+  grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
   gap: .75rem;
   align-items: stretch;
+  width: 100%;
+  min-width: 0;
 }
 .choices > button {
   width: 100%;
@@ -160,7 +197,8 @@ button.chip[aria-pressed="true"]:hover {background: #dbe4f7}
 @media (max-width: 40rem) {
   .prompt {font-size: 1.15rem;padding: 0.5rem 0.7rem;}
 }
-.passage{background:#fff;border-left:6px solid var(--rule);margin:0 0 1rem;padding:.7rem 1rem;font-size:1.05rem;max-width:60ch;white-space:pre-line}
+/* .passage{background:#fff;border-left:6px solid var(--rule);margin:0 0 1rem;padding:.7rem 1rem;font-size:1.05rem;max-width:60ch;white-space:pre-line} */
+.passage{background:#fff;border-left:6px solid var(--rule);margin:0 0 1rem;padding:.7rem 1rem;font-size:1.05rem;max-width:60ch;white-space:pre-line; overflow-wrap: everywhere}
 .gap{display:inline-block;min-width:4.5rem;border-bottom:3px solid var(--margin);text-align:center;color:var(--margin);font-weight:700}
 .tiles{display:flex !important;flex-wrap:wrap;gap:.5rem;min-height:3rem;margin:.6rem 0; justify-content:flex-start}
 .tile{background:#fff;color:var(--ink);border:2px solid var(--rule);padding:.4rem .8rem;font-size:1.1rem}
@@ -241,10 +279,11 @@ table{border-collapse:collapse;width:100%} th,td{text-align:left;padding:.5rem .
 .wordchip[disabled]{opacity:.35}
 .wordbox{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.3rem 0 .8rem}
 /* reference material stays beside the question */
-.withref{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.2rem;align-items:start}
-.refpanel{position:sticky;top:.6rem;max-height:85vh;overflow:auto;background:#fff;border:2px solid var(--line);border-radius:14px;padding:.8rem 1rem}
+/* .withref{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.2rem;align-items:start} */
+.withref{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.2rem;align-items:start; width: 100%;min-width: 0}
+.refpanel{position:sticky;top:.6rem;max-height:85vh;overflow:auto;background:#fff;border:2px solid var(--line);border-radius:14px;padding:.8rem 1rem; min-width: 0; max-width: 100%}
 .refpanel .card{box-shadow:none;border:0;padding:.2rem 0}
-@media (max-width:48rem){.withref{grid-template-columns:1fr}.refpanel{position:static;max-height:none}}
+@media (max-width:48rem){.withref{grid-template-columns:1fr; gap: 1rem}.refpanel{position:static;max-height:none}}
 
 /* pictures: real image when the file exists, emoji fallback otherwise */
 .pic{display:flex;align-items:center;justify-content:center;width:8rem;height:8rem;border-radius:14px;background:#fff;border:2px solid var(--line);overflow:hidden}
@@ -366,21 +405,20 @@ form .row button[type="submit"] {height: 50.92px;padding: 0 1.25rem;white-space:
 
 /* Keep these overrides last so mobile choice sizing wins the cascade. */
 @media (max-width: 40rem) {
-  .choices {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+  .choices {grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem}
 
   .choices > button.choice {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 100%;
-    min-height: 100px;
+    min-height: 100px; /*96px?*/
     margin: 0;
     padding: .5rem;
     text-align: center;
     white-space: normal;
     overflow-wrap: anywhere;
+    font-size: 0.98rem;
   }
 
   .tiles > button.tile,
@@ -396,9 +434,7 @@ form .row button[type="submit"] {height: 50.92px;padding: 0 1.25rem;white-space:
     overflow-wrap: anywhere;
   }
 
-  .wordbox > b {
-    flex-basis: 100%;
-  }
+  .wordbox > b {flex-basis: 100%;}
 
   .blanks > button.slot {
     display: inline-flex;
@@ -409,13 +445,6 @@ form .row button[type="submit"] {height: 50.92px;padding: 0 1.25rem;white-space:
     white-space: normal;
   }
 
-  .choice.piccard {
-    min-height: 100px;
-    padding: .5rem;
-  }
-
-  .choice.piccard .pic {
-    width: 5rem;
-    height: 5rem;
-  }
+  .choice.piccard {min-height: 100px; padding: .5rem;}
+  .choice.piccard .pic {width: 4.5rem;height: 4.5rem;}
 }

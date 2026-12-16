@@ -270,13 +270,10 @@ function unitView(unit, onDone) {
     });
 
     input = el("div", {}, line, pool, warning, go);
-  }
-
-
-  else if (unit.input === "order_items") {
+  } else if (unit.input === "order_items") {
     const picked = [], out = el("p", { class: "muted" }, "Tap the sentences in order, from first to last. Tap again to change your choice.");
-  let submitted = false;
-  const buttons = unit.items.map((it) => el("button", { class: "choice", "data-v": it.label, onclick: (e) => {
+    let submitted = false;
+    const buttons = unit.items.map((it) => el("button", { class: "choice", "data-v": it.label, onclick: (e) => {
       if (submitted) return;
       const idx = picked.indexOf(it.label);
       if (idx === -1) {
@@ -290,72 +287,79 @@ function unitView(unit, onDone) {
         ? "Your order: " + picked.join(" → ")
         : "Tap the sentences in order, from first to last. Tap again to undo.";
       if (picked.length === unit.items.length) {
-        submitted = true;
-        buttons.forEach((b) => (b.disabled = true));
-        send(picked.join(","), null);
-      }
-    } }, `${it.label}. ${it.text}`));
-    input = el("div", {}, el("div", { class: "choices" }, buttons), out);
-  }
-  else if (unit.input === "fill_blanks" && unit.word_box?.length) {
-    const parts = unit.prompt.split("____");
-    const slots = [];
-    const line = el("p", { class: "prompt blanks" });
-    const go = el("button", { type: "button", disabled: true }, "Check");
+          submitted = true;
+          buttons.forEach((b) => (b.disabled = true));
+          send(picked.join(","), null);
+        }
+      } }, `${it.label}. ${it.text}`));
+      input = el("div", {}, el("div", { class: "choices" }, buttons), out);
+    } else if (unit.input === "fill_blanks" && unit.word_box?.length) {
+    const grade = String(task?.grade_level || unit?.grade_level || "");
+    const hintOnly = Boolean(unit.allow_typing) || /\b(p4|primary\s*4)\b/i.test(grade);
 
-    const chips = (unit.word_box || []).map((w) => {
-      const chip = el("button", { class: "wordchip", type: "button" }, w);
-      chip.addEventListener("click", () => {
-        if (locked || chip.disabled) return;
-        const free = slots.find((s) => !s.chip);
-        if (!free) return;
-        free.chip = chip;
-        free.btn.textContent = w;
-        chip.disabled = true;
-        go.disabled = slots.some((s) => !s.chip);
-      });
-      return chip;
-    });
+    if (hintOnly) {
+      const hints = unit.word_box.map((w) =>
+        el("span", { class: "wordchip", style: "cursor:default;pointer-events:none;user-select:none" }, w)
+      );
+      input = el("div", {},
+        el("div", { class: "wordbox" }, el("b", {}, "Word box: "), ...hints),
+        renderTypedAnswers(unit)
+      );
+    } else {
+      const parts = unit.prompt.split("____");
+      const slots = [];
+      const line = el("p", { class: "prompt blanks" });
+      const go = el("button", { type: "button", disabled: true }, "Check");
 
-    parts.forEach((part, i) => {
-      line.append(document.createTextNode(part));
-      if (i < parts.length - 1) {
-        const slot = { chip: null, btn: el("button", { class: "slot", type: "button" }, "____") };
-        slot.btn.addEventListener("click", () => {
-          if (!slot.chip || locked) return;
-          slot.chip.disabled = false;
-          slot.chip = null;
-          slot.btn.textContent = "____";
-          go.disabled = true;
+      const chips = (unit.word_box || []).map((w) => {
+        const chip = el("button", { class: "wordchip", type: "button" }, w);
+        chip.addEventListener("click", () => {
+          if (locked || chip.disabled) return;
+          const free = slots.find((s) => !s.chip);
+          if (!free) return;
+          free.chip = chip;
+          free.btn.textContent = w;
+          chip.disabled = true;
+          go.disabled = slots.some((s) => !s.chip);
         });
-        slots.push(slot);
-        line.append(slot.btn);
-      }
-    });
-    go.addEventListener("click", () => {
-      if (locked || go.disabled) return;
-      go.disabled = true;
-      chips.forEach((c) => c.disabled = true);
-      send(slots.map((s) => s.chip.textContent), null);
-    });
-    input = el("div", {}, line, el("div", { class: "wordbox" }, el("b", {}, "Word box: "), ...chips), go);
-    if (unit.allow_typing) {
-      input.append(el("p", { class: "muted small" }, "Or type your answer(s):"), renderTypedAnswers(unit));
+        return chip;
+      });
+
+      parts.forEach((part, i) => {
+        line.append(document.createTextNode(part));
+        if (i < parts.length - 1) {
+          const slot = { chip: null, btn: el("button", { class: "slot", type: "button" }, "____") };
+          slot.btn.addEventListener("click", () => {
+            if (!slot.chip || locked) return;
+            slot.chip.disabled = false;
+            slot.chip = null;
+            slot.btn.textContent = "____";
+            go.disabled = true;
+          });
+          slots.push(slot);
+          line.append(slot.btn);
+        }
+      });
+      go.addEventListener("click", () => {
+        if (locked || go.disabled) return;
+        go.disabled = true;
+        chips.forEach((c) => c.disabled = true);
+        send(slots.map((s) => s.chip.textContent), null);
+      });
+      input = el("div", {}, line, el("div", { class: "wordbox" }, el("b", {}, "Word box: "), ...chips), go);
     }
-  }
-  else if (unit.input === "text" || unit.input === "fill_blanks") {
+  } else if (unit.input === "text" || unit.input === "fill_blanks") {
     input = renderTypedAnswers(unit);
   }
-
   return el("div", {}, input, feedback);
-}
+}  
 
 function runUnits(act) {
   const holder = el("div");
   let i = 0;
   const show = () => {
     const u = act.units[i], area = el("div");
-    const hasWordBox = u.input === "fill_blanks" && u.word_box?.length;
+    const hasWordBox = u.input === "fill_blanks" && u.word_box?.length && task.grade_level !== "P4";
     const view = unitView(u, () => set(area, el("button", { onclick: () => { i += 1; if (i < act.units.length) show(); else advance(); } }, i === act.units.length - 1 ? "Continue" : "Next")));
     set(holder, el("p", { class: "progress" }, `Question ${i + 1} of ${act.units.length}`),
       el("div", { class: "card" }, pictureFrame(u.picture),
