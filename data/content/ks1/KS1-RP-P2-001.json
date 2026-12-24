@@ -1,0 +1,413 @@
+{
+  "item_id": "KS1-RP-P2-001",
+  "item_type": "role_play_scenario",
+  "key_stage": "KS1",
+  "grade_level": "P2",
+  "title": "At the School Tuck Shop",
+  "learning_targets": {
+    "strand": "Interpersonal Strand",
+    "target_wording_from_guide": "to get things done",
+    "objectives_paraphrased": [
+      "Ask politely for a snack with 'Can I have ..., please?'",
+      "Respond to a price and say thank you using short, polite phrases",
+      "Read prices in dollars (numbers 1 to 10)"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils use polite English to buy a snack at the school tuck shop, so they can get what they need and be kind to others (getting things done and keeping good relationships).",
+    "context": "It is recess. You want to buy a snack at the school tuck shop. Mrs Chan, the tuck shop helper, serves you. In the role play you choose to be Amy or Ken, and the companion plays the other roles.",
+    "mode_of_thinking_and_doing": "Thinking: read the menu, choose the right polite words for each turn. Doing: act out the role play by tapping what to say.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Look at the picture menu and the key phrases. Say the snack words and prices aloud.",
+        "knowledge_and_skills_used": "Vocabulary; numbers 1 to 10; pronunciation"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Check two prices on the menu. The menu stays on the screen.",
+        "knowledge_and_skills_used": "Reading numbers; finding information on a menu"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Choose to be Amy or Ken and act out the tuck shop role play. On your turns, tap the right polite words. The menu and key phrases stay on the screen.",
+        "knowledge_and_skills_used": "Role-taking; polite language; listening to the other roles"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Look at your finished conversation, read your lines aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A completed tuck shop conversation in which you ask politely, thank Mrs Chan and say goodbye."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Polite requests: Can I have ..., please?",
+      "Statements about price: It is ... dollars.",
+      "Short polite responses: Thank you. / You're welcome."
+    ],
+    "vocabulary": [
+      "apple",
+      "banana",
+      "milk",
+      "bread",
+      "dollars"
+    ],
+    "note": "Language is met in context first (dialogue, story, picture words), then practised and used."
+  },
+  "activities": [
+    {
+      "activity_id": "D1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Menu and key words",
+      "instruction": "Look at the menu. Read the words and prices.",
+      "display": {
+        "type": "menu_and_language",
+        "menu": [
+          {
+            "item": "apple",
+            "article": "an",
+            "price_dollars": 5,
+            "emoji": "🍎"
+          },
+          {
+            "item": "banana",
+            "article": "a",
+            "price_dollars": 4,
+            "emoji": "🍌"
+          },
+          {
+            "item": "milk",
+            "article": "",
+            "price_dollars": 6,
+            "emoji": "🥛"
+          },
+          {
+            "item": "bread",
+            "article": "",
+            "price_dollars": 8,
+            "emoji": "🍞"
+          }
+        ],
+        "key_language_points": [
+          {
+            "pattern": "Can I have ..., please?",
+            "meaning": "a polite way to ask for something",
+            "example": "Can I have a banana, please?"
+          },
+          {
+            "pattern": "Here you are.",
+            "meaning": "said when giving something to someone",
+            "example": "Here you are."
+          },
+          {
+            "pattern": "It is ... dollars.",
+            "meaning": "tells the price",
+            "example": "It is five dollars."
+          },
+          {
+            "pattern": "Thank you. / You're welcome.",
+            "meaning": "a polite thanks and reply",
+            "example": "Thank you! / You're welcome."
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "D2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Check the prices",
+      "instruction": "Look at the menu. Then choose the right price.",
+      "reference": "D1",
+      "units": [
+        {
+          "unit_id": "O1",
+          "input": "choice",
+          "prompt": "How much is an apple?",
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "5",
+          "explanation": "An apple is five dollars.",
+          "option_feedback": {
+            "4": "Four dollars is a banana.",
+            "6": "Six dollars is milk."
+          },
+          "example": "Bread is eight dollars."
+        },
+        {
+          "unit_id": "O2",
+          "input": "choice",
+          "prompt": "How much is milk?",
+          "options": [
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": "6",
+          "explanation": "Milk is six dollars.",
+          "option_feedback": {
+            "5": "Five dollars is an apple.",
+            "8": "Eight dollars is bread."
+          },
+          "example": "A banana is four dollars."
+        }
+      ]
+    },
+    {
+      "activity_id": "D3",
+      "stage": "task",
+      "kind": "role_play",
+      "title": "Role play: At the school tuck shop",
+      "instruction": "Choose Amy or Ken. The companion plays the other roles. On your turns, tap the right words.",
+      "reference": "D1",
+      "roles": [
+        {
+          "role_id": "H",
+          "name": "Mrs Chan",
+          "description": "tuck shop helper",
+          "learner_role": false
+        },
+        {
+          "role_id": "A",
+          "name": "Amy",
+          "description": "student who buys first",
+          "learner_role": true
+        },
+        {
+          "role_id": "B",
+          "name": "Ken",
+          "description": "student who buys second",
+          "learner_role": true
+        }
+      ],
+      "script": [
+        {
+          "turn": 1,
+          "role": "H",
+          "line": "Hello! What would you like?",
+          "function": "offering help"
+        },
+        {
+          "turn": 2,
+          "role": "A",
+          "line": "Hello! Can I have an apple, please?",
+          "function": "making a polite request",
+          "unit_id": "T2"
+        },
+        {
+          "turn": 3,
+          "role": "H",
+          "line": "Yes. Here you are. It is five dollars.",
+          "function": "giving and stating the price"
+        },
+        {
+          "turn": 4,
+          "role": "A",
+          "line": "Here you are. Thank you!",
+          "function": "paying and thanking",
+          "unit_id": "T4"
+        },
+        {
+          "turn": 5,
+          "role": "H",
+          "line": "You're welcome. (to Ken) What would you like?",
+          "function": "responding politely and serving the next person"
+        },
+        {
+          "turn": 6,
+          "role": "B",
+          "line": "Can I have milk, please?",
+          "function": "making a polite request",
+          "unit_id": "T6"
+        },
+        {
+          "turn": 7,
+          "role": "H",
+          "line": "Yes. Here you are. It is six dollars.",
+          "function": "giving and stating the price"
+        },
+        {
+          "turn": 8,
+          "role": "B",
+          "line": "Here you are. Thank you!",
+          "function": "paying and thanking",
+          "unit_id": "T8"
+        },
+        {
+          "turn": 9,
+          "role": "H",
+          "line": "You're welcome. Have a nice day!",
+          "function": "closing politely"
+        },
+        {
+          "turn": 10,
+          "role": "A and B",
+          "line": "Thank you! Bye!",
+          "function": "saying goodbye",
+          "unit_id": "T10"
+        }
+      ],
+      "units": [
+        {
+          "unit_id": "T2",
+          "input": "choice",
+          "prompt": "What do you say?",
+          "options": [
+            "An apple, please.",
+            "I want apple.",
+            "Can I have an apple, please?"
+          ],
+          "answer": "Can I have an apple, please?",
+          "explanation": "Use the full polite question.",
+          "option_feedback": {
+            "An apple, please.": "That is too short. Use a full question.",
+            "I want apple.": "That is not polite."
+          },
+          "example": "Can I have a banana, please?"
+        },
+        {
+          "unit_id": "T4",
+          "input": "choice",
+          "prompt": "What do you say?",
+          "options": [
+            "Give me the apple.",
+            "Here you are. Thank you!",
+            "Thank you!"
+          ],
+          "answer": "Here you are. Thank you!",
+          "explanation": "Give the money, then say thank you.",
+          "option_feedback": {
+            "Thank you!": "You also need to give the money.",
+            "Give me the apple.": "That is not polite."
+          },
+          "example": "Here you are. Thank you, Mrs Chan!"
+        },
+        {
+          "unit_id": "T6",
+          "input": "choice",
+          "prompt": "What do you say?",
+          "options": [
+            "Can I have milk, please?",
+            "Milk, please.",
+            "I want milk."
+          ],
+          "answer": "Can I have milk, please?",
+          "explanation": "Use the full polite question.",
+          "option_feedback": {
+            "Milk, please.": "That is too short. Use a full question.",
+            "I want milk.": "That is not polite."
+          },
+          "example": "Can I have bread, please?"
+        },
+        {
+          "unit_id": "T8",
+          "input": "choice",
+          "prompt": "What do you say?",
+          "options": [
+            "Thank you!",
+            "It is six dollars.",
+            "Here you are. Thank you!"
+          ],
+          "answer": "Here you are. Thank you!",
+          "explanation": "Give the money, then say thank you.",
+          "option_feedback": {
+            "Thank you!": "You also need to give the money.",
+            "It is six dollars.": "That is what Mrs Chan says."
+          },
+          "example": "Here you are. Thank you, Mrs Chan!"
+        },
+        {
+          "unit_id": "T10",
+          "input": "choice",
+          "prompt": "What do you say?",
+          "options": [
+            "What would you like?",
+            "Thank you! Bye!",
+            "Hello!"
+          ],
+          "answer": "Thank you! Bye!",
+          "explanation": "We say thank you and goodbye at the end.",
+          "option_feedback": {
+            "Hello!": "'Hello!' is for the start.",
+            "What would you like?": "Mrs Chan asks that question."
+          },
+          "example": "Thank you! Goodbye!"
+        }
+      ]
+    },
+    {
+      "activity_id": "D4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can ask for a snack politely.",
+        "I can read the prices on a menu.",
+        "I can say thank you and goodbye."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "My Tuck Shop Conversation",
+    "lines": [
+      "Mrs Chan: Hello! What would you like?",
+      "Amy: Hello! Can I have an apple, please?",
+      "Mrs Chan: Yes. Here you are. It is five dollars.",
+      "Amy: Here you are. Thank you!",
+      "Mrs Chan: You're welcome. (to Ken) What would you like?",
+      "Ken: Can I have milk, please?",
+      "Mrs Chan: Yes. Here you are. It is six dollars.",
+      "Ken: Here you are. Thank you!",
+      "Mrs Chan: You're welcome. Have a nice day!",
+      "Amy and Ken: Thank you! Bye!"
+    ]
+  },
+  "content_version": "1.3",
+  "review_status": "draft_for_teacher_review",
+  "module": "Me, My Family and Friends",
+  "unit": "Making Friends",
+  "feedback": {
+    "self_check_smileys": [
+      "I can ask for a snack politely.",
+      "I can read the prices on a menu.",
+      "I can say thank you and goodbye."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "Uses play money in the story only; no real money or personal details. Roles can be chosen by any pupil."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: role plays, games and songs to motivate students"
+    },
+    {
+      "source": "ELE KLACG 2017, Example 15 (formulaic expressions for role play)",
+      "used_for": "practising short polite expressions through role play (adapted for P2)"
+    }
+  ],
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen or tapped (P1-P3).",
+    "Reference material stays visible beside the questions that need it.",
+    "Feedback is composed by grade (P1 very short; P2 short + one example; P3 clear + example)."
+  ]
+}

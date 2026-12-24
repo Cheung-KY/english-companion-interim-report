@@ -1,0 +1,323 @@
+{
+  "item_id": "KS1-RC-P2-001",
+  "item_type": "reading_comprehension_task",
+  "key_stage": "KS1",
+  "grade_level": "P2",
+  "module": "Me, My Family and Friends",
+  "unit": "Family Fun",
+  "title": "A Sunday in the Park",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to provide or find out, interpret and use information",
+    "objectives_paraphrased": [
+      "Find facts in a short story",
+      "Put events in order and work out reasons"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils read to learn about Ken's Sunday.",
+    "context": "Many families visit parks on Sundays.",
+    "mode_of_thinking_and_doing": "Thinking: find facts and reasons. Doing: order events.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Look at the pictures and read the story.",
+        "knowledge_and_skills_used": "Reading short sentences; picture clues"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Answer questions about the story.",
+        "knowledge_and_skills_used": "Reading short sentences; picture clues"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Put the day in order.",
+        "knowledge_and_skills_used": "Reading short sentences; picture clues"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Tick what you can do.",
+        "knowledge_and_skills_used": "Self-assessment"
+      }
+    ],
+    "product": "A diary of Ken's Sunday."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Simple present tense",
+      "Time words: at noon, then"
+    ],
+    "vocabulary": [
+      "sunny",
+      "kite",
+      "sandwich",
+      "rain",
+      "family"
+    ],
+    "note": "Language is met in context first, then practised and used."
+  },
+  "feedback": {
+    "self_check_smileys": [
+      "I can find facts.",
+      "I can order events."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "A calm family story. Families can look different."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: meaningful and motivating tasks"
+    }
+  ],
+  "review_status": "draft_for_teacher_review",
+  "content_version": "1.0",
+  "activities": [
+    {
+      "activity_id": "C1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the story",
+      "instruction": "Look at the pictures. Then read the story.",
+      "display": {
+        "type": "passage",
+        "title": "A Sunday in the Park",
+        "text": "Today is Sunday. Ken goes to the park with his family. It is sunny and warm. Ken flies a kite with his dad. His sister May reads a book under a big tree. At noon, they eat sandwiches. Then it starts to rain. They put their things in a bag and go home.",
+        "vocabulary_support": [
+          {
+            "word": "kite",
+            "meaning": "a toy that flies in the wind"
+          },
+          {
+            "word": "noon",
+            "meaning": "twelve o'clock in the day"
+          }
+        ],
+        "pictures": [
+          {
+            "emoji": "👨‍👩‍👧‍👦🌳",
+            "alt": "Ken's family in the park"
+          },
+          {
+            "emoji": "🪁☀️",
+            "alt": "A kite in the sunny sky"
+          },
+          {
+            "emoji": "🌧️🎒",
+            "alt": "Rain and a bag"
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "C2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Answer the questions",
+      "instruction": "Look at the story. Then answer.",
+      "reference": "C1",
+      "units": [
+        {
+          "unit_id": "Q1",
+          "input": "choice",
+          "prompt": "Who flies the kite with Ken?",
+          "options": [
+            "his mum",
+            "his dad",
+            "his sister"
+          ],
+          "answer": "his dad",
+          "explanation": "Ken flies a kite with his dad.",
+          "option_feedback": {
+            "his mum": "The story does not say his mum does.",
+            "his sister": "His sister reads a book."
+          },
+          "example": "May plays with her mum.",
+          "feedback": {
+            "correct": "Correct! The answer is **his dad**\nKen flies a kite with his dad.\nExample: May plays with her mum.",
+            "wrong": {
+              "his mum": "Not correct. The answer is **his dad**\nThe story does not say his mum does.\nKen flies a kite with his dad.\nExample: May plays with her mum.",
+              "his sister": "Not correct. The answer is **his dad**\nHis sister reads a book.\nKen flies a kite with his dad.\nExample: May plays with her mum."
+            }
+          }
+        },
+        {
+          "unit_id": "Q2",
+          "input": "choice",
+          "prompt": "Where does May read?",
+          "options": [
+            "under a big tree",
+            "in the house",
+            "on a bus"
+          ],
+          "answer": "under a big tree",
+          "explanation": "May reads under a big tree.",
+          "option_feedback": {
+            "in the house": "The family is in the park.",
+            "on a bus": "There is no bus in the story."
+          },
+          "example": "The cat sleeps under a chair.",
+          "feedback": {
+            "correct": "Correct! The answer is **under a big tree**\nMay reads under a big tree.\nExample: The cat sleeps under a chair.",
+            "wrong": {
+              "in the house": "Not correct. The answer is **under a big tree**\nThe family is in the park.\nMay reads under a big tree.\nExample: The cat sleeps under a chair.",
+              "on a bus": "Not correct. The answer is **under a big tree**\nThere is no bus in the story.\nMay reads under a big tree.\nExample: The cat sleeps under a chair."
+            }
+          }
+        },
+        {
+          "unit_id": "Q3",
+          "input": "choice",
+          "prompt": "What do they eat at noon?",
+          "options": [
+            "noodles",
+            "cakes",
+            "sandwiches"
+          ],
+          "answer": "sandwiches",
+          "explanation": "At noon, they eat sandwiches.",
+          "option_feedback": {
+            "noodles": "The story does not say noodles.",
+            "cakes": "The story does not say cakes."
+          },
+          "example": "At night, we eat rice.",
+          "feedback": {
+            "correct": "Correct! The answer is **sandwiches**\nAt noon, they eat sandwiches.\nExample: At night, we eat rice.",
+            "wrong": {
+              "noodles": "Not correct. The answer is **sandwiches**\nThe story does not say noodles.\nAt noon, they eat sandwiches.\nExample: At night, we eat rice.",
+              "cakes": "Not correct. The answer is **sandwiches**\nThe story does not say cakes.\nAt noon, they eat sandwiches.\nExample: At night, we eat rice."
+            }
+          }
+        },
+        {
+          "unit_id": "Q4",
+          "input": "choice",
+          "prompt": "Why do they go home?",
+          "options": [
+            "It is bed time.",
+            "It starts to rain.",
+            "The kite is lost."
+          ],
+          "answer": "It starts to rain.",
+          "explanation": "Rain starts, so they leave.",
+          "option_feedback": {
+            "It is bed time.": "It is still the daytime.",
+            "The kite is lost.": "The story does not say this."
+          },
+          "example": "I open my umbrella because it rains.",
+          "feedback": {
+            "correct": "Correct! The answer is **It starts to rain.**\nRain starts, so they leave.\nExample: I open my umbrella because it rains.",
+            "wrong": {
+              "It is bed time.": "Not correct. The answer is **It starts to rain.**\nIt is still the daytime.\nRain starts, so they leave.\nExample: I open my umbrella because it rains.",
+              "The kite is lost.": "Not correct. The answer is **It starts to rain.**\nThe story does not say this.\nRain starts, so they leave.\nExample: I open my umbrella because it rains."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "C3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Ken's diary",
+      "instruction": "Put the words in order.",
+      "reference": "C1",
+      "units": [
+        {
+          "unit_id": "M1",
+          "input": "order",
+          "prompt": "What happens first?",
+          "tiles": [
+            "a",
+            "Ken",
+            "kite.",
+            "flies"
+          ],
+          "answer": "Ken flies a kite.",
+          "explanation": "This happens in the morning.",
+          "example": "May reads a book.",
+          "feedback": {
+            "correct": "Correct! The answer is **Ken flies a kite.**\nThis happens in the morning.\nExample: May reads a book.",
+            "wrong": {
+              "_any": "Not correct. The answer is **Ken flies a kite.**\nThis happens in the morning.\nExample: May reads a book."
+            }
+          }
+        },
+        {
+          "unit_id": "M2",
+          "input": "order",
+          "prompt": "What happens next?",
+          "tiles": [
+            "eat",
+            "They",
+            "sandwiches."
+          ],
+          "answer": "They eat sandwiches.",
+          "explanation": "This happens at noon.",
+          "example": "We eat apples.",
+          "feedback": {
+            "correct": "Correct! The answer is **They eat sandwiches.**\nThis happens at noon.\nExample: We eat apples.",
+            "wrong": {
+              "_any": "Not correct. The answer is **They eat sandwiches.**\nThis happens at noon.\nExample: We eat apples."
+            }
+          }
+        },
+        {
+          "unit_id": "M3",
+          "input": "order",
+          "prompt": "What happens last?",
+          "tiles": [
+            "go",
+            "They",
+            "home."
+          ],
+          "answer": "They go home.",
+          "explanation": "This happens after the rain starts.",
+          "example": "I go to bed.",
+          "feedback": {
+            "correct": "Correct! The answer is **They go home.**\nThis happens after the rain starts.\nExample: I go to bed.",
+            "wrong": {
+              "_any": "Not correct. The answer is **They go home.**\nThis happens after the rain starts.\nExample: I go to bed."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "C4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can find facts in a story.",
+        "I can put events in order.",
+        "I can say why something happens."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "Ken's Sunday Diary",
+    "lines": [
+      "1. Ken flies a kite with his dad.",
+      "2. The family eats sandwiches at noon.",
+      "3. It rains, so they go home."
+    ]
+  },
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen or tapped (P1-P3)."
+  ]
+}

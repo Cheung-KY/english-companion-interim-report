@@ -448,3 +448,44 @@ form .row button[type="submit"] {height: 50.92px;padding: 0 1.25rem;white-space:
   .choice.piccard {min-height: 100px; padding: .5rem;}
   .choice.piccard .pic {width: 4.5rem;height: 4.5rem;}
 }
+
+/* Role-play: keep Finish button clear of the chat bubbles */
+.dialogue {
+  margin-bottom: 1rem;
+}
+
+.dialogue + div,
+.dialogue ~ button,
+.dialogue ~ .row {
+  margin-top: 1.2rem;
+  clear: both;
+}
+
+button:has(+ .dialogue),
+.dialogue ~ button {
+  display: block;
+  margin-top: 1rem;
+  margin-left: 0;
+}
+
+/* Keep import / action feedback visible without scrolling */
+.note.good,
+.note.care {
+  position: fixed;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 300;
+  max-width: 36rem;
+  width: 90%;
+  margin: 0;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  animation: saved-in-out 4s ease-out forwards;
+}
+
+@keyframes saved-in-out {
+  0%   { opacity: 0; transform: translateX(-50%) translateY(-8px); }
+  10%  { opacity: 1; transform: translateX(-50%) translateY(0); }
+  80%  { opacity: 1; transform: translateX(-50%) translateY(0); }
+  100% { opacity: 0; transform: translateX(-50%) translateY(-8px); }
+}

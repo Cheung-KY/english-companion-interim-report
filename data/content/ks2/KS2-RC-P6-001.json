@@ -267,27 +267,27 @@
         {
           "unit_id": "Q7",
           "input": "choice",
-          "prompt": "In the text, what does 'challenge' mean?",
+          "prompt": "Why was the challenge not as easy as Ella thought?",
           "options": [
-            "something difficult that you try to do",
-            "a long holiday",
-            "a kind of report",
-            "a shopping bag"
+            "Many things around her were made of plastic.",
+            "She had to write a very long report.",
+            "Her mother did not want to help her.",
+            "The supermarket did not sell any fruit."
           ],
-          "answer": "something difficult that you try to do",
-          "explanation": "Ella thought the challenge would be easy but found it difficult, so a challenge is something difficult that you try to do.",
+          "answer": "Many things around her were made of plastic.",
+          "explanation": "Ella found plastic everywhere, for example her toothbrush, cereal bag and water bottle.",
           "option_feedback": {
-            "a long holiday": "The challenge lasts one day and is a school activity, not a holiday.",
-            "a kind of report": "Ella writes a report after the challenge. The challenge itself is the activity.",
-            "a shopping bag": "Ella uses a paper bag during the challenge, but 'challenge' does not mean a bag."
+            "She had to write a very long report.": "Her report was short, and she wrote it in the evening, after the challenge.",
+            "Her mother did not want to help her.": "The text does not say this. Think about what Ella saw in the morning.",
+            "The supermarket did not sell any fruit.": "The supermarket did sell fruit. Most apples and grapes were in plastic boxes."
           },
-          "example": "Climbing the mountain was a big challenge.",
+          "example": "Look for the things Ella noticed in the morning.",
           "feedback": {
-            "correct": "Correct! The answer is **something difficult that you try to do**.\nElla thought the challenge would be easy but found it difficult, so a challenge is something difficult that you try to do.\nExample: Climbing the mountain was a big challenge.",
+            "correct": "Correct! The answer is **Many things around her were made of plastic.**\nElla found plastic everywhere, for example her toothbrush, cereal bag and water bottle.\nExample: Look for the things Ella noticed in the morning.",
             "wrong": {
-              "a long holiday": "Not correct. The answer is **something difficult that you try to do**.\nThe challenge lasts one day and is a school activity, not a holiday.\nElla thought the challenge would be easy but found it difficult, so a challenge is something difficult that you try to do.\nExample: Climbing the mountain was a big challenge.",
-              "a kind of report": "Not correct. The answer is **something difficult that you try to do**.\nElla writes a report after the challenge. The challenge itself is the activity.\nElla thought the challenge would be easy but found it difficult, so a challenge is something difficult that you try to do.\nExample: Climbing the mountain was a big challenge.",
-              "a shopping bag": "Not correct. The answer is **something difficult that you try to do**.\nElla uses a paper bag during the challenge, but 'challenge' does not mean a bag.\nElla thought the challenge would be easy but found it difficult, so a challenge is something difficult that you try to do.\nExample: Climbing the mountain was a big challenge."
+              "She had to write a very long report.": "Not correct. The answer is **Many things around her were made of plastic.**\nHer report was short, and she wrote it in the evening, after the challenge.\nElla found plastic everywhere, for example her toothbrush, cereal bag and water bottle.\nExample: Look for the things Ella noticed in the morning.",
+              "Her mother did not want to help her.": "Not correct. The answer is **Many things around her were made of plastic.**\nThe text does not say this. Think about what Ella saw in the morning.\nElla found plastic everywhere, for example her toothbrush, cereal bag and water bottle.\nExample: Look for the things Ella noticed in the morning.",
+              "The supermarket did not sell any fruit.": "Not correct. The answer is **Many things around her were made of plastic.**\nThe supermarket did sell fruit. Most apples and grapes were in plastic boxes.\nElla found plastic everywhere, for example her toothbrush, cereal bag and water bottle.\nExample: Look for the things Ella noticed in the morning."
             }
           }
         },
@@ -371,29 +371,29 @@
         {
           "unit_id": "S2",
           "input": "fill_blanks",
-          "prompt": "At the supermarket, she bought ____ apples and put them in a paper bag.",
+          "prompt": "At the supermarket, most apples and grapes were packed in plastic ____.",
           "answer": [
-            "loose"
+            "boxes"
           ],
-          "explanation": "Most fruit was packed in plastic, so Ella found 'loose apples', which were not packed in a box or bag.",
+          "explanation": "The text says: 'Most apples and grapes were packed in plastic boxes.'",
           "allow_typing": true,
           "accept": [
             [
-              "loose"
+              "boxes"
             ]
           ],
-          "hint": "It means 'not packed in a box or bag'.",
+          "hint": "Read the part about the supermarket. Use a plural noun.",
           "mistakes": {
-            "fresh": "Fresh apples are possible, but the text says 'loose apples', meaning not packed in plastic.",
-            "red": "The text does not mention the colour. It says the apples were loose."
+            "bags": "The cereal came in a plastic bag. Read the part about the apples and grapes.",
+            "box": "Use the plural here because there were many: 'boxes'."
           },
-          "example": "I bought loose tomatoes from the market.",
+          "example": "The cakes were packed in paper boxes.",
           "feedback": {
-            "correct": "Correct! The answer is **loose**.\nMost fruit was packed in plastic, so Ella found 'loose apples', which were not packed in a box or bag.\nExample: I bought loose tomatoes from the market.",
+            "correct": "Correct! The answer is **boxes**.\nThe text says: 'Most apples and grapes were packed in plastic boxes.'\nExample: The cakes were packed in paper boxes.",
             "wrong": {
-              "_any": "Not correct. The answer is **loose**.\nLook at the third paragraph.\nMost fruit was packed in plastic, so Ella found 'loose apples', which were not packed in a box or bag.\nExample: I bought loose tomatoes from the market.",
-              "fresh": "Not correct. The answer is **loose**.\nFresh apples are possible, but the text says 'loose apples', meaning not packed in plastic.\nMost fruit was packed in plastic, so Ella found 'loose apples', which were not packed in a box or bag.\nExample: I bought loose tomatoes from the market.",
-              "red": "Not correct. The answer is **loose**.\nThe text does not mention the colour. It says the apples were loose.\nMost fruit was packed in plastic, so Ella found 'loose apples', which were not packed in a box or bag.\nExample: I bought loose tomatoes from the market."
+              "_any": "Not correct. The answer is **boxes**.\nLook at the third paragraph.\nThe text says: 'Most apples and grapes were packed in plastic boxes.'\nExample: The cakes were packed in paper boxes.",
+              "bags": "Not correct. The answer is **boxes**.\nThe cereal came in a plastic bag. Read the part about the apples and grapes.\nThe text says: 'Most apples and grapes were packed in plastic boxes.'\nExample: The cakes were packed in paper boxes.",
+              "box": "Not correct. The answer is **boxes**.\nUse the plural here because there were many: 'boxes'.\nThe text says: 'Most apples and grapes were packed in plastic boxes.'\nExample: The cakes were packed in paper boxes."
             }
           }
         },
@@ -475,7 +475,7 @@
     "title": "Ella's Challenge Summary",
     "lines": [
       "Ella found plastic everywhere in the morning, even in her toothbrush and cereal bag.",
-      "At the supermarket, she bought loose apples and put them in a paper bag.",
+      "At the supermarket, most apples and grapes were packed in plastic boxes.",
       "Ella felt worried because she thought a whole year without plastic would be even more difficult.",
       "Ella said that small changes can make a big difference."
     ]

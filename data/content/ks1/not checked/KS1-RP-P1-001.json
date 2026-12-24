@@ -1,0 +1,377 @@
+{
+  "item_id": "KS1-RP-P1-001",
+  "item_type": "role_play_scenario",
+  "key_stage": "KS1",
+  "grade_level": "P1",
+  "module": "Me, My Family and Friends",
+  "unit": "Making Friends",
+  "title": "Hello, New Friend!",
+  "learning_targets": {
+    "strand": "Interpersonal Strand",
+    "target_wording_from_guide": "to get things done",
+    "objectives_paraphrased": [
+      "Greet people and say your name",
+      "Say how you are politely"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils greet a new friend in English.",
+    "context": "It is the first school day.",
+    "mode_of_thinking_and_doing": "Thinking: choose polite words. Doing: act out a meeting.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the greetings aloud.",
+        "knowledge_and_skills_used": "Greetings; names"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Choose the right greeting.",
+        "knowledge_and_skills_used": "Greetings; names"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Act out the meeting.",
+        "knowledge_and_skills_used": "Greetings; names"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Tick what you can do.",
+        "knowledge_and_skills_used": "Self-assessment"
+      }
+    ],
+    "product": "A short greeting role play."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "My name is ...",
+      "I am ..."
+    ],
+    "vocabulary": [
+      "hello",
+      "morning",
+      "name",
+      "fine"
+    ],
+    "note": "Language is met in context first, then practised and used."
+  },
+  "feedback": {
+    "self_check_smileys": [
+      "I can say my name.",
+      "I can greet a friend."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "Uses story names only. No real names are asked."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: meaningful and motivating tasks"
+    }
+  ],
+  "review_status": "draft_for_teacher_review",
+  "content_version": "1.0",
+  "activities": [
+    {
+      "activity_id": "D1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Say hello",
+      "instruction": "Read the words aloud.",
+      "display": {
+        "type": "dialogue",
+        "turns": [
+          {
+            "turn": 1,
+            "speaker": "Sam",
+            "line": "Hello, my name is Sam."
+          },
+          {
+            "turn": 2,
+            "speaker": "May",
+            "line": "Good morning! I am May."
+          },
+          {
+            "turn": 3,
+            "speaker": "Sam",
+            "line": "Nice to meet you, May."
+          },
+          {
+            "turn": 4,
+            "speaker": "May",
+            "line": "Nice to meet you too."
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "D2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Choose the words",
+      "instruction": "Choose the best answer.",
+      "reference": "D1",
+      "units": [
+        {
+          "unit_id": "O1",
+          "input": "choice",
+          "prompt": "It is morning. You say:",
+          "options": [
+            "Good night!",
+            "Good morning!"
+          ],
+          "answer": "Good morning!",
+          "explanation": "Use it before lunch time.",
+          "option_feedback": {
+            "Good night!": "'Good night' is for bedtime."
+          },
+          "example": "Good morning, Miss Lee!",
+          "feedback": {
+            "correct": "Correct! **Good morning!**\nUse it before lunch time.\nGood morning, Miss Lee!",
+            "wrong": {
+              "Good night!": "Not correct. **Good morning!**\n'Good night' is for bedtime.\nUse it before lunch time.\nGood morning, Miss Lee!"
+            }
+          }
+        },
+        {
+          "unit_id": "O2",
+          "input": "choice",
+          "prompt": "You want to say your name.",
+          "options": [
+            "My name is May.",
+            "Your name is May."
+          ],
+          "answer": "My name is May.",
+          "explanation": "Use 'My' for your name.",
+          "option_feedback": {
+            "Your name is May.": "'Your' means the other person."
+          },
+          "example": "My name is Sam.",
+          "feedback": {
+            "correct": "Correct! **My name is May.**\nUse 'My' for your name.\nMy name is Sam.",
+            "wrong": {
+              "Your name is May.": "Not correct. **My name is May.**\n'Your' means the other person.\nUse 'My' for your name.\nMy name is Sam."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "D3",
+      "stage": "task",
+      "kind": "role_play",
+      "title": "Role play: A new friend",
+      "instruction": "Choose Amy or Ben.",
+      "reference": "D1",
+      "roles": [
+        {
+          "role_id": "T",
+          "name": "Miss Lee",
+          "description": "your class teacher",
+          "learner_role": false
+        },
+        {
+          "role_id": "A",
+          "name": "Amy",
+          "description": "a new girl",
+          "learner_role": true
+        },
+        {
+          "role_id": "B",
+          "name": "Ben",
+          "description": "a new boy",
+          "learner_role": true
+        }
+      ],
+      "units": [
+        {
+          "unit_id": "T1",
+          "input": "choice",
+          "prompt": "Tell Miss Lee your name.",
+          "options": [
+            "Your name is Amy.",
+            "My name is Amy.",
+            "I name is Amy."
+          ],
+          "answer": "My name is Amy.",
+          "explanation": "Use 'My' for your name.",
+          "option_feedback": {
+            "Your name is Amy.": "'Your' means the other person.",
+            "I name is Amy.": "We say 'My name is'."
+          },
+          "example": "My name is Sam.",
+          "feedback": {
+            "correct": "Correct! **My name is Amy.**\nUse 'My' for your name.\nMy name is Sam.",
+            "wrong": {
+              "Your name is Amy.": "Not correct. **My name is Amy.**\n'Your' means the other person.\nUse 'My' for your name.\nMy name is Sam.",
+              "I name is Amy.": "Not correct. **My name is Amy.**\nWe say 'My name is'.\nUse 'My' for your name.\nMy name is Sam."
+            }
+          }
+        },
+        {
+          "unit_id": "T2",
+          "input": "choice",
+          "prompt": "Greet Miss Lee this morning.",
+          "options": [
+            "Good night! I am Ben.",
+            "Goodbye! I am Ben.",
+            "Good morning! I am Ben."
+          ],
+          "answer": "Good morning! I am Ben.",
+          "explanation": "Say 'Good morning' before lunch.",
+          "option_feedback": {
+            "Good night! I am Ben.": "'Good night' is for bedtime.",
+            "Goodbye! I am Ben.": "'Goodbye' is for leaving."
+          },
+          "example": "Good morning! I am May.",
+          "feedback": {
+            "correct": "Correct! **Good morning! I am Ben.**\nSay 'Good morning' before lunch.\nGood morning! I am May.",
+            "wrong": {
+              "Good night! I am Ben.": "Not correct. **Good morning! I am Ben.**\n'Good night' is for bedtime.\nSay 'Good morning' before lunch.\nGood morning! I am May.",
+              "Goodbye! I am Ben.": "Not correct. **Good morning! I am Ben.**\n'Goodbye' is for leaving.\nSay 'Good morning' before lunch.\nGood morning! I am May."
+            }
+          }
+        },
+        {
+          "unit_id": "T3",
+          "input": "choice",
+          "prompt": "Miss Lee asks about you.",
+          "options": [
+            "I am fine, thank you.",
+            "I am Ben, thank you.",
+            "You are fine, thank you."
+          ],
+          "answer": "I am fine, thank you.",
+          "explanation": "'How are you?' asks about you.",
+          "option_feedback": {
+            "I am Ben, thank you.": "She asks how you are.",
+            "You are fine, thank you.": "Use 'I' for yourself."
+          },
+          "example": "I am happy, thank you.",
+          "feedback": {
+            "correct": "Correct! **I am fine, thank you.**\n'How are you?' asks about you.\nI am happy, thank you.",
+            "wrong": {
+              "I am Ben, thank you.": "Not correct. **I am fine, thank you.**\nShe asks how you are.\n'How are you?' asks about you.\nI am happy, thank you.",
+              "You are fine, thank you.": "Not correct. **I am fine, thank you.**\nUse 'I' for yourself.\n'How are you?' asks about you.\nI am happy, thank you."
+            }
+          }
+        },
+        {
+          "unit_id": "T4",
+          "input": "choice",
+          "prompt": "You meet Ben. Say hello.",
+          "options": [
+            "See you soon, Ben.",
+            "Nice to meet you, Ben.",
+            "Sorry to hear that, Ben."
+          ],
+          "answer": "Nice to meet you, Ben.",
+          "explanation": "Say this to new friends.",
+          "option_feedback": {
+            "See you soon, Ben.": "We say this when leaving.",
+            "Sorry to hear that, Ben.": "We say this for bad news."
+          },
+          "example": "Nice to meet you, May.",
+          "feedback": {
+            "correct": "Correct! **Nice to meet you, Ben.**\nSay this to new friends.\nNice to meet you, May.",
+            "wrong": {
+              "See you soon, Ben.": "Not correct. **Nice to meet you, Ben.**\nWe say this when leaving.\nSay this to new friends.\nNice to meet you, May.",
+              "Sorry to hear that, Ben.": "Not correct. **Nice to meet you, Ben.**\nWe say this for bad news.\nSay this to new friends.\nNice to meet you, May."
+            }
+          }
+        }
+      ],
+      "script": [
+        {
+          "turn": 1,
+          "role": "T",
+          "line": "Good morning! What is your name?",
+          "function": "greeting"
+        },
+        {
+          "turn": 2,
+          "role": "A",
+          "line": "My name is Amy.",
+          "function": "greeting",
+          "unit_id": "T1"
+        },
+        {
+          "turn": 3,
+          "role": "T",
+          "line": "Nice to meet you, Amy.",
+          "function": "greeting"
+        },
+        {
+          "turn": 4,
+          "role": "B",
+          "line": "Good morning! I am Ben.",
+          "function": "greeting",
+          "unit_id": "T2"
+        },
+        {
+          "turn": 5,
+          "role": "T",
+          "line": "Hello, Ben. How are you?",
+          "function": "greeting"
+        },
+        {
+          "turn": 6,
+          "role": "B",
+          "line": "I am fine, thank you.",
+          "function": "greeting",
+          "unit_id": "T3"
+        },
+        {
+          "turn": 7,
+          "role": "T",
+          "line": "Amy, this is Ben.",
+          "function": "greeting"
+        },
+        {
+          "turn": 8,
+          "role": "A",
+          "line": "Nice to meet you, Ben.",
+          "function": "greeting",
+          "unit_id": "T4"
+        }
+      ]
+    },
+    {
+      "activity_id": "D4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can say my name.",
+        "I can greet a friend.",
+        "I can say I am fine."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "My Hello Talk",
+    "lines": [
+      "My name is Amy.",
+      "Good morning! I am Ben.",
+      "I am fine, thank you.",
+      "Nice to meet you, Ben."
+    ]
+  },
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen or tapped (P1-P3)."
+  ]
+}

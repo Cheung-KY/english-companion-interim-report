@@ -1,0 +1,482 @@
+{
+  "item_id": "KS1-GR-P2-001",
+  "item_type": "grammar_task",
+  "key_stage": "KS1",
+  "grade_level": "P2",
+  "title": "My Snack Day Card",
+  "learning_targets": {
+    "strand": "Interpersonal Strand",
+    "target_wording_from_guide": "to exchange ideas and information",
+    "objectives_paraphrased": [
+      "Answer Yes/No questions about likes with 'Yes, I do.' and 'No, I don't.'",
+      "Say and write what you like and don't like with 'I like ...' and 'I don't like ...'",
+      "Use these sentences to give clear information about yourself"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils use 'Do you like ...?' with short answers, and 'I like / I don't like' sentences, to give the Snack Helper clear information about what they like (exchanging information).",
+    "context": "Healthy Snack Day is coming. The Snack Helper needs to know which snacks you like. You get a Snack Card that shows four snacks with a tick (you like it) or a cross (you don't like it).",
+    "mode_of_thinking_and_doing": "Thinking: notice the question and answer patterns, read the Snack Card and decide which answer fits. Doing: answer the Helper's questions, tap words into the boxes and build four sentences.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the dialogue between Amy and Ben and say each line aloud.",
+        "knowledge_and_skills_used": "Reading with picture clues; noticing the pattern of 'Do you like ...?'; vocabulary: apple, banana, milk, bread"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Practise with six short items: choose, complete and put words in order.",
+        "knowledge_and_skills_used": "Matching form to meaning; word order in questions and statements"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Read your Snack Card and answer the Snack Helper's four questions with the right short answers.",
+        "knowledge_and_skills_used": "Reading a picture card; choosing between Yes/No answers; using 'do' and 'don't'"
+      },
+      {
+        "step": 4,
+        "stage": "task",
+        "student_action": "Build four sentences for your Snack Day Card.",
+        "knowledge_and_skills_used": "Word order in 'I like ...' and 'I don't like ...'; capital letters and full stops"
+      },
+      {
+        "step": 5,
+        "stage": "after",
+        "student_action": "Look at your finished Snack Day Card, read it and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A Snack Day Card with four correct sentences about the snacks you like and don't like."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Simple present tense for likes and dislikes: I like ... / I don't like ...",
+      "Yes/No questions with 'Do': Do you like ...? Yes, I do. / No, I don't."
+    ],
+    "vocabulary": [
+      "apple",
+      "banana",
+      "milk",
+      "bread"
+    ],
+    "note": "Language is met in context first (dialogue, story, picture words), then practised and used."
+  },
+  "activities": [
+    {
+      "activity_id": "A1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the dialogue",
+      "instruction": "Read the dialogue below.",
+      "display": {
+        "type": "dialogue",
+        "turns": [
+          {
+            "turn": 1,
+            "speaker": "Amy",
+            "line": "Hello, Ben. Do you like apples?"
+          },
+          {
+            "turn": 2,
+            "speaker": "Ben",
+            "line": "Yes, I do. I like apples."
+          },
+          {
+            "turn": 3,
+            "speaker": "Amy",
+            "line": "Do you like bread?"
+          },
+          {
+            "turn": 4,
+            "speaker": "Ben",
+            "line": "No, I don't. I don't like bread."
+          },
+          {
+            "turn": 5,
+            "speaker": "Amy",
+            "line": "Do you like milk?"
+          },
+          {
+            "turn": 6,
+            "speaker": "Ben",
+            "line": "Yes, I do. I like milk!"
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "A2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Practise",
+      "instruction": "Choose or build the right answer. The dialogue stays on the screen.",
+      "reference": "A1",
+      "units": [
+        {
+          "unit_id": "P1",
+          "input": "choice",
+          "prompt": "Amy asks, 'Do you like milk?' Ben likes milk. What does Ben say?",
+          "options": [
+            "Yes, I do.",
+            "No, I don't.",
+            "I like."
+          ],
+          "answer": "Yes, I do.",
+          "explanation": "Ben likes milk, so he says Yes.",
+          "option_feedback": {
+            "No, I don't.": "Ben likes milk, so he does not say No.",
+            "I like.": "'I like.' needs a thing, like 'I like milk.'"
+          },
+          "example": "Do you like apples? Yes, I do.",
+          "picture": {
+            "emoji": "🥛😀",
+            "alt": "Amy holds a carton of milk and Ben smiles"
+          }
+        },
+        {
+          "unit_id": "P2",
+          "input": "choice",
+          "prompt": "Amy asks, 'Do you like bread?' Ben does not like bread. What does Ben say?",
+          "options": [
+            "Yes, I do.",
+            "No, I don't.",
+            "I do."
+          ],
+          "answer": "No, I don't.",
+          "explanation": "Ben does not like bread, so he says No.",
+          "option_feedback": {
+            "Yes, I do.": "Ben does not like bread, so Yes is wrong.",
+            "I do.": "A short answer starts with Yes or No."
+          },
+          "example": "Do you like milk? No, I don't.",
+          "picture": {
+            "emoji": "🍞🙅",
+            "alt": "A slice of bread with a cross; Ben shakes his head"
+          }
+        },
+        {
+          "unit_id": "P3",
+          "input": "choice",
+          "prompt": "I ____ bananas.",
+          "options": [
+            "like",
+            "don't like"
+          ],
+          "answer": "like",
+          "explanation": "The girl is smiling, so she likes bananas.",
+          "option_feedback": {
+            "don't like": "A smiling girl likes bananas, so 'don't like' is wrong."
+          },
+          "example": "I like apples.",
+          "picture": {
+            "emoji": "😊🍌",
+            "alt": "A smiling girl holds a banana"
+          }
+        },
+        {
+          "unit_id": "P4",
+          "input": "choice",
+          "prompt": "I ____ milk.",
+          "options": [
+            "like",
+            "don't like"
+          ],
+          "answer": "don't like",
+          "explanation": "The boy is frowning, so he does not like milk.",
+          "option_feedback": {
+            "like": "A frowning boy does not like milk, so 'like' is wrong."
+          },
+          "example": "I don't like bread.",
+          "picture": {
+            "emoji": "😟🥛",
+            "alt": "A boy frowns at a glass of milk"
+          }
+        },
+        {
+          "unit_id": "P5",
+          "input": "order",
+          "prompt": "Put the words in order.",
+          "tiles": [
+            "you",
+            "Do",
+            "like",
+            "apples?"
+          ],
+          "answer": "Do you like apples?",
+          "explanation": "A question starts with 'Do' and ends with '?'.",
+          "example": "Do you like milk?"
+        },
+        {
+          "unit_id": "P6",
+          "input": "order",
+          "prompt": "Put the words in order.",
+          "tiles": [
+            "like",
+            "I",
+            "bananas.",
+            "don't"
+          ],
+          "answer": "I don't like bananas.",
+          "explanation": "We say 'I don't like' for things we do not like.",
+          "example": "I don't like bread."
+        }
+      ]
+    },
+    {
+      "activity_id": "A3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Answer the Snack Helper",
+      "instruction": "The Snack Helper asks you four questions. Look at your Snack Card to find the right answer.",
+      "card": {
+        "title": "Your Snack Card",
+        "note": "A picture card with four snacks. A tick means you like it. A cross means you don't like it.",
+        "rows": [
+          {
+            "label": "🍎 apples",
+            "value": "✓ I like it"
+          },
+          {
+            "label": "🍌 bananas",
+            "value": "✗ I don't like it"
+          },
+          {
+            "label": "🥛 milk",
+            "value": "✓ I like it"
+          },
+          {
+            "label": "🍞 bread",
+            "value": "✗ I don't like it"
+          }
+        ]
+      },
+      "units": [
+        {
+          "unit_id": "H1",
+          "input": "choice",
+          "prompt": "The Snack Helper asks: 'Do you like apples?'",
+          "options": [
+            "Yes, I do.",
+            "No, I don't.",
+            "Yes, I don't."
+          ],
+          "answer": "Yes, I do.",
+          "explanation": "Your card has a tick for apples.",
+          "option_feedback": {
+            "No, I don't.": "Your card has a tick, so you like apples.",
+            "Yes, I don't.": "'Yes' goes with 'I do', not 'I don't'."
+          },
+          "example": "Do you like milk? Yes, I do."
+        },
+        {
+          "unit_id": "H2",
+          "input": "choice",
+          "prompt": "The Snack Helper asks: 'Do you like bananas?'",
+          "options": [
+            "Yes, I do.",
+            "No, I don't.",
+            "No, I do."
+          ],
+          "answer": "No, I don't.",
+          "explanation": "Your card has a cross for bananas.",
+          "option_feedback": {
+            "Yes, I do.": "Your card has a cross, so you do not like bananas.",
+            "No, I do.": "'No' goes with 'I don't', not 'I do'."
+          },
+          "example": "Do you like bread? No, I don't."
+        },
+        {
+          "unit_id": "H3",
+          "input": "fill_blanks",
+          "prompt": "The Snack Helper asks: 'Do you like milk?' Your answer: ____, I ____.",
+          "answer": [
+            "Yes",
+            "do"
+          ],
+          "word_box": [
+            "Yes",
+            "No",
+            "do",
+            "don't"
+          ],
+          "blank_feedback": {
+            "No": "Your card has a tick, so we start with Yes.",
+            "don't": "A tick means 'I do'."
+          },
+          "explanation": "Your card has a tick for milk.",
+          "example": "Do you like apples? Yes, I do."
+        },
+        {
+          "unit_id": "H4",
+          "input": "fill_blanks",
+          "prompt": "The Snack Helper asks: 'Do you like bread?' Your answer: ____, I ____.",
+          "answer": [
+            "No",
+            "don't"
+          ],
+          "word_box": [
+            "Yes",
+            "No",
+            "do",
+            "don't"
+          ],
+          "blank_feedback": {
+            "Yes": "A cross means No.",
+            "do": "A cross means 'I don't'."
+          },
+          "explanation": "Your card has a cross for bread.",
+          "example": "Do you like bananas? No, I don't."
+        }
+      ]
+    },
+    {
+      "activity_id": "A4",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Write your Snack Day Card",
+      "instruction": "Build one sentence for each snack on your card.",
+      "card": {
+        "title": "Your Snack Card",
+        "rows": [
+          {
+            "label": "🍎 apples",
+            "value": "✓ I like it"
+          },
+          {
+            "label": "🍌 bananas",
+            "value": "✗ I don't like it"
+          },
+          {
+            "label": "🥛 milk",
+            "value": "✓ I like it"
+          },
+          {
+            "label": "🍞 bread",
+            "value": "✗ I don't like it"
+          }
+        ]
+      },
+      "units": [
+        {
+          "unit_id": "B1",
+          "input": "order",
+          "prompt": "Build a sentence about apples.",
+          "tiles": [
+            "like",
+            "I",
+            "apples."
+          ],
+          "answer": "I like apples.",
+          "explanation": "Your card has a tick for apples, so we write 'I like apples.'",
+          "example": "I like milk."
+        },
+        {
+          "unit_id": "B2",
+          "input": "order",
+          "prompt": "Build a sentence about bananas.",
+          "tiles": [
+            "don't",
+            "I",
+            "like",
+            "bananas."
+          ],
+          "answer": "I don't like bananas.",
+          "explanation": "Your card has a cross for bananas, so we write 'I don't like bananas.'",
+          "example": "I don't like bread."
+        },
+        {
+          "unit_id": "B3",
+          "input": "order",
+          "prompt": "Build a sentence about milk.",
+          "tiles": [
+            "I",
+            "milk.",
+            "like"
+          ],
+          "answer": "I like milk.",
+          "explanation": "Your card has a tick for milk, so we write 'I like milk.'",
+          "example": "I like apples."
+        },
+        {
+          "unit_id": "B4",
+          "input": "order",
+          "prompt": "Build a sentence about bread.",
+          "tiles": [
+            "bread.",
+            "like",
+            "I",
+            "don't"
+          ],
+          "answer": "I don't like bread.",
+          "explanation": "Your card has a cross for bread, so we write 'I don't like bread.'",
+          "example": "I don't like bananas."
+        }
+      ]
+    },
+    {
+      "activity_id": "A5",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can say 'Yes, I do.' and 'No, I don't.'",
+        "I can say what I like and don't like.",
+        "I can write four sentences about snacks."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "My Snack Day Card",
+    "lines": [
+      "I like apples.",
+      "I don't like bananas.",
+      "I like milk.",
+      "I don't like bread."
+    ]
+  },
+  "content_version": "1.3",
+  "review_status": "draft_for_teacher_review",
+  "module": "Me, My Family and Friends",
+  "unit": "My Favourite Things",
+  "feedback": {
+    "self_check_smileys": [
+      "I can say 'Yes, I do.' and 'No, I don't.'",
+      "I can say what I like and don't like.",
+      "I can write four sentences about snacks."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "Familiar everyday foods. The Snack Card is fixed, so no pupil has to share a personal preference. No real snacks are needed."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: grammar in context, games, songs and role plays; avoid mechanical drills"
+    },
+    {
+      "source": "ELCG 2025, Section 2.3.2, Figure 6",
+      "used_for": "module 'Me, My Family and Friends' and unit 'My Favourite Things'"
+    },
+    {
+      "source": "ELE KLACG 2017, Example 3 (P1-3)",
+      "used_for": "likes and dislikes with 'Do you like ...?' and short answers"
+    }
+  ],
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen or tapped (P1-P3).",
+    "Reference material stays visible beside the questions that need it.",
+    "Feedback is composed by grade (P1 very short; P2 short + one example; P3 clear + example)."
+  ]
+}

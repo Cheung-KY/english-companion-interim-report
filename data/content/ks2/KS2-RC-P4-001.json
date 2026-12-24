@@ -212,27 +212,27 @@
         {
           "unit_id": "Q5",
           "input": "choice",
-          "prompt": "In the story, what does 'honest' mean?",
+          "prompt": "Mr Chan said Mei was very honest. What did Mei do to show this?",
           "options": [
-            "telling the truth and not keeping things that are not yours",
-            "very quick at running",
-            "always happy",
-            "good at flying kites"
+            "She took the wallet to the park guard.",
+            "She flew a kite with her brother.",
+            "She opened the small brown wallet.",
+            "She smiled and felt very proud."
           ],
-          "answer": "telling the truth and not keeping things that are not yours",
-          "explanation": "Mr Chan calls Mei honest because she did not keep his wallet.",
+          "answer": "She took the wallet to the park guard.",
+          "explanation": "The wallet was not Mei's, so she did not keep it. She took it to the park guard.",
           "option_feedback": {
-            "very quick at running": "Mei did not run in the story. Mr Chan means that she did the right thing.",
-            "always happy": "Honest is about telling the truth and doing the right thing, not about being happy.",
-            "good at flying kites": "The kite is only part of the morning. 'Honest' is about Mei's choice with the wallet."
+            "She flew a kite with her brother.": "Flying a kite was fun, but it does not show what Mei did with the wallet.",
+            "She opened the small brown wallet.": "Opening the wallet helped Mei see the name. It does not show that she gave it back.",
+            "She smiled and felt very proud.": "This is how Mei felt at the end. Look for what she did with the wallet."
           },
-          "example": "An honest person gives back things that are not theirs.",
+          "example": "Think about what Mei did after she said, 'It is not ours.'",
           "feedback": {
-            "correct": "Correct! The answer is **telling the truth and not keeping things that are not yours**.\nMr Chan calls Mei honest because she did not keep his wallet.\nExample: An honest person gives back things that are not theirs.",
+            "correct": "Correct! The answer is **She took the wallet to the park guard.**\nThe wallet was not Mei's, so she did not keep it. She took it to the park guard.\nExample: Think about what Mei did after she said, 'It is not ours.'",
             "wrong": {
-              "very quick at running": "Not correct. The answer is **telling the truth and not keeping things that are not yours**.\nMei did not run in the story. Mr Chan means that she did the right thing.\nMr Chan calls Mei honest because she did not keep his wallet.\nExample: An honest person gives back things that are not theirs.",
-              "always happy": "Not correct. The answer is **telling the truth and not keeping things that are not yours**.\nHonest is about telling the truth and doing the right thing, not about being happy.\nMr Chan calls Mei honest because she did not keep his wallet.\nExample: An honest person gives back things that are not theirs.",
-              "good at flying kites": "Not correct. The answer is **telling the truth and not keeping things that are not yours**.\nThe kite is only part of the morning. 'Honest' is about Mei's choice with the wallet.\nMr Chan calls Mei honest because she did not keep his wallet.\nExample: An honest person gives back things that are not theirs."
+              "She flew a kite with her brother.": "Not correct. The answer is **She took the wallet to the park guard.**\nFlying a kite was fun, but it does not show what Mei did with the wallet.\nThe wallet was not Mei's, so she did not keep it. She took it to the park guard.\nExample: Think about what Mei did after she said, 'It is not ours.'",
+              "She opened the small brown wallet.": "Not correct. The answer is **She took the wallet to the park guard.**\nOpening the wallet helped Mei see the name. It does not show that she gave it back.\nThe wallet was not Mei's, so she did not keep it. She took it to the park guard.\nExample: Think about what Mei did after she said, 'It is not ours.'",
+              "She smiled and felt very proud.": "Not correct. The answer is **She took the wallet to the park guard.**\nThis is how Mei felt at the end. Look for what she did with the wallet.\nThe wallet was not Mei's, so she did not keep it. She took it to the park guard.\nExample: Think about what Mei did after she said, 'It is not ours.'"
             }
           }
         },

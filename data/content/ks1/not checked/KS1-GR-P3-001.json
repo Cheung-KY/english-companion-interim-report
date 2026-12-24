@@ -1,0 +1,348 @@
+{
+  "item_id": "KS1-GR-P3-001",
+  "item_type": "grammar_task",
+  "key_stage": "KS1",
+  "grade_level": "P3",
+  "module": "Things I Do",
+  "unit": "My Weekend",
+  "title": "What I Did Yesterday",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to provide or find out, interpret and use information",
+    "objectives_paraphrased": [
+      "Use the simple past tense of regular verbs",
+      "Tell what happened in order"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils tell a friend about May's Saturday.",
+    "context": "On Monday, friends talk about the weekend.",
+    "mode_of_thinking_and_doing": "Thinking: change verbs to the past. Doing: write a diary.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the talk and notice verbs.",
+        "knowledge_and_skills_used": "Simple past; time words"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Practise past tense verbs.",
+        "knowledge_and_skills_used": "Simple past; time words"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Build May's diary.",
+        "knowledge_and_skills_used": "Simple past; time words"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Tick what you can do.",
+        "knowledge_and_skills_used": "Self-assessment"
+      }
+    ],
+    "product": "A diary with four past tense sentences."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Regular past tense: verb + ed"
+    ],
+    "vocabulary": [
+      "yesterday",
+      "cleaned",
+      "helped",
+      "played",
+      "watched"
+    ],
+    "note": "Language is met in context first, then practised and used."
+  },
+  "feedback": {
+    "self_check_smileys": [
+      "I can use past tense.",
+      "I can write a diary."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "Uses a story character, so pupils share no personal details."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: meaningful and motivating tasks"
+    }
+  ],
+  "review_status": "draft_for_teacher_review",
+  "content_version": "1.0",
+  "activities": [
+    {
+      "activity_id": "A1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the talk",
+      "instruction": "Read the talk. Look for words ending in -ed.",
+      "display": {
+        "type": "dialogue",
+        "turns": [
+          {
+            "turn": 1,
+            "speaker": "Ben",
+            "line": "What did you do yesterday, Amy?"
+          },
+          {
+            "turn": 2,
+            "speaker": "Amy",
+            "line": "I visited my grandma."
+          },
+          {
+            "turn": 3,
+            "speaker": "Ben",
+            "line": "Did you play with her?"
+          },
+          {
+            "turn": 4,
+            "speaker": "Amy",
+            "line": "Yes. We played cards and cooked dinner."
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "A2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Practise",
+      "instruction": "Choose or build the answer. The talk stays on the screen.",
+      "reference": "A1",
+      "units": [
+        {
+          "unit_id": "P1",
+          "input": "choice",
+          "prompt": "Yesterday, Amy ____ her grandma.",
+          "options": [
+            "visit",
+            "visited",
+            "visiting"
+          ],
+          "answer": "visited",
+          "explanation": "Add 'ed' to 'visit'.",
+          "option_feedback": {
+            "visit": "'Yesterday' needs the past form.",
+            "visiting": "'Visiting' needs 'was' before it."
+          },
+          "example": "I walked home yesterday.",
+          "feedback": {
+            "correct": "Correct! The answer is **visited**\nAdd 'ed' to 'visit'.\nExample: I walked home yesterday.",
+            "wrong": {
+              "visit": "Not correct. The answer is **visited**\n'Yesterday' needs the past form.\nAdd 'ed' to 'visit'.\nExample: I walked home yesterday.",
+              "visiting": "Not correct. The answer is **visited**\n'Visiting' needs 'was' before it.\nAdd 'ed' to 'visit'.\nExample: I walked home yesterday."
+            }
+          }
+        },
+        {
+          "unit_id": "P2",
+          "input": "fill_blanks",
+          "prompt": "Yesterday, we ____ cards.",
+          "answer": [
+            "played"
+          ],
+          "word_box": [
+            "play",
+            "played",
+            "playing"
+          ],
+          "blank_feedback": {
+            "play": "This is about yesterday.",
+            "playing": "We need the past form."
+          },
+          "explanation": "Add 'ed' to 'play'.",
+          "example": "We jumped yesterday.",
+          "feedback": {
+            "correct": "Correct! The answer is **played**\nAdd 'ed' to 'play'.\nExample: We jumped yesterday.",
+            "wrong": {
+              "play": "Not correct. The answer is **played**\nThis is about yesterday.\nAdd 'ed' to 'play'.\nExample: We jumped yesterday.",
+              "playing": "Not correct. The answer is **played**\nWe need the past form.\nAdd 'ed' to 'play'.\nExample: We jumped yesterday.",
+              "_any": "Not correct. The answer is **played**\nAdd 'ed' to 'play'.\nExample: We jumped yesterday."
+            }
+          }
+        },
+        {
+          "unit_id": "P3",
+          "input": "order",
+          "prompt": "Put the words in order.",
+          "tiles": [
+            "dinner.",
+            "cooked",
+            "We"
+          ],
+          "answer": "We cooked dinner.",
+          "explanation": "The past form is 'cooked'.",
+          "example": "We washed the dishes.",
+          "feedback": {
+            "correct": "Correct! The answer is **We cooked dinner.**\nThe past form is 'cooked'.\nExample: We washed the dishes.",
+            "wrong": {
+              "_any": "Not correct. The answer is **We cooked dinner.**\nThe past form is 'cooked'.\nExample: We washed the dishes."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "A3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "May's diary",
+      "instruction": "Look at May's notes. Make her diary.",
+      "card": {
+        "title": "May's Saturday Notes",
+        "rows": [
+          {
+            "label": "Morning",
+            "value": "🧹 clean my room"
+          },
+          {
+            "label": "Noon",
+            "value": "🍳 help Mum cook"
+          },
+          {
+            "label": "Afternoon",
+            "value": "⚽ play football"
+          },
+          {
+            "label": "Night",
+            "value": "📺 watch a cartoon"
+          }
+        ]
+      },
+      "units": [
+        {
+          "unit_id": "B1",
+          "input": "fill_blanks",
+          "prompt": "In the morning, I ____ my room.",
+          "answer": [
+            "cleaned"
+          ],
+          "word_box": [
+            "cleaned",
+            "clean",
+            "cleaning"
+          ],
+          "blank_feedback": {
+            "clean": "Use the past form.",
+            "cleaning": "Use the past form."
+          },
+          "explanation": "Add 'ed' to 'clean'.",
+          "example": "I opened the window.",
+          "feedback": {
+            "correct": "Correct! The answer is **cleaned**\nAdd 'ed' to 'clean'.\nExample: I opened the window.",
+            "wrong": {
+              "clean": "Not correct. The answer is **cleaned**\nUse the past form.\nAdd 'ed' to 'clean'.\nExample: I opened the window.",
+              "cleaning": "Not correct. The answer is **cleaned**\nUse the past form.\nAdd 'ed' to 'clean'.\nExample: I opened the window.",
+              "_any": "Not correct. The answer is **cleaned**\nAdd 'ed' to 'clean'.\nExample: I opened the window."
+            }
+          }
+        },
+        {
+          "unit_id": "B2",
+          "input": "fill_blanks",
+          "prompt": "At noon, I ____ Mum cook.",
+          "answer": [
+            "helped"
+          ],
+          "word_box": [
+            "helped",
+            "help",
+            "helps"
+          ],
+          "blank_feedback": {
+            "help": "Use the past form.",
+            "helps": "This is not the past form."
+          },
+          "explanation": "Add 'ed' to 'help'.",
+          "example": "I helped Dad.",
+          "feedback": {
+            "correct": "Correct! The answer is **helped**\nAdd 'ed' to 'help'.\nExample: I helped Dad.",
+            "wrong": {
+              "help": "Not correct. The answer is **helped**\nUse the past form.\nAdd 'ed' to 'help'.\nExample: I helped Dad.",
+              "helps": "Not correct. The answer is **helped**\nThis is not the past form.\nAdd 'ed' to 'help'.\nExample: I helped Dad.",
+              "_any": "Not correct. The answer is **helped**\nAdd 'ed' to 'help'.\nExample: I helped Dad."
+            }
+          }
+        },
+        {
+          "unit_id": "B3",
+          "input": "order",
+          "prompt": "Build the afternoon sentence.",
+          "tiles": [
+            "football.",
+            "I",
+            "played"
+          ],
+          "answer": "I played football.",
+          "explanation": "'Play' becomes 'played'.",
+          "example": "I played chess.",
+          "feedback": {
+            "correct": "Correct! The answer is **I played football.**\n'Play' becomes 'played'.\nExample: I played chess.",
+            "wrong": {
+              "_any": "Not correct. The answer is **I played football.**\n'Play' becomes 'played'.\nExample: I played chess."
+            }
+          }
+        },
+        {
+          "unit_id": "B4",
+          "input": "order",
+          "prompt": "Build the night sentence.",
+          "tiles": [
+            "a",
+            "watched",
+            "I",
+            "cartoon."
+          ],
+          "answer": "I watched a cartoon.",
+          "explanation": "'Watch' becomes 'watched'.",
+          "example": "I watched a film.",
+          "feedback": {
+            "correct": "Correct! The answer is **I watched a cartoon.**\n'Watch' becomes 'watched'.\nExample: I watched a film.",
+            "wrong": {
+              "_any": "Not correct. The answer is **I watched a cartoon.**\n'Watch' becomes 'watched'.\nExample: I watched a film."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "A4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can add 'ed' to verbs.",
+        "I can talk about yesterday.",
+        "I can write a short diary."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "May's Saturday Diary",
+    "lines": [
+      "In the morning, I cleaned my room.",
+      "At noon, I helped Mum cook.",
+      "In the afternoon, I played football.",
+      "At night, I watched a cartoon."
+    ]
+  },
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen or tapped (P1-P3)."
+  ]
+}

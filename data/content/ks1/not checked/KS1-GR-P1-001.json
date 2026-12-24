@@ -1,0 +1,336 @@
+{
+  "item_id": "KS1-GR-P1-001",
+  "item_type": "grammar_task",
+  "key_stage": "KS1",
+  "grade_level": "P1",
+  "module": "Me, My Family and Friends",
+  "unit": "Things I Can Do",
+  "title": "I Can, I Can't",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to provide or find out, interpret and use information",
+    "objectives_paraphrased": [
+      "Say what someone can do",
+      "Say what someone cannot do"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils tell friends what they can do.",
+    "context": "Children share skills in class.",
+    "mode_of_thinking_and_doing": "Thinking: read ticks and crosses. Doing: build sentences.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the two friends' talk.",
+        "knowledge_and_skills_used": "can / can't; action words"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Practise 'can' and 'can't'.",
+        "knowledge_and_skills_used": "can / can't; action words"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Build sentences from the card.",
+        "knowledge_and_skills_used": "can / can't; action words"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Tick what you can do.",
+        "knowledge_and_skills_used": "Self-assessment"
+      }
+    ],
+    "product": "A can-do poster with four sentences."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "I can ...",
+      "I can't ..."
+    ],
+    "vocabulary": [
+      "run",
+      "swim",
+      "sing",
+      "ride",
+      "jump"
+    ],
+    "note": "Language is met in context first, then practised and used."
+  },
+  "feedback": {
+    "self_check_smileys": [
+      "I can say 'I can'.",
+      "I can say 'I can't'."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "Says 'yet' to show skills can grow."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: meaningful and motivating tasks"
+    }
+  ],
+  "review_status": "draft_for_teacher_review",
+  "content_version": "1.0",
+  "activities": [
+    {
+      "activity_id": "A1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the talk",
+      "instruction": "Read the talk below.",
+      "display": {
+        "type": "dialogue",
+        "turns": [
+          {
+            "turn": 1,
+            "speaker": "Amy",
+            "line": "Ben, can you jump?"
+          },
+          {
+            "turn": 2,
+            "speaker": "Ben",
+            "line": "Yes, I can jump."
+          },
+          {
+            "turn": 3,
+            "speaker": "Amy",
+            "line": "Can you swim, Ben?"
+          },
+          {
+            "turn": 4,
+            "speaker": "Ben",
+            "line": "No, I can't swim."
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "A2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Practise",
+      "instruction": "Choose or build the answer.",
+      "reference": "A1",
+      "units": [
+        {
+          "unit_id": "P1",
+          "input": "choice",
+          "prompt": "Can Ben jump?",
+          "options": [
+            "Yes, he can.",
+            "No, he can't."
+          ],
+          "answer": "Yes, he can.",
+          "explanation": "Ben can jump.",
+          "option_feedback": {
+            "No, he can't.": "Ben says he can jump."
+          },
+          "example": "Yes, I can.",
+          "feedback": {
+            "correct": "Correct! **Yes, he can.**\nBen can jump.\nYes, I can.",
+            "wrong": {
+              "No, he can't.": "Not correct. **Yes, he can.**\nBen says he can jump.\nBen can jump.\nYes, I can."
+            }
+          }
+        },
+        {
+          "unit_id": "P2",
+          "input": "fill_blanks",
+          "prompt": "Ben says: I ____ swim.",
+          "answer": [
+            "can't"
+          ],
+          "word_box": [
+            "can",
+            "can't"
+          ],
+          "blank_feedback": {
+            "can": "Ben cannot swim."
+          },
+          "explanation": "'Can't' means not able to.",
+          "example": "I can't fly.",
+          "feedback": {
+            "correct": "Correct! **can't**\n'Can't' means not able to.\nI can't fly.",
+            "wrong": {
+              "can": "Not correct. **can't**\nBen cannot swim.\n'Can't' means not able to.\nI can't fly.",
+              "_any": "Not correct. **can't**\n'Can't' means not able to.\nI can't fly."
+            }
+          }
+        },
+        {
+          "unit_id": "P3",
+          "input": "order",
+          "prompt": "Put the words in order.",
+          "tiles": [
+            "you",
+            "Can",
+            "jump?"
+          ],
+          "answer": "Can you jump?",
+          "explanation": "A question starts with 'Can'.",
+          "example": "Can you sing?",
+          "feedback": {
+            "correct": "Correct! **Can you jump?**\nA question starts with 'Can'.\nCan you sing?",
+            "wrong": {
+              "_any": "Not correct. **Can you jump?**\nA question starts with 'Can'.\nCan you sing?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "A3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Make Ben's poster",
+      "instruction": "Look at the card.",
+      "card": {
+        "title": "Ben's Can-Do Card",
+        "rows": [
+          {
+            "label": "🏃 run",
+            "value": "✓ yes"
+          },
+          {
+            "label": "🏊 swim",
+            "value": "✗ no"
+          },
+          {
+            "label": "🎤 sing",
+            "value": "✓ yes"
+          },
+          {
+            "label": "🚲 ride",
+            "value": "✗ no"
+          }
+        ]
+      },
+      "units": [
+        {
+          "unit_id": "B1",
+          "input": "fill_blanks",
+          "prompt": "I ____ run.",
+          "answer": [
+            "can"
+          ],
+          "word_box": [
+            "can",
+            "can't"
+          ],
+          "blank_feedback": {
+            "can't": "Run has a tick."
+          },
+          "explanation": "A tick means 'can'.",
+          "example": "I can hop.",
+          "feedback": {
+            "correct": "Correct! **can**\nA tick means 'can'.\nI can hop.",
+            "wrong": {
+              "can't": "Not correct. **can**\nRun has a tick.\nA tick means 'can'.\nI can hop.",
+              "_any": "Not correct. **can**\nA tick means 'can'.\nI can hop."
+            }
+          }
+        },
+        {
+          "unit_id": "B2",
+          "input": "fill_blanks",
+          "prompt": "I ____ swim.",
+          "answer": [
+            "can't"
+          ],
+          "word_box": [
+            "can",
+            "can't"
+          ],
+          "blank_feedback": {
+            "can": "Swim has a cross."
+          },
+          "explanation": "A cross means 'can't'.",
+          "example": "I can't fly.",
+          "feedback": {
+            "correct": "Correct! **can't**\nA cross means 'can't'.\nI can't fly.",
+            "wrong": {
+              "can": "Not correct. **can't**\nSwim has a cross.\nA cross means 'can't'.\nI can't fly.",
+              "_any": "Not correct. **can't**\nA cross means 'can't'.\nI can't fly."
+            }
+          }
+        },
+        {
+          "unit_id": "B3",
+          "input": "order",
+          "prompt": "Make a sentence about singing.",
+          "tiles": [
+            "sing.",
+            "I",
+            "can"
+          ],
+          "answer": "I can sing.",
+          "explanation": "Sing has a tick.",
+          "example": "I can draw.",
+          "feedback": {
+            "correct": "Correct! **I can sing.**\nSing has a tick.\nI can draw.",
+            "wrong": {
+              "_any": "Not correct. **I can sing.**\nSing has a tick.\nI can draw."
+            }
+          }
+        },
+        {
+          "unit_id": "B4",
+          "input": "order",
+          "prompt": "Make a sentence about riding.",
+          "tiles": [
+            "ride.",
+            "can't",
+            "I"
+          ],
+          "answer": "I can't ride.",
+          "explanation": "Ride has a cross.",
+          "example": "I can't skate.",
+          "feedback": {
+            "correct": "Correct! **I can't ride.**\nRide has a cross.\nI can't skate.",
+            "wrong": {
+              "_any": "Not correct. **I can't ride.**\nRide has a cross.\nI can't skate."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "A4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can say 'I can'.",
+        "I can say 'I can't'.",
+        "I can ask 'Can you?'"
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "Ben's Can-Do Poster",
+    "lines": [
+      "I can run very fast.",
+      "I can't swim yet.",
+      "I can sing a song.",
+      "I can't ride a bike."
+    ]
+  },
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen or tapped (P1-P3)."
+  ]
+}

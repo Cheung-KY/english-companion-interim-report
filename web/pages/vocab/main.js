@@ -9,24 +9,26 @@ async function showList() {
   clear(app);
   try { topics = topics.length ? topics : (await api.topics()).topics; } catch (e) { app.append(note("care", e.message)); return; }
   const grid = el("div", { class: "wordgrid", "aria-live": "polite" });
+  let latestRequest = 0;
   const load = async () => {
-    try {
-      let words = [];
-      const g = filter.grade_level;
+    const requestId = ++latestRequest;
+    const query = { ...filter };
+    const grades = {
+      KS1: ["P1", "P2", "P3"],
+      KS2: ["P4", "P5", "P6"]
+    }[query.grade_level] || (query.grade_level ? [query.grade_level] : []);
 
-      if (g === "KS1") {
-        const results = await Promise.all(
-          ["P1", "P2", "P3"].map(gl => api.vocab({ ...filter, grade_level: gl }))
-        );
-        words = results.flatMap(r => r.words);
-      } else if (g === "KS2") {
-        const results = await Promise.all(
-          ["P4", "P5", "P6"].map(gl => api.vocab({ ...filter, grade_level: gl }))
-        );
-        words = results.flatMap(r => r.words);
-      } else {
-        const res = await api.vocab(filter);
-        words = res.words;
+    try {
+      const results = await Promise.all(
+        grades.length
+          ? grades.map(grade_level => api.vocab({ ...query, grade_level }))
+          : [api.vocab(query)]
+      );
+      if (requestId !== latestRequest) return;
+
+      let words = results.flatMap(r => r.words);
+      if (grades.length) {
+        words = words.filter(w => grades.includes(w.grade_level));
       }
 
       // remove duplicates
@@ -39,6 +41,7 @@ async function showList() {
         el("div", { class: "small muted" }, `${w.pos} · ${w.grade_level}`)
       )) : [el("p", { class: "muted" }, "No words match. Try a different topic or level.")]));
     } catch (e) {
+      if (requestId !== latestRequest) return;
       grid.replaceChildren(note("care", e.message));
     }
   };

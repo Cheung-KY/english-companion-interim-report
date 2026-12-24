@@ -166,7 +166,7 @@
       "stage": "task",
       "kind": "role_play",
       "title": "Role play: Planning the picnic",
-      "instruction": "Choose Ben or Amy. The companion plays the other characters. On your turns, choose or type the right words.",
+      "instruction": "Choose Ben or Amy. The companion plays the other characters. On your turns, choose the best words.",
       "roles": [
         {
           "role_id": "W",
@@ -263,32 +263,25 @@
       "units": [
         {
           "unit_id": "T2",
-          "input": "fill_blanks",
-          "prompt": "Ms Wong, how about ____ it at the park near our school?",
-          "answer": [
-            "having"
+          "input": "choice",
+          "prompt": "Ben wants to suggest the park for the picnic. What does he say?",
+          "options": [
+            "Ms Wong, how about have it at the park near our school?",
+            "Ms Wong, how about having it at the park near our school?",
+            "Ms Wong, how about to have it at the park near our school?"
           ],
+          "answer": "Ms Wong, how about having it at the park near our school?",
           "explanation": "After 'How about' we use the -ing form of the verb to make a suggestion: 'How about having ...?'",
-          "allow_typing": true,
-          "accept": [
-            [
-              "having"
-            ]
-          ],
-          "hint": "Use the -ing form of 'have'.",
-          "mistakes": {
-            "have": "After 'How about' we need the -ing form, not the base form.",
-            "to have": "We do not use 'to' after 'How about'. We use the -ing form.",
-            "had": "'Had' is the past tense. A suggestion for the future uses the -ing form after 'How about'."
+          "option_feedback": {
+            "Ms Wong, how about have it at the park near our school?": "After 'How about' we need the -ing form, not the base form.",
+            "Ms Wong, how about to have it at the park near our school?": "We do not use 'to' after 'How about'. We use the -ing form."
           },
           "example": "How about playing a game?",
           "feedback": {
-            "correct": "Correct! The answer is **having**.\nAfter 'How about' we use the -ing form of the verb to make a suggestion: 'How about having ...?'\nExample: How about playing a game?",
+            "correct": "Correct! The answer is **Ms Wong, how about having it at the park near our school?**\nAfter 'How about' we use the -ing form of the verb to make a suggestion: 'How about having ...?'\nExample: How about playing a game?",
             "wrong": {
-              "_any": "Not correct. The answer is **having**.\nThink about the verb form that follows 'How about'.\nAfter 'How about' we use the -ing form of the verb to make a suggestion: 'How about having ...?'\nExample: How about playing a game?",
-              "have": "Not correct. The answer is **having**.\nAfter 'How about' we need the -ing form, not the base form.\nAfter 'How about' we use the -ing form of the verb to make a suggestion: 'How about having ...?'\nExample: How about playing a game?",
-              "to have": "Not correct. The answer is **having**.\nWe do not use 'to' after 'How about'. We use the -ing form.\nAfter 'How about' we use the -ing form of the verb to make a suggestion: 'How about having ...?'\nExample: How about playing a game?",
-              "had": "Not correct. The answer is **having**.\n'Had' is the past tense. A suggestion for the future uses the -ing form after 'How about'.\nAfter 'How about' we use the -ing form of the verb to make a suggestion: 'How about having ...?'\nExample: How about playing a game?"
+              "Ms Wong, how about have it at the park near our school?": "Not correct. The answer is **Ms Wong, how about having it at the park near our school?**\nAfter 'How about' we need the -ing form, not the base form.\nAfter 'How about' we use the -ing form of the verb to make a suggestion: 'How about having ...?'\nExample: How about playing a game?",
+              "Ms Wong, how about to have it at the park near our school?": "Not correct. The answer is **Ms Wong, how about having it at the park near our school?**\nWe do not use 'to' after 'How about'. We use the -ing form.\nAfter 'How about' we use the -ing form of the verb to make a suggestion: 'How about having ...?'\nExample: How about playing a game?"
             }
           }
         },
@@ -318,32 +311,25 @@
         },
         {
           "unit_id": "T6",
-          "input": "fill_blanks",
-          "prompt": "I ____ with Amy. Arriving early is a good plan.",
-          "answer": [
-            "agree"
+          "input": "choice",
+          "prompt": "Ben wants to show that he has the same opinion as Amy. What does he say?",
+          "options": [
+            "I am agree with Amy. Arriving early is a good plan.",
+            "I agrees with Amy. Arriving early is a good plan.",
+            "I agree with Amy. Arriving early is a good plan."
           ],
+          "answer": "I agree with Amy. Arriving early is a good plan.",
           "explanation": "We say 'I agree with ...' to show that we have the same opinion as someone.",
-          "allow_typing": true,
-          "accept": [
-            [
-              "agree"
-            ]
-          ],
-          "hint": "Use the present simple of 'agree' after 'I'.",
-          "mistakes": {
-            "agreed": "'Agreed' is the past tense. Ben is giving his opinion now, so we use the present simple.",
-            "agrees": "'Agrees' is for he, she or it. After 'I' we use 'agree'.",
-            "am agree": "We do not use 'am' with 'agree'. We say 'I agree'."
+          "option_feedback": {
+            "I am agree with Amy. Arriving early is a good plan.": "We do not use 'am' with 'agree'. We say 'I agree'.",
+            "I agrees with Amy. Arriving early is a good plan.": "'Agrees' is for he, she or it. After 'I' we use 'agree'."
           },
           "example": "I agree with my teacher.",
           "feedback": {
-            "correct": "Correct! The answer is **agree**.\nWe say 'I agree with ...' to show that we have the same opinion as someone.\nExample: I agree with my teacher.",
+            "correct": "Correct! The answer is **I agree with Amy. Arriving early is a good plan.**\nWe say 'I agree with ...' to show that we have the same opinion as someone.\nExample: I agree with my teacher.",
             "wrong": {
-              "_any": "Not correct. The answer is **agree**.\nThink about the verb that shows you have the same opinion.\nWe say 'I agree with ...' to show that we have the same opinion as someone.\nExample: I agree with my teacher.",
-              "agreed": "Not correct. The answer is **agree**.\n'Agreed' is the past tense. Ben is giving his opinion now, so we use the present simple.\nWe say 'I agree with ...' to show that we have the same opinion as someone.\nExample: I agree with my teacher.",
-              "agrees": "Not correct. The answer is **agree**.\n'Agrees' is for he, she or it. After 'I' we use 'agree'.\nWe say 'I agree with ...' to show that we have the same opinion as someone.\nExample: I agree with my teacher.",
-              "am agree": "Not correct. The answer is **agree**.\nWe do not use 'am' with 'agree'. We say 'I agree'.\nWe say 'I agree with ...' to show that we have the same opinion as someone.\nExample: I agree with my teacher."
+              "I am agree with Amy. Arriving early is a good plan.": "Not correct. The answer is **I agree with Amy. Arriving early is a good plan.**\nWe do not use 'am' with 'agree'. We say 'I agree'.\nWe say 'I agree with ...' to show that we have the same opinion as someone.\nExample: I agree with my teacher.",
+              "I agrees with Amy. Arriving early is a good plan.": "Not correct. The answer is **I agree with Amy. Arriving early is a good plan.**\n'Agrees' is for he, she or it. After 'I' we use 'agree'.\nWe say 'I agree with ...' to show that we have the same opinion as someone.\nExample: I agree with my teacher."
             }
           }
         },

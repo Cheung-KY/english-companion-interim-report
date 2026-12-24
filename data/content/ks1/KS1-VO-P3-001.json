@@ -1,0 +1,542 @@
+{
+  "item_id": "KS1-VO-P3-001",
+  "item_type": "vocabulary_exploration_task",
+  "key_stage": "KS1",
+  "grade_level": "P3",
+  "title": "Animals at the Zoo",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to explore, express and apply ideas",
+    "objectives_paraphrased": [
+      "Understand eight zoo animal words with pictures, meanings and examples",
+      "Match words and meanings, and choose a correct sentence",
+      "Use words from a word box to finish sentences"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils learn eight zoo animal words with a picture, a simple meaning and two examples, so they can describe animals clearly (exploring, expressing and applying ideas).",
+    "context": "The class is going on a trip to the zoo. Before the trip you learn the names of the animals you will see and what they are like.",
+    "mode_of_thinking_and_doing": "Thinking: use meanings and clues to decide which word or sentence is right. Doing: click to match, solve riddles and drag words from the word box into sentences.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the animal words, four at a time. Look at each picture, meaning and the two examples.",
+        "knowledge_and_skills_used": "Using pictures and definitions; reading example sentences"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Match four words to their meanings by clicking.",
+        "knowledge_and_skills_used": "Reading definitions; matching words and meanings"
+      },
+      {
+        "step": 3,
+        "stage": "during",
+        "student_action": "Solve three riddles by clicking the animal.",
+        "knowledge_and_skills_used": "Using several clues to decide"
+      },
+      {
+        "step": 4,
+        "stage": "during",
+        "student_action": "Choose the correct sentence for three animals.",
+        "knowledge_and_skills_used": "Judging whether a sentence is true"
+      },
+      {
+        "step": 5,
+        "stage": "task",
+        "student_action": "Drag words from the word box into three zoo sentences.",
+        "knowledge_and_skills_used": "Using a word in a sentence; reading for meaning"
+      },
+      {
+        "step": 6,
+        "stage": "after",
+        "student_action": "Look at your finished sentences, read them aloud and tick the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "Three finished zoo sentences made with words from the word box."
+  },
+  "language_focus": {
+    "vocabulary": [
+      "elephant",
+      "giraffe",
+      "monkey",
+      "tiger",
+      "panda",
+      "penguin",
+      "zebra",
+      "parrot"
+    ],
+    "note": "Words are met with a picture and a sentence first, then practised and used."
+  },
+  "activities": [
+    {
+      "activity_id": "V1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Meet the animals",
+      "instruction": "Look at the pictures. Read the meanings and examples.",
+      "display": {
+        "type": "word_cards",
+        "per_page": 4,
+        "words": [
+          {
+            "word_id": "W1",
+            "word": "elephant",
+            "part_of_speech": "noun",
+            "definition": "a very big grey animal with a long trunk",
+            "example_sentences": [
+              "The elephant drinks water with its trunk.",
+              "We saw an elephant at the zoo."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/elephant.jpg",
+              "emoji": "🐘",
+              "alt": "an elephant"
+            }
+          },
+          {
+            "word_id": "W2",
+            "word": "giraffe",
+            "part_of_speech": "noun",
+            "definition": "a tall animal with a very long neck",
+            "example_sentences": [
+              "The giraffe eats leaves from tall trees.",
+              "A giraffe can run very fast."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/giraffe.jpg",
+              "emoji": "🦒",
+              "alt": "a giraffe"
+            }
+          },
+          {
+            "word_id": "W3",
+            "word": "monkey",
+            "part_of_speech": "noun",
+            "definition": "a clever animal that climbs trees and eats bananas",
+            "example_sentences": [
+              "The monkey climbs the tree quickly.",
+              "A monkey ate a banana at the zoo."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/monkey.jpg",
+              "emoji": "🐵",
+              "alt": "a monkey"
+            }
+          },
+          {
+            "word_id": "W4",
+            "word": "tiger",
+            "part_of_speech": "noun",
+            "definition": "a big wild cat with orange fur and black stripes",
+            "example_sentences": [
+              "The tiger sleeps in the shade.",
+              "A tiger has sharp teeth and strong legs."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/tiger.jpg",
+              "emoji": "🐯",
+              "alt": "a tiger"
+            }
+          },
+          {
+            "word_id": "W5",
+            "word": "panda",
+            "part_of_speech": "noun",
+            "definition": "a black and white bear that eats bamboo",
+            "example_sentences": [
+              "The panda eats bamboo all day.",
+              "A baby panda is small and soft."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/panda.jpg",
+              "emoji": "🐼",
+              "alt": "a panda"
+            }
+          },
+          {
+            "word_id": "W6",
+            "word": "penguin",
+            "part_of_speech": "noun",
+            "definition": "a black and white bird that swims but cannot fly",
+            "example_sentences": [
+              "The penguin swims in the cold water.",
+              "A penguin walks with small steps."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/penguin.jpg",
+              "emoji": "🐧",
+              "alt": "a penguin"
+            }
+          },
+          {
+            "word_id": "W7",
+            "word": "zebra",
+            "part_of_speech": "noun",
+            "definition": "a wild horse with black and white stripes",
+            "example_sentences": [
+              "The zebra runs across the grass.",
+              "A zebra has stripes on its body."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/zebra.jpg",
+              "emoji": "🦓",
+              "alt": "a zebra"
+            }
+          },
+          {
+            "word_id": "W8",
+            "word": "parrot",
+            "part_of_speech": "noun",
+            "definition": "a colourful bird that can copy words",
+            "example_sentences": [
+              "The parrot says hello to us.",
+              "A parrot has bright red and blue feathers."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/parrot.jpg",
+              "emoji": "🦜",
+              "alt": "a parrot"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "V2",
+      "stage": "during",
+      "kind": "questions",
+      "style": "matching",
+      "title": "Match the word and its meaning",
+      "instruction": "Click the right meaning.",
+      "units": [
+        {
+          "unit_id": "M1",
+          "input": "choice",
+          "prompt": "What does 'monkey' mean?",
+          "options": [
+            "a clever animal that climbs trees and eats bananas",
+            "a tall animal with a very long neck",
+            "a black and white bear that eats bamboo"
+          ],
+          "answer": "a clever animal that climbs trees and eats bananas",
+          "explanation": "A monkey is a clever animal that climbs trees and eats bananas.",
+          "option_feedback": {
+            "a tall animal with a very long neck": "That meaning is for 'a giraffe': a tall animal with a very long neck.",
+            "a black and white bear that eats bamboo": "That meaning is for 'a panda': a black and white bear that eats bamboo."
+          },
+          "example": "A monkey ate a banana at the zoo."
+        },
+        {
+          "unit_id": "M2",
+          "input": "choice",
+          "prompt": "What does 'tiger' mean?",
+          "options": [
+            "a wild horse with black and white stripes",
+            "a black and white bird that swims but cannot fly",
+            "a big wild cat with orange fur and black stripes"
+          ],
+          "answer": "a big wild cat with orange fur and black stripes",
+          "explanation": "A tiger is a big wild cat with orange fur and black stripes.",
+          "option_feedback": {
+            "a wild horse with black and white stripes": "That meaning is for 'a zebra': a wild horse with black and white stripes.",
+            "a black and white bird that swims but cannot fly": "That meaning is for 'a penguin': a black and white bird that swims but cannot fly."
+          },
+          "example": "A tiger has sharp teeth and strong legs."
+        },
+        {
+          "unit_id": "M3",
+          "input": "choice",
+          "prompt": "What does 'zebra' mean?",
+          "options": [
+            "a colourful bird that can copy words",
+            "a wild horse with black and white stripes",
+            "a very big grey animal with a long trunk"
+          ],
+          "answer": "a wild horse with black and white stripes",
+          "explanation": "A zebra is a wild horse with black and white stripes.",
+          "option_feedback": {
+            "a very big grey animal with a long trunk": "That meaning is for 'a elephant': a very big grey animal with a long trunk.",
+            "a colourful bird that can copy words": "That meaning is for 'a parrot': a colourful bird that can copy words."
+          },
+          "example": "A zebra has stripes on its body."
+        },
+        {
+          "unit_id": "M4",
+          "input": "choice",
+          "prompt": "What does 'parrot' mean?",
+          "options": [
+            "a colourful bird that can copy words",
+            "a clever animal that climbs trees and eats bananas",
+            "a big wild cat with orange fur and black stripes"
+          ],
+          "answer": "a colourful bird that can copy words",
+          "explanation": "A parrot is a colourful bird that can copy words.",
+          "option_feedback": {
+            "a clever animal that climbs trees and eats bananas": "That meaning is for 'a monkey': a clever animal that climbs trees and eats bananas.",
+            "a big wild cat with orange fur and black stripes": "That meaning is for 'a tiger': a big wild cat with orange fur and black stripes."
+          },
+          "example": "A parrot has bright red and blue feathers."
+        }
+      ]
+    },
+    {
+      "activity_id": "V3",
+      "stage": "during",
+      "kind": "questions",
+      "style": "riddle",
+      "title": "Riddles",
+      "instruction": "Read the riddle. Click the animal.",
+      "units": [
+        {
+          "unit_id": "R1",
+          "input": "choice",
+          "prompt": "I am a very big grey animal. I have a long trunk. What am I?",
+          "options": [
+            "elephant",
+            "giraffe",
+            "panda",
+            "tiger"
+          ],
+          "answer": "elephant",
+          "explanation": "A elephant is a very big grey animal with a long trunk.",
+          "option_feedback": {
+            "giraffe": "A giraffe has a long neck, not a trunk.",
+            "panda": "A panda is black and white, not grey.",
+            "tiger": "A tiger is orange, not grey."
+          },
+          "example": "The elephant drinks water with its trunk."
+        },
+        {
+          "unit_id": "R2",
+          "input": "choice",
+          "prompt": "I am black and white. I eat bamboo. What am I?",
+          "options": [
+            "penguin",
+            "zebra",
+            "tiger",
+            "panda"
+          ],
+          "answer": "panda",
+          "explanation": "A panda is a black and white bear that eats bamboo.",
+          "option_feedback": {
+            "penguin": "A penguin is a bird. It does not eat bamboo.",
+            "zebra": "A zebra eats grass, not bamboo.",
+            "tiger": "A tiger is orange, not black and white."
+          },
+          "example": "A baby panda is small and soft."
+        },
+        {
+          "unit_id": "R3",
+          "input": "choice",
+          "prompt": "I am a bird. I cannot fly, but I can swim. What am I?",
+          "options": [
+            "monkey",
+            "zebra",
+            "penguin",
+            "parrot"
+          ],
+          "answer": "penguin",
+          "explanation": "A penguin is a black and white bird that swims but cannot fly.",
+          "option_feedback": {
+            "parrot": "A parrot is a bird, but it can fly.",
+            "monkey": "A monkey is not a bird.",
+            "zebra": "A zebra is not a bird."
+          },
+          "example": "A penguin walks with small steps."
+        }
+      ]
+    },
+    {
+      "activity_id": "V4",
+      "stage": "during",
+      "kind": "questions",
+      "style": "correct_sentence",
+      "title": "Choose the correct sentence",
+      "instruction": "Click the sentence that is correct.",
+      "units": [
+        {
+          "unit_id": "C1",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "An elephant has a long trunk.",
+            "An elephant has two wings.",
+            "An elephant lives in a small box."
+          ],
+          "answer": "An elephant has a long trunk.",
+          "explanation": "This sentence tells us a true fact about the animal.",
+          "option_feedback": {
+            "An elephant has two wings.": "An elephant does not have wings. It cannot fly.",
+            "An elephant lives in a small box.": "An elephant is very big. It cannot live in a small box."
+          },
+          "example": "The elephant drinks water with its trunk."
+        },
+        {
+          "unit_id": "C2",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "A giraffe can swim under the sea.",
+            "A giraffe is smaller than a cat.",
+            "A giraffe has a very long neck."
+          ],
+          "answer": "A giraffe has a very long neck.",
+          "explanation": "This sentence tells us a true fact about the animal.",
+          "option_feedback": {
+            "A giraffe can swim under the sea.": "A giraffe lives on land. It does not swim under the sea.",
+            "A giraffe is smaller than a cat.": "A giraffe is very tall. It is much bigger than a cat."
+          },
+          "example": "The giraffe eats leaves from tall trees."
+        },
+        {
+          "unit_id": "C3",
+          "input": "choice",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "A penguin lives in a hot desert.",
+            "A penguin is a bird that cannot fly.",
+            "A penguin is a fish that can fly."
+          ],
+          "answer": "A penguin is a bird that cannot fly.",
+          "explanation": "This sentence tells us a true fact about the animal.",
+          "option_feedback": {
+            "A penguin is a fish that can fly.": "A penguin is a bird, not a fish, and it cannot fly.",
+            "A penguin lives in a hot desert.": "A penguin likes cold places, not a hot desert."
+          },
+          "example": "A penguin walks with small steps."
+        }
+      ]
+    },
+    {
+      "activity_id": "V5",
+      "stage": "task",
+      "kind": "questions",
+      "style": "word_box",
+      "title": "Finish the zoo sentences",
+      "instruction": "Drag a word from the word box into each box. You can also click a word.",
+      "units": [
+        {
+          "unit_id": "F1",
+          "input": "fill_blanks",
+          "prompt": "The ____ is a black and white animal that eats bamboo.",
+          "answer": [
+            "panda"
+          ],
+          "word_box": [
+            "panda",
+            "penguin",
+            "zebra",
+            "tiger"
+          ],
+          "blank_feedback": {
+            "penguin": "A penguin is black and white, but it eats fish, not bamboo.",
+            "zebra": "A zebra is black and white, but it eats grass, not bamboo.",
+            "tiger": "A tiger is orange with black stripes."
+          },
+          "explanation": "A panda is a black and white bear that eats bamboo.",
+          "example": "The panda eats bamboo all day."
+        },
+        {
+          "unit_id": "F2",
+          "input": "fill_blanks",
+          "prompt": "A ____ has a very long neck and eats leaves from tall trees.",
+          "answer": [
+            "giraffe"
+          ],
+          "word_box": [
+            "giraffe",
+            "elephant",
+            "monkey",
+            "parrot"
+          ],
+          "blank_feedback": {
+            "elephant": "An elephant has a long trunk, not a long neck.",
+            "monkey": "A monkey has a short neck.",
+            "parrot": "A parrot is a bird with a short neck."
+          },
+          "explanation": "A giraffe is a tall animal with a very long neck.",
+          "example": "A giraffe can run very fast."
+        },
+        {
+          "unit_id": "F3",
+          "input": "fill_blanks",
+          "prompt": "The ____ swims in cold water. The ____ can say words.",
+          "answer": [
+            "penguin",
+            "parrot"
+          ],
+          "word_box": [
+            "penguin",
+            "parrot",
+            "zebra",
+            "monkey"
+          ],
+          "blank_feedback": {
+            "zebra": "A zebra runs on land. It does not swim or say words.",
+            "monkey": "A monkey climbs trees. It cannot say words."
+          },
+          "explanation": "A penguin swims in cold water. A parrot can copy words.",
+          "example": "The parrot says hello to us."
+        }
+      ]
+    },
+    {
+      "activity_id": "V6",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can say what eight zoo animals are.",
+        "I can choose the correct sentence.",
+        "I can use words from a word box."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "My Zoo Sentences",
+    "lines": [
+      "The panda is a black and white animal that eats bamboo.",
+      "A giraffe has a very long neck and eats leaves from tall trees.",
+      "The penguin swims in cold water. The parrot can say words."
+    ]
+  },
+  "content_version": "1.4",
+  "review_status": "draft_for_teacher_review",
+  "theme": "Animals at the zoo",
+  "feedback": {
+    "self_check_smileys": [
+      "I can say what eight zoo animals are.",
+      "I can choose the correct sentence.",
+      "I can use words from a word box."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "Everyday topics. Photos should show diverse children and no brand logos or readable personal details."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 2.2.2 (Vocabulary)",
+      "used_for": "words learned in context, with pictures; no out-of-context lists"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: short, meaningful, picture-supported tasks"
+    }
+  ],
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen, tapped or dragged from a word box.",
+    "Replace the emoji pictures with real photos: see web/assets/img/vocab/README.md."
+  ]
+}

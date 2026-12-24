@@ -571,7 +571,7 @@
                 "word": "bag",
                 "part_of_speech": "noun",
                 "example_sentences": [
-                  "My bag is blue."
+                  "I put my books in my bag."
                 ],
                 "picture": {
                   "image": "/assets/img/vocab/bag.jpg",
@@ -584,7 +584,7 @@
                 "word": "book",
                 "part_of_speech": "noun",
                 "example_sentences": [
-                  "I read a book."
+                  "I read a story in my book."
                 ],
                 "picture": {
                   "image": "/assets/img/vocab/book.jpg",
@@ -597,7 +597,7 @@
                 "word": "pencil",
                 "part_of_speech": "noun",
                 "example_sentences": [
-                  "I write with a pencil."
+                  "I write my name with a pencil."
                 ],
                 "picture": {
                   "image": "/assets/img/vocab/pencil.jpg",
@@ -610,7 +610,7 @@
                 "word": "ruler",
                 "part_of_speech": "noun",
                 "example_sentences": [
-                  "I draw with a ruler."
+                  "I draw a straight line with a ruler."
                 ],
                 "picture": {
                   "image": "/assets/img/vocab/ruler.jpg",
@@ -623,7 +623,7 @@
                 "word": "crayon",
                 "part_of_speech": "noun",
                 "example_sentences": [
-                  "I have a red crayon."
+                  "I colour the sun with a crayon."
                 ],
                 "picture": {
                   "image": "/assets/img/vocab/crayon.jpg",
@@ -636,7 +636,7 @@
                 "word": "lunch box",
                 "part_of_speech": "noun",
                 "example_sentences": [
-                  "My lunch box is green."
+                  "My food is in my lunch box."
                 ],
                 "picture": {
                   "image": "/assets/img/vocab/lunch-box.jpg",
@@ -1015,12 +1015,12 @@
       "product_display": {
         "title": "My Picture Word Set",
         "lines": [
-          "bag: My bag is blue.",
-          "book: I read a book.",
-          "pencil: I write with a pencil.",
-          "ruler: I draw with a ruler.",
-          "crayon: I have a red crayon.",
-          "lunch box: My lunch box is green."
+          "bag: I put my books in my bag.",
+          "book: I read a story in my book.",
+          "pencil: I write my name with a pencil.",
+          "ruler: I draw a straight line with a ruler.",
+          "crayon: I colour the sun with a crayon.",
+          "lunch box: My food is in my lunch box."
         ]
       },
       "safety_and_inclusion_check": {

@@ -32,15 +32,32 @@ const TYPE = { grammar_task: "Grammar", vocabulary_exploration_task: "Words", re
 function renderTasks(items) {
   const file = el("input", { type: "file", id: "cf", accept: ".json,application/json" });
   const report = el("div", { "aria-live": "polite" });
+  // const importer = el("button", { onclick: async () => {
+  //   const f = file.files[0]; if (!f) { say("info", "Choose a JSON file first."); return; }
+  //   try {
+  //     const r = await api.importContent(JSON.parse(await f.text()));
+  //     set(report, note(r.rejected.length ? "care" : "good", `Added ${r.added.length}, updated ${r.updated.length}, unchanged ${r.unchanged.length}, rejected ${r.rejected.length}. New or changed tasks stay hidden until approved.`),
+  //       ...r.rejected.map((x) => el("div", { class: "note care" }, el("b", {}, x.item_id || "(no id)"), el("ul", {}, x.errors.map((e) => el("li", {}, e))))));
+  //     refresh();
+  //   } catch (e) { set(report, note("care", e.message)); }
+  // } }, "Import tasks");
+
   const importer = el("button", { onclick: async () => {
     const f = file.files[0]; if (!f) { say("info", "Choose a JSON file first."); return; }
     try {
       const r = await api.importContent(JSON.parse(await f.text()));
-      set(report, note(r.rejected.length ? "care" : "good", `Added ${r.added.length}, updated ${r.updated.length}, unchanged ${r.unchanged.length}, rejected ${r.rejected.length}. New or changed tasks stay hidden until approved.`),
-        ...r.rejected.map((x) => el("div", { class: "note care" }, el("b", {}, x.item_id || "(no id)"), el("ul", {}, x.errors.map((e) => el("li", {}, e))))));
+
+      // Lasting message at the top of the page
+      say(r.rejected.length ? "care" : "good",
+        `Added ${r.added.length}, updated ${r.updated.length}, unchanged ${r.unchanged.length}, rejected ${r.rejected.length}. New or changed tasks stay hidden until approved.`);
+
+      // Detailed rejected items stay in the report box
+      set(report, ...r.rejected.map((x) => el("div", { class: "note care" }, el("b", {}, x.item_id || "(no id)"), el("ul", {}, x.errors.map((e) => el("li", {}, e))))));
+
       refresh();
     } catch (e) { set(report, note("care", e.message)); }
   } }, "Import tasks");
+
   set(tasksBox, el("h2", {}, "Learning tasks"), el("div", { class: "card", style: "overflow-x:auto" }, el("table", {},
     el("thead", {}, el("tr", {}, ["Task", "Type", "Level", "Version", "Review status", "Marks", "Approved for learners"].map((t) => el("th", {}, t)))),
     el("tbody", {}, items.map((i) => el("tr", {},
@@ -49,7 +66,8 @@ function renderTasks(items) {
       el("td", {}, el("label", { class: "small" }, el("input", { type: "checkbox", checked: i.approved, onchange: async (e) => {
         try { await api.setContentApproved(i.item_id, e.target.checked); say("info", "Saved."); }
         catch (err) { e.target.checked = !e.target.checked; say("care", err.message); } } }), " approved")))))),
-    el("div", { class: "card import-box", style: "margin-top: 1.5rem" }, el("h3", {}, "Import tasks"), el("p", { class: "muted small" }, "Upload a JSON file (one item, or a collection with an “items” list). Each item is checked against the task rules: all five task features, valid answers."),
+    el("div", { class: "card import-box", style: "margin-top: 1.5rem" }, el("h3", {}, "Import tasks"), el("p", { class: "muted small" }, 
+      "Upload a JSON file (one item, or a collection with an “items” list). Each item is checked against the task rules: all five task features, valid answers."),
       el("div", { class: "row" }, file, importer), report)));
 }
 
@@ -139,12 +157,12 @@ const addForm = el("form", { class: "card", onsubmit: async (e) => {
     const body = { title: title.value, text: text.value, grade_level: gradeSel.value, content_type: typeSel.value, topic: topic.value || null };
     if (editingDocId) {
       await api.editDocument(editingDocId, body);
-      resetLessonForm(); 
-      formMsg.append(note("good", "Lesson updated. It is hidden from learners until you approve it; rebuild the index to apply the change."));
+      resetLessonForm();
+      say("good", "Lesson updated. It is hidden from learners until you approve it; rebuild the index to apply the change.");
     } else {
       await api.addDocument(body);
-      title.value = text.value = topic.value = ""; 
-      formMsg.append(note("good", "Added. It stays hidden from learners until you tick “approved”."));
+      title.value = text.value = topic.value = "";
+      say("good", "Added. It stays hidden from learners until you tick “approved”.");
     }
     refresh();
   } catch (err) { formMsg.append(note("care", err.message)); } } },

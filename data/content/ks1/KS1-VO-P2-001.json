@@ -1,0 +1,609 @@
+{
+  "item_id": "KS1-VO-P2-001",
+  "item_type": "vocabulary_exploration_task",
+  "key_stage": "KS1",
+  "grade_level": "P2",
+  "title": "Weather and What to Wear",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to explore, express and apply ideas",
+    "objectives_paraphrased": [
+      "Say and understand eight weather and clothes words with pictures",
+      "Match words to pictures and sentences",
+      "Use clues to choose the right word"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils learn eight weather and clothes words, three at a time with pictures and short sentences, so they can say what the weather is and what to wear (exploring and applying ideas).",
+    "context": "Hong Kong weather changes often: sunny, rainy, windy or cold. Before school you decide what to wear. These words help you talk about it.",
+    "mode_of_thinking_and_doing": "Thinking: use pictures and clues to find the right word. Doing: click pictures and words to match, solve riddles and finish sentences.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Look at the words, three at a time. Read each picture and its short sentences aloud.",
+        "knowledge_and_skills_used": "Using picture clues; reading short sentences; pronunciation"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Match six words to pictures by clicking.",
+        "knowledge_and_skills_used": "Matching words and pictures"
+      },
+      {
+        "step": 3,
+        "stage": "during",
+        "student_action": "Solve three riddles by clicking the word.",
+        "knowledge_and_skills_used": "Listening and reading for key words"
+      },
+      {
+        "step": 4,
+        "stage": "task",
+        "student_action": "Match each word to its sentence by clicking. This completes your weather and clothes sentences.",
+        "knowledge_and_skills_used": "Using the meaning of a sentence to choose a word"
+      },
+      {
+        "step": 5,
+        "stage": "after",
+        "student_action": "Look at your finished sentences, read them aloud and tick the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "Four finished weather and clothes sentences."
+  },
+  "language_focus": {
+    "vocabulary": [
+      "sunny",
+      "rainy",
+      "windy",
+      "cold",
+      "umbrella",
+      "hat",
+      "jacket",
+      "boots"
+    ],
+    "note": "Words are met with a picture and a sentence first, then practised and used."
+  },
+  "activities": [
+    {
+      "activity_id": "V1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Meet the words",
+      "instruction": "Look at the pictures. Read each word and its sentences aloud.",
+      "display": {
+        "type": "word_cards",
+        "per_page": 3,
+        "words": [
+          {
+            "word_id": "W1",
+            "word": "sunny",
+            "part_of_speech": "adjective",
+            "example_sentences": [
+              "It is sunny at the park.",
+              "We play outside on sunny days."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/sunny.jpg",
+              "emoji": "☀️",
+              "alt": "a sunny day"
+            }
+          },
+          {
+            "word_id": "W2",
+            "word": "rainy",
+            "part_of_speech": "adjective",
+            "example_sentences": [
+              "It is a rainy day today.",
+              "I carry an umbrella on rainy days."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/rainy.jpg",
+              "emoji": "🌧️",
+              "alt": "a rainy day"
+            }
+          },
+          {
+            "word_id": "W3",
+            "word": "windy",
+            "part_of_speech": "adjective",
+            "example_sentences": [
+              "It is windy by the sea.",
+              "My kite flies on windy days."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/windy.jpg",
+              "emoji": "💨",
+              "alt": "a windy day"
+            }
+          },
+          {
+            "word_id": "W4",
+            "word": "cold",
+            "part_of_speech": "adjective",
+            "example_sentences": [
+              "It is cold in the morning.",
+              "The cold milk is in the fridge."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/cold.jpg",
+              "emoji": "🥶",
+              "alt": "a cold day"
+            }
+          },
+          {
+            "word_id": "W5",
+            "word": "umbrella",
+            "part_of_speech": "noun",
+            "example_sentences": [
+              "I take an umbrella when it rains.",
+              "My umbrella is red and yellow."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/umbrella.jpg",
+              "emoji": "☂️",
+              "alt": "an umbrella"
+            }
+          },
+          {
+            "word_id": "W6",
+            "word": "hat",
+            "part_of_speech": "noun",
+            "example_sentences": [
+              "I wear a hat in the sun.",
+              "My hat is on my head."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/hat.jpg",
+              "emoji": "🧢",
+              "alt": "a hat"
+            }
+          },
+          {
+            "word_id": "W7",
+            "word": "jacket",
+            "part_of_speech": "noun",
+            "example_sentences": [
+              "I wear a jacket when it is cold.",
+              "My jacket has two big pockets."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/jacket.jpg",
+              "emoji": "🧥",
+              "alt": "a jacket"
+            }
+          },
+          {
+            "word_id": "W8",
+            "word": "boots",
+            "part_of_speech": "noun",
+            "example_sentences": [
+              "I wear boots on rainy days.",
+              "My red boots are by the door."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/boots.jpg",
+              "emoji": "🥾",
+              "alt": "boots"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "V2",
+      "stage": "during",
+      "kind": "questions",
+      "style": "picture_matching",
+      "title": "Match the word to the picture",
+      "instruction": "Click the picture that matches the word.",
+      "units": [
+        {
+          "unit_id": "M1",
+          "input": "choice",
+          "prompt": "Which picture shows 'sunny'?",
+          "options": [
+            "a sunny day",
+            "a windy day",
+            "a hat"
+          ],
+          "answer": "a sunny day",
+          "explanation": "This is a sunny day.",
+          "option_feedback": {
+            "a windy day": "That picture shows a windy day.",
+            "a hat": "That picture shows a hat."
+          },
+          "picture_options": true,
+          "option_media": {
+            "a sunny day": {
+              "image": "/assets/img/vocab/sunny.jpg",
+              "emoji": "☀️",
+              "alt": "a sunny day"
+            },
+            "a windy day": {
+              "image": "/assets/img/vocab/windy.jpg",
+              "emoji": "💨",
+              "alt": "a windy day"
+            },
+            "a hat": {
+              "image": "/assets/img/vocab/hat.jpg",
+              "emoji": "🧢",
+              "alt": "a hat"
+            }
+          },
+          "example": "We play outside on sunny days."
+        },
+        {
+          "unit_id": "M2",
+          "input": "choice",
+          "prompt": "Which picture shows 'rainy'?",
+          "options": [
+            "a cold day",
+            "a rainy day",
+            "a jacket"
+          ],
+          "answer": "a rainy day",
+          "explanation": "This is a rainy day.",
+          "option_feedback": {
+            "a cold day": "That picture shows a cold day.",
+            "a jacket": "That picture shows a jacket."
+          },
+          "picture_options": true,
+          "option_media": {
+            "a cold day": {
+              "image": "/assets/img/vocab/cold.jpg",
+              "emoji": "🥶",
+              "alt": "a cold day"
+            },
+            "a rainy day": {
+              "image": "/assets/img/vocab/rainy.jpg",
+              "emoji": "🌧️",
+              "alt": "a rainy day"
+            },
+            "a jacket": {
+              "image": "/assets/img/vocab/jacket.jpg",
+              "emoji": "🧥",
+              "alt": "a jacket"
+            }
+          },
+          "example": "I carry an umbrella on rainy days."
+        },
+        {
+          "unit_id": "M3",
+          "input": "choice",
+          "prompt": "Which picture shows 'windy'?",
+          "options": [
+            "an umbrella",
+            "boots",
+            "a windy day"
+          ],
+          "answer": "a windy day",
+          "explanation": "This is a windy day.",
+          "option_feedback": {
+            "an umbrella": "That picture shows an umbrella.",
+            "boots": "That picture shows boots."
+          },
+          "picture_options": true,
+          "option_media": {
+            "an umbrella": {
+              "image": "/assets/img/vocab/umbrella.jpg",
+              "emoji": "☂️",
+              "alt": "an umbrella"
+            },
+            "boots": {
+              "image": "/assets/img/vocab/boots.jpg",
+              "emoji": "🥾",
+              "alt": "boots"
+            },
+            "a windy day": {
+              "image": "/assets/img/vocab/windy.jpg",
+              "emoji": "💨",
+              "alt": "a windy day"
+            }
+          },
+          "example": "My kite flies on windy days."
+        },
+        {
+          "unit_id": "M4",
+          "input": "choice",
+          "prompt": "Which picture shows 'cold'?",
+          "options": [
+            "a cold day",
+            "a hat",
+            "a sunny day"
+          ],
+          "answer": "a cold day",
+          "explanation": "This is a cold day.",
+          "option_feedback": {
+            "a hat": "That picture shows a hat.",
+            "a sunny day": "That picture shows a sunny day."
+          },
+          "picture_options": true,
+          "option_media": {
+            "a cold day": {
+              "image": "/assets/img/vocab/cold.jpg",
+              "emoji": "🥶",
+              "alt": "a cold day"
+            },
+            "a hat": {
+              "image": "/assets/img/vocab/hat.jpg",
+              "emoji": "🧢",
+              "alt": "a hat"
+            },
+            "a sunny day": {
+              "image": "/assets/img/vocab/sunny.jpg",
+              "emoji": "☀️",
+              "alt": "a sunny day"
+            }
+          },
+          "example": "The cold milk is in the fridge."
+        },
+        {
+          "unit_id": "M5",
+          "input": "choice",
+          "prompt": "Which picture shows 'umbrella'?",
+          "options": [
+            "a jacket",
+            "an umbrella",
+            "a rainy day"
+          ],
+          "answer": "an umbrella",
+          "explanation": "This is an umbrella.",
+          "option_feedback": {
+            "a jacket": "That picture shows a jacket.",
+            "a rainy day": "That picture shows a rainy day."
+          },
+          "picture_options": true,
+          "option_media": {
+            "a jacket": {
+              "image": "/assets/img/vocab/jacket.jpg",
+              "emoji": "🧥",
+              "alt": "a jacket"
+            },
+            "an umbrella": {
+              "image": "/assets/img/vocab/umbrella.jpg",
+              "emoji": "☂️",
+              "alt": "an umbrella"
+            },
+            "a rainy day": {
+              "image": "/assets/img/vocab/rainy.jpg",
+              "emoji": "🌧️",
+              "alt": "a rainy day"
+            }
+          },
+          "example": "My umbrella is red and yellow."
+        },
+        {
+          "unit_id": "M6",
+          "input": "choice",
+          "prompt": "Which picture shows 'jacket'?",
+          "options": [
+            "a jacket",
+            "a sunny day",
+            "a cold day"
+          ],
+          "answer": "a jacket",
+          "explanation": "This is a jacket.",
+          "option_feedback": {
+            "a sunny day": "That picture shows a sunny day.",
+            "a cold day": "That picture shows a cold day."
+          },
+          "picture_options": true,
+          "option_media": {
+            "a jacket": {
+              "image": "/assets/img/vocab/jacket.jpg",
+              "emoji": "🧥",
+              "alt": "a jacket"
+            },
+            "a sunny day": {
+              "image": "/assets/img/vocab/sunny.jpg",
+              "emoji": "☀️",
+              "alt": "a sunny day"
+            },
+            "a cold day": {
+              "image": "/assets/img/vocab/cold.jpg",
+              "emoji": "🥶",
+              "alt": "a cold day"
+            }
+          },
+          "example": "My jacket has two big pockets."
+        }
+      ]
+    },
+    {
+      "activity_id": "V3",
+      "stage": "during",
+      "kind": "questions",
+      "style": "riddle",
+      "title": "Riddles",
+      "instruction": "Read the riddle. Click the word.",
+      "units": [
+        {
+          "unit_id": "R1",
+          "input": "choice",
+          "prompt": "You wear me on your head. I keep the sun off. What am I?",
+          "options": [
+            "hat",
+            "boots",
+            "jacket"
+          ],
+          "answer": "hat",
+          "explanation": "It is a hat.",
+          "option_feedback": {
+            "boots": "Boots go on your feet.",
+            "jacket": "A jacket goes on your body."
+          },
+          "example": "I wear a hat in the sun."
+        },
+        {
+          "unit_id": "R2",
+          "input": "choice",
+          "prompt": "You wear us on your feet on rainy days. What am I?",
+          "options": [
+            "hat",
+            "jacket",
+            "boots"
+          ],
+          "answer": "boots",
+          "explanation": "It is boots.",
+          "option_feedback": {
+            "hat": "A hat goes on your head.",
+            "jacket": "A jacket goes on your body."
+          },
+          "example": "I wear boots on rainy days."
+        },
+        {
+          "unit_id": "R3",
+          "input": "choice",
+          "prompt": "The sun is out. It is warm and bright. What is the weather?",
+          "options": [
+            "windy",
+            "sunny",
+            "rainy"
+          ],
+          "answer": "sunny",
+          "explanation": "It is sunny.",
+          "option_feedback": {
+            "rainy": "Rainy means water falls from the sky.",
+            "windy": "Windy means there is a lot of wind."
+          },
+          "example": "It is sunny at the park."
+        }
+      ]
+    },
+    {
+      "activity_id": "V4",
+      "stage": "task",
+      "kind": "questions",
+      "style": "word_sentence_matching",
+      "title": "Match the word to the sentence",
+      "instruction": "Click the word that fits the sentence.",
+      "units": [
+        {
+          "unit_id": "S1",
+          "input": "choice",
+          "prompt": "The sun is out. It is ____.",
+          "options": [
+            "sunny",
+            "rainy",
+            "windy"
+          ],
+          "answer": "sunny",
+          "explanation": "The sentence needs the word sunny.",
+          "option_feedback": {
+            "rainy": "Rainy means water falls from the sky.",
+            "windy": "Windy means there is a lot of wind."
+          },
+          "example": "We play outside on sunny days."
+        },
+        {
+          "unit_id": "S2",
+          "input": "choice",
+          "prompt": "Water falls from the sky. It is ____.",
+          "options": [
+            "rainy",
+            "windy",
+            "sunny"
+          ],
+          "answer": "rainy",
+          "explanation": "The sentence needs the word rainy.",
+          "option_feedback": {
+            "sunny": "Sunny means the sun is out.",
+            "windy": "Windy means there is a lot of wind."
+          },
+          "example": "It is a rainy day today."
+        },
+        {
+          "unit_id": "S3",
+          "input": "choice",
+          "prompt": "I wear it on my head. It is a ____.",
+          "options": [
+            "jacket",
+            "hat",
+            "boots"
+          ],
+          "answer": "hat",
+          "explanation": "The sentence needs the word hat.",
+          "option_feedback": {
+            "boots": "Boots go on your feet.",
+            "jacket": "A jacket goes on your body."
+          },
+          "example": "My hat is on my head."
+        },
+        {
+          "unit_id": "S4",
+          "input": "choice",
+          "prompt": "I wear it on my body when it is cold. It is a ____.",
+          "options": [
+            "jacket",
+            "hat",
+            "boots"
+          ],
+          "answer": "jacket",
+          "explanation": "The sentence needs the word jacket.",
+          "option_feedback": {
+            "hat": "A hat goes on your head.",
+            "boots": "Boots go on your feet."
+          },
+          "example": "My jacket has two big pockets."
+        }
+      ]
+    },
+    {
+      "activity_id": "V5",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can say eight weather and clothes words.",
+        "I can match words, pictures and sentences.",
+        "I can solve riddles."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "My Weather and Clothes Sentences",
+    "lines": [
+      "The sun is out. It is sunny.",
+      "Water falls from the sky. It is rainy.",
+      "I wear it on my head. It is a hat.",
+      "I wear it on my body when it is cold. It is a jacket."
+    ]
+  },
+  "content_version": "1.4",
+  "review_status": "draft_for_teacher_review",
+  "theme": "Weather and what to wear",
+  "feedback": {
+    "self_check_smileys": [
+      "I can say eight weather and clothes words.",
+      "I can match words, pictures and sentences.",
+      "I can solve riddles."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "Everyday topics. Photos should show diverse children and no brand logos or readable personal details."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 2.2.2 (Vocabulary)",
+      "used_for": "words learned in context, with pictures; no out-of-context lists"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: short, meaningful, picture-supported tasks"
+    }
+  ],
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen, tapped or dragged from a word box.",
+    "Replace the emoji pictures with real photos: see web/assets/img/vocab/README.md."
+  ]
+}

@@ -163,7 +163,7 @@
       "stage": "task",
       "kind": "role_play",
       "title": "Role play: The Recycling Day meeting",
-      "instruction": "Choose Mandy or Eddie. The companion plays the other characters. On your turns, choose or type the right words.",
+      "instruction": "Choose Mandy or Eddie. The companion plays the other characters. On your turns, choose the best words.",
       "roles": [
         {
           "role_id": "K",
@@ -291,32 +291,25 @@
         },
         {
           "unit_id": "T3",
-          "input": "fill_blanks",
-          "prompt": "I see your ____, Mandy, but some students have club activities on Fridays.",
-          "answer": [
-            "point"
+          "input": "choice",
+          "prompt": "Eddie wants to disagree politely with Mandy and suggest another day. What does he say?",
+          "options": [
+            "I see your opinion, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?",
+            "I see your idea, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?",
+            "I see your point, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?"
           ],
+          "answer": "I see your point, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?",
           "explanation": "'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.",
-          "allow_typing": true,
-          "accept": [
-            [
-              "point"
-            ]
-          ],
-          "hint": "The phrase is 'I see your ____, but ...'.",
-          "mistakes": {
-            "opinion": "'I see your opinion' is not the fixed phrase. We say 'I see your point'.",
-            "view": "'I see your view' is understandable, but the usual phrase for disagreeing politely is 'I see your point'.",
-            "idea": "'I see your idea' is not the fixed phrase. We say 'I see your point'."
+          "option_feedback": {
+            "I see your opinion, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?": "'I see your opinion' is not the fixed phrase. We say 'I see your point'.",
+            "I see your idea, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?": "'I see your idea' is not the fixed phrase. We say 'I see your point'."
           },
           "example": "I see your point, but I think we need more time.",
           "feedback": {
-            "correct": "Correct! The answer is **point**.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time.",
+            "correct": "Correct! The answer is **I see your point, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?**\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time.",
             "wrong": {
-              "_any": "Not correct. The answer is **point**.\nThink about the fixed phrase for disagreeing politely.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time.",
-              "opinion": "Not correct. The answer is **point**.\n'I see your opinion' is not the fixed phrase. We say 'I see your point'.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time.",
-              "view": "Not correct. The answer is **point**.\n'I see your view' is understandable, but the usual phrase for disagreeing politely is 'I see your point'.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time.",
-              "idea": "Not correct. The answer is **point**.\n'I see your idea' is not the fixed phrase. We say 'I see your point'.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time."
+              "I see your opinion, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?": "Not correct. The answer is **I see your point, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?**\n'I see your opinion' is not the fixed phrase. We say 'I see your point'.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time.",
+              "I see your idea, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?": "Not correct. The answer is **I see your point, Mandy, but some students have club activities on Fridays. Shall we choose Thursday instead?**\n'I see your idea' is not the fixed phrase. We say 'I see your point'.\n'I see your point, but ...' is a fixed phrase for disagreeing politely. It shows that you understood the other person's opinion.\nExample: I see your point, but I think we need more time."
             }
           }
         },
@@ -346,32 +339,25 @@
         },
         {
           "unit_id": "T7",
-          "input": "fill_blanks",
-          "prompt": "I suggest ____ paper, cans and plastic bottles, because they are easy to recycle.",
-          "answer": [
-            "collecting"
+          "input": "choice",
+          "prompt": "Eddie wants to suggest what to collect and give a reason. What does he say?",
+          "options": [
+            "I suggest to collect paper, cans and plastic bottles, because they are easy to recycle.",
+            "I suggest collecting paper, cans and plastic bottles, because they are easy to recycle.",
+            "I suggest collect paper, cans and plastic bottles, because they are easy to recycle."
           ],
+          "answer": "I suggest collecting paper, cans and plastic bottles, because they are easy to recycle.",
           "explanation": "After 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.",
-          "allow_typing": true,
-          "accept": [
-            [
-              "collecting"
-            ]
-          ],
-          "hint": "Use the -ing form of 'collect'.",
-          "mistakes": {
-            "collect": "After 'suggest' we need the -ing form, not the base form.",
-            "to collect": "We do not use 'to' after 'suggest'. We use the -ing form.",
-            "collected": "'Collected' is the past tense. A suggestion for the future uses the -ing form."
+          "option_feedback": {
+            "I suggest to collect paper, cans and plastic bottles, because they are easy to recycle.": "We do not use 'to' after 'suggest'. We use the -ing form.",
+            "I suggest collect paper, cans and plastic bottles, because they are easy to recycle.": "After 'suggest' we need the -ing form, not the base form."
           },
           "example": "I suggest meeting at the school gate.",
           "feedback": {
-            "correct": "Correct! The answer is **collecting**.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate.",
+            "correct": "Correct! The answer is **I suggest collecting paper, cans and plastic bottles, because they are easy to recycle.**\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate.",
             "wrong": {
-              "_any": "Not correct. The answer is **collecting**.\nThink about the verb form that follows 'suggest'.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate.",
-              "collect": "Not correct. The answer is **collecting**.\nAfter 'suggest' we need the -ing form, not the base form.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate.",
-              "to collect": "Not correct. The answer is **collecting**.\nWe do not use 'to' after 'suggest'. We use the -ing form.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate.",
-              "collected": "Not correct. The answer is **collecting**.\n'Collected' is the past tense. A suggestion for the future uses the -ing form.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate."
+              "I suggest to collect paper, cans and plastic bottles, because they are easy to recycle.": "Not correct. The answer is **I suggest collecting paper, cans and plastic bottles, because they are easy to recycle.**\nWe do not use 'to' after 'suggest'. We use the -ing form.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate.",
+              "I suggest collect paper, cans and plastic bottles, because they are easy to recycle.": "Not correct. The answer is **I suggest collecting paper, cans and plastic bottles, because they are easy to recycle.**\nAfter 'suggest' we need the -ing form, not the base form.\nAfter 'suggest' we use the -ing form of the verb: 'I suggest collecting ...'.\nExample: I suggest meeting at the school gate."
             }
           }
         },

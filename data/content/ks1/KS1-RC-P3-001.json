@@ -1,0 +1,274 @@
+{
+  "item_id": "KS1-RC-P3-001",
+  "item_type": "reading_comprehension_task",
+  "key_stage": "KS1",
+  "grade_level": "P3",
+  "title": "Mia's Rainy Day",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to provide or find out, interpret and use information",
+    "objectives_paraphrased": [
+      "Find specific information in a short story using picture and context clues",
+      "Put events in the right order and work out how a character feels and why",
+      "Use information from the story to make a story map"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils read a short story to find out what Mia does on a rainy day, then use the information to make a story map (finding out, interpreting and using information).",
+    "context": "Rainy days are common in Hong Kong. You walk to school in the rain and may see a small animal that needs help. A story map helps you remember what happens and how a character feels.",
+    "mode_of_thinking_and_doing": "Thinking: predict from the title and pictures, find facts, order events, work out a feeling and its reason. Doing: answer questions and build the story map.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Look at the title and the pictures. Think about what the story is about.",
+        "knowledge_and_skills_used": "Predicting from pictures; using experience of rainy days; vocabulary: rainy, umbrella, towel"
+      },
+      {
+        "step": 2,
+        "stage": "before",
+        "student_action": "Read the story and the word help.",
+        "knowledge_and_skills_used": "Reading short sentences; picture and context clues for new words"
+      },
+      {
+        "step": 3,
+        "stage": "during",
+        "student_action": "Answer two questions: a colour question and a true or false question. The story stays on the screen.",
+        "knowledge_and_skills_used": "Finding specific information; checking a detail"
+      },
+      {
+        "step": 4,
+        "stage": "task",
+        "student_action": "Make a story map: put three events in order, then tap words into the boxes to say how Mia feels and why.",
+        "knowledge_and_skills_used": "Sequencing events; inferring a feeling and its reason; using words from the text"
+      },
+      {
+        "step": 5,
+        "stage": "after",
+        "student_action": "Look at your finished story map, read it aloud and do the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A story map: three events in order, and how Mia feels and why."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Simple present tense to tell a story",
+      "Time and place words: today, on the way, under a tree"
+    ],
+    "vocabulary": [
+      "rainy",
+      "umbrella",
+      "cat",
+      "wet",
+      "cold",
+      "towel",
+      "warm",
+      "teacher"
+    ],
+    "note": "Language is met in context first (dialogue, story, picture words), then practised and used."
+  },
+  "activities": [
+    {
+      "activity_id": "C1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the story",
+      "instruction": "Look at the pictures. Read the story. Point to each sentence as you read.",
+      "display": {
+        "type": "passage",
+        "title": "Mia's Rainy Day",
+        "text": "Today is Monday. It is a rainy day. Mia takes her yellow umbrella to school. On the way, she sees a small cat under a tree. The cat is wet and cold. Mia does not touch the cat. She tells her teacher. Mr Lee from the animal centre comes with a big dry towel. He takes the cat to a warm room. Mia feels happy. She tells her mum, 'I helped a cat today!'",
+        "vocabulary_support": [
+          {
+            "word": "umbrella",
+            "meaning": "something we hold over our head when it rains"
+          },
+          {
+            "word": "wet",
+            "meaning": "covered with water"
+          },
+          {
+            "word": "towel",
+            "meaning": "a soft cloth that dries us"
+          },
+          {
+            "word": "warm",
+            "meaning": "a little hot, not cold"
+          }
+        ],
+        "pictures": [
+          {
+            "emoji": "👧☂️🌧️",
+            "alt": "Mia walks to school in the rain with a yellow umbrella"
+          },
+          {
+            "emoji": "🐱🌳💧",
+            "alt": "A small wet cat sits under a tree"
+          },
+          {
+            "emoji": "🧑🧻🐱",
+            "alt": "Mr Lee wraps the cat in a big dry towel"
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "C2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Answer the questions",
+      "instruction": "Look at the story. Then answer.",
+      "reference": "C1",
+      "units": [
+        {
+          "unit_id": "Q1",
+          "input": "choice",
+          "prompt": "What colour is Mia's umbrella?",
+          "options": [
+            "red",
+            "yellow",
+            "blue"
+          ],
+          "answer": "yellow",
+          "explanation": "The story says: 'Mia takes her yellow umbrella to school.'",
+          "option_feedback": {
+            "red": "The story says yellow, not red.",
+            "blue": "The story says yellow, not blue."
+          },
+          "example": "Look for the colour word next to 'umbrella'."
+        },
+        {
+          "unit_id": "Q2",
+          "input": "choice",
+          "prompt": "True or false? Mia touches the cat.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": "False",
+          "explanation": "The story says: 'Mia does not touch the cat.' She tells her teacher.",
+          "option_feedback": {
+            "True": "The story says Mia does not touch the cat. She tells her teacher instead."
+          },
+          "example": "'Mia does not touch the cat' means she keeps her hands away."
+        }
+      ]
+    },
+    {
+      "activity_id": "C3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Make a story map",
+      "instruction": "Use the story to build your story map. The story stays on the screen.",
+      "reference": "C1",
+      "units": [
+        {
+          "unit_id": "Q3",
+          "input": "order_items",
+          "prompt": "Put the events in order. Tap them from first to last.",
+          "items": [
+            {
+              "label": "A",
+              "text": "Mr Lee takes the cat to a warm room."
+            },
+            {
+              "label": "B",
+              "text": "Mia sees a cat under a tree."
+            },
+            {
+              "label": "C",
+              "text": "Mia tells her teacher."
+            }
+          ],
+          "answer_order": [
+            "B",
+            "C",
+            "A"
+          ],
+          "explanation": "First Mia sees the cat. Then she tells her teacher. Last, Mr Lee takes the cat to a warm room.",
+          "example": "Words like 'then' and 'last' show the order."
+        },
+        {
+          "unit_id": "Q4",
+          "input": "fill_blanks",
+          "prompt": "Finish the sentence: Mia feels ____ because she ____ the cat.",
+          "answer": [
+            "happy",
+            "helped"
+          ],
+          "word_box": [
+            "happy",
+            "sad",
+            "helped",
+            "touched"
+          ],
+          "blank_feedback": {
+            "sad": "Mia is not sad. The story says: 'Mia feels happy.'",
+            "touched": "Mia does not touch the cat. She tells her teacher."
+          },
+          "explanation": "Mia feels happy because she helped the cat. The cat is safe now.",
+          "example": "I feel happy because I helped my friend."
+        }
+      ]
+    },
+    {
+      "activity_id": "C4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can find facts in a story.",
+        "I can put events in order.",
+        "I can say how a character feels and why."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "Mia's Story Map",
+    "lines": [
+      "1. Mia sees a small cat under a tree.",
+      "2. Mia tells her teacher.",
+      "3. Mr Lee takes the cat to a warm room.",
+      "Mia feels happy because she helped the cat."
+    ]
+  },
+  "content_version": "1.3",
+  "review_status": "draft_for_teacher_review",
+  "module": "Me, My Family and Friends",
+  "unit": "Making Friends",
+  "feedback": {
+    "self_check_smileys": [
+      "I can find facts in a story.",
+      "I can put events in order.",
+      "I can say how a character feels and why."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "The story models safe behaviour: Mia does not touch an unknown animal and tells a trusted adult. The ending is warm and positive."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: basic reading skills, picture clues, meaningful tasks"
+    },
+    {
+      "source": "ELCG 2025, Section 3.3.5",
+      "used_for": "values education: care and responsibility through a short story"
+    }
+  ],
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen or tapped (P1-P3).",
+    "Reference material stays visible beside the questions that need it.",
+    "Feedback is composed by grade (P1 very short; P2 short + one example; P3 clear + example)."
+  ]
+}

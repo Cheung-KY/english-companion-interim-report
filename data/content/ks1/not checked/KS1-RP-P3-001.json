@@ -1,0 +1,422 @@
+{
+  "item_id": "KS1-RP-P3-001",
+  "item_type": "role_play_scenario",
+  "key_stage": "KS1",
+  "grade_level": "P3",
+  "module": "Me, My Family and Friends",
+  "unit": "Celebrations",
+  "title": "Come to My Party",
+  "learning_targets": {
+    "strand": "Interpersonal Strand",
+    "target_wording_from_guide": "to get things done",
+    "objectives_paraphrased": [
+      "Accept an invitation politely",
+      "Ask about time and place, and offer help"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils find out party details and reply politely.",
+    "context": "A classmate invites you to a birthday party.",
+    "mode_of_thinking_and_doing": "Thinking: choose the right question. Doing: act out the talk.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Read the invitation talk.",
+        "knowledge_and_skills_used": "Wh- questions; polite replies"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Match questions with what you want to know.",
+        "knowledge_and_skills_used": "Wh- questions; polite replies"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Act out the invitation.",
+        "knowledge_and_skills_used": "Wh- questions; polite replies"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Tick what you can do.",
+        "knowledge_and_skills_used": "Self-assessment"
+      }
+    ],
+    "product": "A completed invitation talk."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Would you like to ...?",
+      "What time / Where ...?",
+      "Shall I ...?"
+    ],
+    "vocabulary": [
+      "party",
+      "invite",
+      "bring",
+      "juice",
+      "Saturday"
+    ],
+    "note": "Language is met in context first, then practised and used."
+  },
+  "feedback": {
+    "self_check_smileys": [
+      "I can reply politely.",
+      "I can ask about a party."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "A story party. No personal dates or addresses are asked."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: meaningful and motivating tasks"
+    }
+  ],
+  "review_status": "draft_for_teacher_review",
+  "content_version": "1.0",
+  "activities": [
+    {
+      "activity_id": "D1",
+      "stage": "before",
+      "kind": "read",
+      "title": "A party talk",
+      "instruction": "Read the talk. Look for the questions.",
+      "display": {
+        "type": "dialogue",
+        "turns": [
+          {
+            "turn": 1,
+            "speaker": "May",
+            "line": "Would you like to come to my party?"
+          },
+          {
+            "turn": 2,
+            "speaker": "Ken",
+            "line": "Yes, I would love to. What time is it?"
+          },
+          {
+            "turn": 3,
+            "speaker": "May",
+            "line": "It is at three o'clock."
+          },
+          {
+            "turn": 4,
+            "speaker": "Ken",
+            "line": "Shall I bring some fruit?"
+          },
+          {
+            "turn": 5,
+            "speaker": "May",
+            "line": "Yes, please!"
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "D2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Choose the question",
+      "instruction": "Choose the best question.",
+      "reference": "D1",
+      "units": [
+        {
+          "unit_id": "O1",
+          "input": "choice",
+          "prompt": "You want to know the time.",
+          "options": [
+            "Where is it?",
+            "What time is it?"
+          ],
+          "answer": "What time is it?",
+          "explanation": "'What time' asks about time.",
+          "option_feedback": {
+            "Where is it?": "This asks about the place."
+          },
+          "example": "What time is lunch?",
+          "feedback": {
+            "correct": "Correct! The answer is **What time is it?**\n'What time' asks about time.\nExample: What time is lunch?",
+            "wrong": {
+              "Where is it?": "Not correct. The answer is **What time is it?**\nThis asks about the place.\n'What time' asks about time.\nExample: What time is lunch?"
+            }
+          }
+        },
+        {
+          "unit_id": "O2",
+          "input": "choice",
+          "prompt": "You want to help with food.",
+          "options": [
+            "Shall I bring some fruit?",
+            "Do you bring some fruit?"
+          ],
+          "answer": "Shall I bring some fruit?",
+          "explanation": "'Shall I' offers to do something.",
+          "option_feedback": {
+            "Do you bring some fruit?": "This does not offer help."
+          },
+          "example": "Shall I carry the bag?",
+          "feedback": {
+            "correct": "Correct! The answer is **Shall I bring some fruit?**\n'Shall I' offers to do something.\nExample: Shall I carry the bag?",
+            "wrong": {
+              "Do you bring some fruit?": "Not correct. The answer is **Shall I bring some fruit?**\nThis does not offer help.\n'Shall I' offers to do something.\nExample: Shall I carry the bag?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "D3",
+      "stage": "task",
+      "kind": "role_play",
+      "title": "Role play: Come to my party",
+      "instruction": "Choose Amy or Ben. On your turns, choose the best words.",
+      "reference": "D1",
+      "roles": [
+        {
+          "role_id": "T",
+          "name": "Tom",
+          "description": "the birthday boy",
+          "learner_role": false
+        },
+        {
+          "role_id": "A",
+          "name": "Amy",
+          "description": "a friend who can come",
+          "learner_role": true
+        },
+        {
+          "role_id": "B",
+          "name": "Ben",
+          "description": "a friend who asks about the party",
+          "learner_role": true
+        }
+      ],
+      "units": [
+        {
+          "unit_id": "T1",
+          "input": "choice",
+          "prompt": "Tom invites you. You can go.",
+          "options": [
+            "Yes, I love. Thank you!",
+            "Yes, I would love to. Thank you!",
+            "No, I would not. Go away!"
+          ],
+          "answer": "Yes, I would love to. Thank you!",
+          "explanation": "'I would love to' accepts politely.",
+          "option_feedback": {
+            "Yes, I love. Thank you!": "We say 'I would love to'.",
+            "No, I would not. Go away!": "This is not polite."
+          },
+          "example": "Yes, I would love to come.",
+          "feedback": {
+            "correct": "Correct! The answer is **Yes, I would love to. Thank you!**\n'I would love to' accepts politely.\nExample: Yes, I would love to come.",
+            "wrong": {
+              "Yes, I love. Thank you!": "Not correct. The answer is **Yes, I would love to. Thank you!**\nWe say 'I would love to'.\n'I would love to' accepts politely.\nExample: Yes, I would love to come.",
+              "No, I would not. Go away!": "Not correct. The answer is **Yes, I would love to. Thank you!**\nThis is not polite.\n'I would love to' accepts politely.\nExample: Yes, I would love to come."
+            }
+          }
+        },
+        {
+          "unit_id": "T2",
+          "input": "choice",
+          "prompt": "Ask Tom about the time.",
+          "options": [
+            "What time does the party start?",
+            "What time do the party start?",
+            "Where does the party start?"
+          ],
+          "answer": "What time does the party start?",
+          "explanation": "'What time' asks about the time.",
+          "option_feedback": {
+            "What time do the party start?": "'The party' takes 'does'.",
+            "Where does the party start?": "'Where' asks about a place."
+          },
+          "example": "What time does school start?",
+          "feedback": {
+            "correct": "Correct! The answer is **What time does the party start?**\n'What time' asks about the time.\nExample: What time does school start?",
+            "wrong": {
+              "What time do the party start?": "Not correct. The answer is **What time does the party start?**\n'The party' takes 'does'.\n'What time' asks about the time.\nExample: What time does school start?",
+              "Where does the party start?": "Not correct. The answer is **What time does the party start?**\n'Where' asks about a place.\n'What time' asks about the time.\nExample: What time does school start?"
+            }
+          }
+        },
+        {
+          "unit_id": "T3",
+          "input": "choice",
+          "prompt": "Ask Tom about the place.",
+          "options": [
+            "When is the party?",
+            "Who is the party?",
+            "Where is the party?"
+          ],
+          "answer": "Where is the party?",
+          "explanation": "'Where' asks about a place.",
+          "option_feedback": {
+            "When is the party?": "'When' asks about time.",
+            "Who is the party?": "'Who' asks about a person."
+          },
+          "example": "Where is the library?",
+          "feedback": {
+            "correct": "Correct! The answer is **Where is the party?**\n'Where' asks about a place.\nExample: Where is the library?",
+            "wrong": {
+              "When is the party?": "Not correct. The answer is **Where is the party?**\n'When' asks about time.\n'Where' asks about a place.\nExample: Where is the library?",
+              "Who is the party?": "Not correct. The answer is **Where is the party?**\n'Who' asks about a person.\n'Where' asks about a place.\nExample: Where is the library?"
+            }
+          }
+        },
+        {
+          "unit_id": "T4",
+          "input": "choice",
+          "prompt": "Offer to take a drink.",
+          "options": [
+            "Give me some juice.",
+            "Shall I bring some juice?",
+            "Shall I brought some juice?"
+          ],
+          "answer": "Shall I bring some juice?",
+          "explanation": "'Shall I ...?' offers help.",
+          "option_feedback": {
+            "Give me some juice.": "This asks for juice.",
+            "Shall I brought some juice?": "Use 'bring' after 'Shall I'."
+          },
+          "example": "Shall I open the door?",
+          "feedback": {
+            "correct": "Correct! The answer is **Shall I bring some juice?**\n'Shall I ...?' offers help.\nExample: Shall I open the door?",
+            "wrong": {
+              "Give me some juice.": "Not correct. The answer is **Shall I bring some juice?**\nThis asks for juice.\n'Shall I ...?' offers help.\nExample: Shall I open the door?",
+              "Shall I brought some juice?": "Not correct. The answer is **Shall I bring some juice?**\nUse 'bring' after 'Shall I'.\n'Shall I ...?' offers help.\nExample: Shall I open the door?"
+            }
+          }
+        },
+        {
+          "unit_id": "T5",
+          "input": "choice",
+          "prompt": "Say goodbye before the party.",
+          "options": [
+            "See you on Saturday, Tom!",
+            "See you in Saturday, Tom!",
+            "Nice to meet you, Tom!"
+          ],
+          "answer": "See you on Saturday, Tom!",
+          "explanation": "Use 'on' before a day.",
+          "option_feedback": {
+            "See you in Saturday, Tom!": "We say 'on' with days.",
+            "Nice to meet you, Tom!": "This is for first meetings."
+          },
+          "example": "See you on Monday!",
+          "feedback": {
+            "correct": "Correct! The answer is **See you on Saturday, Tom!**\nUse 'on' before a day.\nExample: See you on Monday!",
+            "wrong": {
+              "See you in Saturday, Tom!": "Not correct. The answer is **See you on Saturday, Tom!**\nWe say 'on' with days.\nUse 'on' before a day.\nExample: See you on Monday!",
+              "Nice to meet you, Tom!": "Not correct. The answer is **See you on Saturday, Tom!**\nThis is for first meetings.\nUse 'on' before a day.\nExample: See you on Monday!"
+            }
+          }
+        }
+      ],
+      "script": [
+        {
+          "turn": 1,
+          "role": "T",
+          "line": "Hi! Would you like to come to my birthday party?",
+          "function": "inviting and replying"
+        },
+        {
+          "turn": 2,
+          "role": "A",
+          "line": "Yes, I would love to. Thank you!",
+          "function": "inviting and replying",
+          "unit_id": "T1"
+        },
+        {
+          "turn": 3,
+          "role": "T",
+          "line": "Great! It is on Saturday.",
+          "function": "inviting and replying"
+        },
+        {
+          "turn": 4,
+          "role": "B",
+          "line": "What time does the party start?",
+          "function": "inviting and replying",
+          "unit_id": "T2"
+        },
+        {
+          "turn": 5,
+          "role": "T",
+          "line": "It starts at two o'clock.",
+          "function": "inviting and replying"
+        },
+        {
+          "turn": 6,
+          "role": "A",
+          "line": "Where is the party?",
+          "function": "inviting and replying",
+          "unit_id": "T3"
+        },
+        {
+          "turn": 7,
+          "role": "T",
+          "line": "It is in the club house.",
+          "function": "inviting and replying"
+        },
+        {
+          "turn": 8,
+          "role": "B",
+          "line": "Shall I bring some juice?",
+          "function": "inviting and replying",
+          "unit_id": "T4"
+        },
+        {
+          "turn": 9,
+          "role": "T",
+          "line": "Yes, please. That is very kind.",
+          "function": "inviting and replying"
+        },
+        {
+          "turn": 10,
+          "role": "A",
+          "line": "See you on Saturday, Tom!",
+          "function": "inviting and replying",
+          "unit_id": "T5"
+        }
+      ]
+    },
+    {
+      "activity_id": "D4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can accept an invitation.",
+        "I can ask about time and place.",
+        "I can offer to help."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "Our Party Talk",
+    "lines": [
+      "Amy: Yes, I would love to. Thank you!",
+      "Ben: What time does the party start?",
+      "Amy: Where is the party?",
+      "Ben: Shall I bring some juice?",
+      "Amy: See you on Saturday, Tom!"
+    ]
+  },
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen or tapped (P1-P3)."
+  ]
+}

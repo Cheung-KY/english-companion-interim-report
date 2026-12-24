@@ -1,0 +1,321 @@
+{
+  "item_id": "KS1-RC-P1-001",
+  "item_type": "reading_comprehension_task",
+  "key_stage": "KS1",
+  "grade_level": "P1",
+  "module": "Me, My Family and Friends",
+  "unit": "Playing Together",
+  "title": "Sam's Red Ball",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to provide or find out, interpret and use information",
+    "objectives_paraphrased": [
+      "Find facts in a short story",
+      "Put story events in order"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils read to find Sam's ball.",
+    "context": "Children play with balls in parks.",
+    "mode_of_thinking_and_doing": "Thinking: find and order facts. Doing: make a story map.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Look at the pictures and read.",
+        "knowledge_and_skills_used": "Picture clues; short sentences"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Answer questions about the story.",
+        "knowledge_and_skills_used": "Picture clues; short sentences"
+      },
+      {
+        "step": 3,
+        "stage": "task",
+        "student_action": "Put the story in order.",
+        "knowledge_and_skills_used": "Picture clues; short sentences"
+      },
+      {
+        "step": 4,
+        "stage": "after",
+        "student_action": "Tick what you can do.",
+        "knowledge_and_skills_used": "Self-assessment"
+      }
+    ],
+    "product": "A story map of three events."
+  },
+  "language_focus": {
+    "grammar_items": [
+      "Simple present tense"
+    ],
+    "vocabulary": [
+      "ball",
+      "park",
+      "tree",
+      "dog",
+      "happy"
+    ],
+    "note": "Language is met in context first, then practised and used."
+  },
+  "feedback": {
+    "self_check_smileys": [
+      "I can find the facts.",
+      "I can order the story."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "A friendly story with no danger."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: meaningful and motivating tasks"
+    }
+  ],
+  "review_status": "draft_for_teacher_review",
+  "content_version": "1.0",
+  "activities": [
+    {
+      "activity_id": "C1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Read the story",
+      "instruction": "Look and read the story.",
+      "display": {
+        "type": "passage",
+        "title": "Sam's Red Ball",
+        "text": "Sam has a red ball. He plays in the park. The ball rolls under a tree. A dog finds the ball. Sam says, 'Thank you!' Sam is very happy.",
+        "vocabulary_support": [
+          {
+            "word": "rolls",
+            "meaning": "goes round and round"
+          },
+          {
+            "word": "finds",
+            "meaning": "sees a lost thing"
+          }
+        ],
+        "pictures": [
+          {
+            "emoji": "👦🔴",
+            "alt": "Sam holds a red ball"
+          },
+          {
+            "emoji": "🌳🔴",
+            "alt": "The ball is under a tree"
+          },
+          {
+            "emoji": "🐶🔴",
+            "alt": "A dog finds the ball"
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "C2",
+      "stage": "during",
+      "kind": "questions",
+      "title": "Answer the questions",
+      "instruction": "Read and choose the answer.",
+      "reference": "C1",
+      "units": [
+        {
+          "unit_id": "Q1",
+          "input": "choice",
+          "prompt": "What colour is the ball?",
+          "options": [
+            "blue",
+            "red",
+            "green"
+          ],
+          "answer": "red",
+          "explanation": "Sam has a red ball.",
+          "option_feedback": {
+            "blue": "Sam's ball is not blue.",
+            "green": "Sam's ball is not green."
+          },
+          "example": "The leaf is green.",
+          "feedback": {
+            "correct": "Correct! **red**\nSam has a red ball.\nThe leaf is green.",
+            "wrong": {
+              "blue": "Not correct. **red**\nSam's ball is not blue.\nSam has a red ball.\nThe leaf is green.",
+              "green": "Not correct. **red**\nSam's ball is not green.\nSam has a red ball.\nThe leaf is green."
+            }
+          }
+        },
+        {
+          "unit_id": "Q2",
+          "input": "choice",
+          "prompt": "Where does Sam play?",
+          "options": [
+            "in the park",
+            "at home",
+            "at school"
+          ],
+          "answer": "in the park",
+          "explanation": "He plays in the park.",
+          "option_feedback": {
+            "at home": "Sam is not at home.",
+            "at school": "Sam is not at school."
+          },
+          "example": "May plays at home.",
+          "feedback": {
+            "correct": "Correct! **in the park**\nHe plays in the park.\nMay plays at home.",
+            "wrong": {
+              "at home": "Not correct. **in the park**\nSam is not at home.\nHe plays in the park.\nMay plays at home.",
+              "at school": "Not correct. **in the park**\nSam is not at school.\nHe plays in the park.\nMay plays at home."
+            }
+          }
+        },
+        {
+          "unit_id": "Q3",
+          "input": "choice",
+          "prompt": "Who finds the ball?",
+          "options": [
+            "a cat",
+            "a bird",
+            "a dog"
+          ],
+          "answer": "a dog",
+          "explanation": "A dog finds the ball.",
+          "option_feedback": {
+            "a cat": "There is no cat here.",
+            "a bird": "There is no bird here."
+          },
+          "example": "A girl finds her bag.",
+          "feedback": {
+            "correct": "Correct! **a dog**\nA dog finds the ball.\nA girl finds her bag.",
+            "wrong": {
+              "a cat": "Not correct. **a dog**\nThere is no cat here.\nA dog finds the ball.\nA girl finds her bag.",
+              "a bird": "Not correct. **a dog**\nThere is no bird here.\nA dog finds the ball.\nA girl finds her bag."
+            }
+          }
+        },
+        {
+          "unit_id": "Q4",
+          "input": "choice",
+          "prompt": "How does Sam feel?",
+          "options": [
+            "sad",
+            "happy",
+            "angry"
+          ],
+          "answer": "happy",
+          "explanation": "Sam is very happy.",
+          "option_feedback": {
+            "sad": "Sam gets his ball back.",
+            "angry": "Sam says, 'Thank you!'"
+          },
+          "example": "I am happy today.",
+          "feedback": {
+            "correct": "Correct! **happy**\nSam is very happy.\nI am happy today.",
+            "wrong": {
+              "sad": "Not correct. **happy**\nSam gets his ball back.\nSam is very happy.\nI am happy today.",
+              "angry": "Not correct. **happy**\nSam says, 'Thank you!'\nSam is very happy.\nI am happy today."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "C3",
+      "stage": "task",
+      "kind": "questions",
+      "title": "Make a story map",
+      "instruction": "Put the words in order.",
+      "reference": "C1",
+      "units": [
+        {
+          "unit_id": "M1",
+          "input": "order",
+          "prompt": "What happens first?",
+          "tiles": [
+            "plays.",
+            "Sam"
+          ],
+          "answer": "Sam plays.",
+          "explanation": "First, Sam plays in the park.",
+          "example": "May runs.",
+          "feedback": {
+            "correct": "Correct! **Sam plays.**\nFirst, Sam plays in the park.\nMay runs.",
+            "wrong": {
+              "_any": "Not correct. **Sam plays.**\nFirst, Sam plays in the park.\nMay runs."
+            }
+          }
+        },
+        {
+          "unit_id": "M2",
+          "input": "order",
+          "prompt": "What happens next?",
+          "tiles": [
+            "ball",
+            "The",
+            "rolls."
+          ],
+          "answer": "The ball rolls.",
+          "explanation": "Then the ball rolls away.",
+          "example": "The car stops.",
+          "feedback": {
+            "correct": "Correct! **The ball rolls.**\nThen the ball rolls away.\nThe car stops.",
+            "wrong": {
+              "_any": "Not correct. **The ball rolls.**\nThen the ball rolls away.\nThe car stops."
+            }
+          }
+        },
+        {
+          "unit_id": "M3",
+          "input": "order",
+          "prompt": "What happens last?",
+          "tiles": [
+            "finds",
+            "it.",
+            "A",
+            "dog"
+          ],
+          "answer": "A dog finds it.",
+          "explanation": "Last, a dog finds it.",
+          "example": "A boy sees it.",
+          "feedback": {
+            "correct": "Correct! **A dog finds it.**\nLast, a dog finds it.\nA boy sees it.",
+            "wrong": {
+              "_any": "Not correct. **A dog finds it.**\nLast, a dog finds it.\nA boy sees it."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "C4",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can read the story.",
+        "I can find the facts.",
+        "I can order the story."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "My Story Map",
+    "lines": [
+      "Sam plays in the park.",
+      "The ball rolls under a tree.",
+      "A dog finds the ball."
+    ]
+  },
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen or tapped (P1-P3)."
+  ]
+}

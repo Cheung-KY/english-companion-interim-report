@@ -1,0 +1,563 @@
+{
+  "item_id": "KS1-VO-P1-001",
+  "item_type": "vocabulary_exploration_task",
+  "key_stage": "KS1",
+  "grade_level": "P1",
+  "title": "My School Bag Picture Words",
+  "learning_targets": {
+    "strand": "Knowledge Strand",
+    "target_wording_from_guide": "to explore, express and apply ideas",
+    "objectives_paraphrased": [
+      "Say and understand six school-bag words with pictures",
+      "Match words and pictures",
+      "Click the right word for a picture"
+    ]
+  },
+  "task_features": {
+    "purpose": "Pupils learn six school-bag words, one at a time with a picture and a short sentence, so they can name the things they use every day (exploring and applying ideas).",
+    "context": "It is the first weeks of Primary 1. You pack and unpack your school bag every day. Picture words help you remember the names of the things in your bag.",
+    "mode_of_thinking_and_doing": "Thinking: look at the picture, guess the word and solve riddles. Doing: click the right picture or word.",
+    "process": [
+      {
+        "step": 1,
+        "stage": "before",
+        "student_action": "Look at each word, one at a time. Read the picture and the short sentence aloud.",
+        "knowledge_and_skills_used": "Using picture clues; reading a short sentence; pronunciation"
+      },
+      {
+        "step": 2,
+        "stage": "during",
+        "student_action": "Match each word to its picture by clicking.",
+        "knowledge_and_skills_used": "Matching words and pictures"
+      },
+      {
+        "step": 3,
+        "stage": "during",
+        "student_action": "Solve three simple riddles by clicking the word.",
+        "knowledge_and_skills_used": "Listening and reading for key words"
+      },
+      {
+        "step": 4,
+        "stage": "task",
+        "student_action": "Look at a picture and click the right word. This completes your picture word set.",
+        "knowledge_and_skills_used": "Linking a picture to its word"
+      },
+      {
+        "step": 5,
+        "stage": "after",
+        "student_action": "Tick the self-check.",
+        "knowledge_and_skills_used": "Speaking aloud; self-assessment"
+      }
+    ],
+    "product": "A Picture Word Set: six school-bag words with their pictures and sentences."
+  },
+  "language_focus": {
+    "vocabulary": [
+      "bag",
+      "book",
+      "pencil",
+      "ruler",
+      "crayon",
+      "lunch box"
+    ],
+    "note": "Words are met with a picture and a sentence first, then practised and used."
+  },
+  "activities": [
+    {
+      "activity_id": "V1",
+      "stage": "before",
+      "kind": "read",
+      "title": "Meet the words",
+      "instruction": "Look at the picture. Read the word and the sentence.",
+      "display": {
+        "type": "word_cards",
+        "per_page": 1,
+        "words": [
+          {
+            "word_id": "W1",
+            "word": "bag",
+            "part_of_speech": "noun",
+            "example_sentences": [
+              "I put books in my bag."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/bag.jpg",
+              "emoji": "🎒",
+              "alt": "a bag"
+            }
+          },
+          {
+            "word_id": "W2",
+            "word": "book",
+            "part_of_speech": "noun",
+            "example_sentences": [
+              "I read stories in my book."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/book.jpg",
+              "emoji": "📖",
+              "alt": "a book"
+            }
+          },
+          {
+            "word_id": "W3",
+            "word": "pencil",
+            "part_of_speech": "noun",
+            "example_sentences": [
+              "I write with a pencil."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/pencil.jpg",
+              "emoji": "✏️",
+              "alt": "a pencil"
+            }
+          },
+          {
+            "word_id": "W4",
+            "word": "ruler",
+            "part_of_speech": "noun",
+            "example_sentences": [
+              "My ruler makes straight lines."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/ruler.jpg",
+              "emoji": "📏",
+              "alt": "a ruler"
+            }
+          },
+          {
+            "word_id": "W5",
+            "word": "crayon",
+            "part_of_speech": "noun",
+            "example_sentences": [
+              "I colour with a crayon."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/crayon.jpg",
+              "emoji": "🖍️",
+              "alt": "a crayon"
+            }
+          },
+          {
+            "word_id": "W6",
+            "word": "lunch box",
+            "part_of_speech": "noun",
+            "example_sentences": [
+              "Food goes in my lunch box."
+            ],
+            "picture": {
+              "image": "/assets/img/vocab/lunch-box.jpg",
+              "emoji": "🍱",
+              "alt": "a lunch box"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "activity_id": "V2",
+      "stage": "during",
+      "kind": "questions",
+      "style": "picture_matching",
+      "title": "Match the word to the picture",
+      "instruction": "Click the picture for the word.",
+      "units": [
+        {
+          "unit_id": "M1",
+          "input": "choice",
+          "prompt": "Which picture shows 'bag'?",
+          "options": [
+            "a bag",
+            "a pencil",
+            "a crayon"
+          ],
+          "answer": "a bag",
+          "explanation": "This is a bag.",
+          "option_feedback": {
+            "a pencil": "That picture shows a pencil.",
+            "a crayon": "That picture shows a crayon."
+          },
+          "picture_options": true,
+          "option_media": {
+            "a bag": {
+              "image": "/assets/img/vocab/bag.jpg",
+              "emoji": "🎒",
+              "alt": "a bag"
+            },
+            "a pencil": {
+              "image": "/assets/img/vocab/pencil.jpg",
+              "emoji": "✏️",
+              "alt": "a pencil"
+            },
+            "a crayon": {
+              "image": "/assets/img/vocab/crayon.jpg",
+              "emoji": "🖍️",
+              "alt": "a crayon"
+            }
+          }
+        },
+        {
+          "unit_id": "M2",
+          "input": "choice",
+          "prompt": "Which picture shows 'book'?",
+          "options": [
+            "a ruler",
+            "a book",
+            "a lunch box"
+          ],
+          "answer": "a book",
+          "explanation": "This is a book.",
+          "option_feedback": {
+            "a ruler": "That picture shows a ruler.",
+            "a lunch box": "That picture shows a lunch box."
+          },
+          "picture_options": true,
+          "option_media": {
+            "a ruler": {
+              "image": "/assets/img/vocab/ruler.jpg",
+              "emoji": "📏",
+              "alt": "a ruler"
+            },
+            "a book": {
+              "image": "/assets/img/vocab/book.jpg",
+              "emoji": "📖",
+              "alt": "a book"
+            },
+            "a lunch box": {
+              "image": "/assets/img/vocab/lunch-box.jpg",
+              "emoji": "🍱",
+              "alt": "a lunch box"
+            }
+          }
+        },
+        {
+          "unit_id": "M3",
+          "input": "choice",
+          "prompt": "Which picture shows 'pencil'?",
+          "options": [
+            "a crayon",
+            "a bag",
+            "a pencil"
+          ],
+          "answer": "a pencil",
+          "explanation": "This is a pencil.",
+          "option_feedback": {
+            "a crayon": "That picture shows a crayon.",
+            "a bag": "That picture shows a bag."
+          },
+          "picture_options": true,
+          "option_media": {
+            "a crayon": {
+              "image": "/assets/img/vocab/crayon.jpg",
+              "emoji": "🖍️",
+              "alt": "a crayon"
+            },
+            "a bag": {
+              "image": "/assets/img/vocab/bag.jpg",
+              "emoji": "🎒",
+              "alt": "a bag"
+            },
+            "a pencil": {
+              "image": "/assets/img/vocab/pencil.jpg",
+              "emoji": "✏️",
+              "alt": "a pencil"
+            }
+          }
+        },
+        {
+          "unit_id": "M4",
+          "input": "choice",
+          "prompt": "Which picture shows 'ruler'?",
+          "options": [
+            "a ruler",
+            "a lunch box",
+            "a book"
+          ],
+          "answer": "a ruler",
+          "explanation": "This is a ruler.",
+          "option_feedback": {
+            "a lunch box": "That picture shows a lunch box.",
+            "a book": "That picture shows a book."
+          },
+          "picture_options": true,
+          "option_media": {
+            "a ruler": {
+              "image": "/assets/img/vocab/ruler.jpg",
+              "emoji": "📏",
+              "alt": "a ruler"
+            },
+            "a lunch box": {
+              "image": "/assets/img/vocab/lunch-box.jpg",
+              "emoji": "🍱",
+              "alt": "a lunch box"
+            },
+            "a book": {
+              "image": "/assets/img/vocab/book.jpg",
+              "emoji": "📖",
+              "alt": "a book"
+            }
+          }
+        },
+        {
+          "unit_id": "M5",
+          "input": "choice",
+          "prompt": "Which picture shows 'crayon'?",
+          "options": [
+            "a bag",
+            "a crayon",
+            "a pencil"
+          ],
+          "answer": "a crayon",
+          "explanation": "This is a crayon.",
+          "option_feedback": {
+            "a bag": "That picture shows a bag.",
+            "a pencil": "That picture shows a pencil."
+          },
+          "picture_options": true,
+          "option_media": {
+            "a bag": {
+              "image": "/assets/img/vocab/bag.jpg",
+              "emoji": "🎒",
+              "alt": "a bag"
+            },
+            "a crayon": {
+              "image": "/assets/img/vocab/crayon.jpg",
+              "emoji": "🖍️",
+              "alt": "a crayon"
+            },
+            "a pencil": {
+              "image": "/assets/img/vocab/pencil.jpg",
+              "emoji": "✏️",
+              "alt": "a pencil"
+            }
+          }
+        },
+        {
+          "unit_id": "M6",
+          "input": "choice",
+          "prompt": "Which picture shows 'lunch box'?",
+          "options": [
+            "a book",
+            "a ruler",
+            "a lunch box"
+          ],
+          "answer": "a lunch box",
+          "explanation": "This is a lunch box.",
+          "option_feedback": {
+            "a book": "That picture shows a book.",
+            "a ruler": "That picture shows a ruler."
+          },
+          "picture_options": true,
+          "option_media": {
+            "a book": {
+              "image": "/assets/img/vocab/book.jpg",
+              "emoji": "📖",
+              "alt": "a book"
+            },
+            "a ruler": {
+              "image": "/assets/img/vocab/ruler.jpg",
+              "emoji": "📏",
+              "alt": "a ruler"
+            },
+            "a lunch box": {
+              "image": "/assets/img/vocab/lunch-box.jpg",
+              "emoji": "🍱",
+              "alt": "a lunch box"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "V3",
+      "stage": "during",
+      "kind": "questions",
+      "style": "riddle",
+      "title": "Riddles",
+      "instruction": "Read the riddle. Click the word.",
+      "units": [
+        {
+          "unit_id": "R1",
+          "input": "choice",
+          "prompt": "I am long and thin. You write with me. What am I?",
+          "options": [
+            "pencil",
+            "ruler",
+            "book"
+          ],
+          "answer": "pencil",
+          "explanation": "It is a pencil.",
+          "option_feedback": {
+            "ruler": "We draw lines with a ruler.",
+            "book": "We read a book."
+          }
+        },
+        {
+          "unit_id": "R2",
+          "input": "choice",
+          "prompt": "You open me. You read me. What am I?",
+          "options": [
+            "bag",
+            "crayon",
+            "book"
+          ],
+          "answer": "book",
+          "explanation": "It is a book.",
+          "option_feedback": {
+            "bag": "A bag has no pages.",
+            "crayon": "A crayon is for colouring."
+          }
+        },
+        {
+          "unit_id": "R3",
+          "input": "choice",
+          "prompt": "You put your food in me. What am I?",
+          "options": [
+            "book",
+            "lunch box",
+            "bag"
+          ],
+          "answer": "lunch box",
+          "explanation": "It is a lunch box.",
+          "option_feedback": {
+            "bag": "Books go in a bag.",
+            "book": "A book is for reading."
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "V4",
+      "stage": "task",
+      "kind": "questions",
+      "style": "click_to_choose",
+      "title": "Make your picture word set",
+      "instruction": "Look at the picture. Click the word.",
+      "units": [
+        {
+          "unit_id": "C1",
+          "input": "choice",
+          "prompt": "Click the word for this picture.",
+          "options": [
+            "pencil",
+            "bag",
+            "ruler"
+          ],
+          "answer": "ruler",
+          "explanation": "This is a ruler.",
+          "option_feedback": {
+            "pencil": "A pencil is for writing.",
+            "bag": "A bag carries things."
+          },
+          "picture": {
+            "image": "/assets/img/vocab/ruler.jpg",
+            "emoji": "📏",
+            "alt": "a ruler"
+          }
+        },
+        {
+          "unit_id": "C2",
+          "input": "choice",
+          "prompt": "Click the word for this picture.",
+          "options": [
+            "lunch box",
+            "crayon",
+            "book"
+          ],
+          "answer": "crayon",
+          "explanation": "This is a crayon.",
+          "option_feedback": {
+            "book": "A book is for reading.",
+            "lunch box": "A lunch box keeps food."
+          },
+          "picture": {
+            "image": "/assets/img/vocab/crayon.jpg",
+            "emoji": "🖍️",
+            "alt": "a crayon"
+          }
+        },
+        {
+          "unit_id": "C3",
+          "input": "choice",
+          "prompt": "Click the word for this picture.",
+          "options": [
+            "bag",
+            "lunch box",
+            "pencil"
+          ],
+          "answer": "bag",
+          "explanation": "This is a bag.",
+          "option_feedback": {
+            "lunch box": "A lunch box keeps food.",
+            "pencil": "A pencil is for writing."
+          },
+          "picture": {
+            "image": "/assets/img/vocab/bag.jpg",
+            "emoji": "🎒",
+            "alt": "a bag"
+          }
+        }
+      ]
+    },
+    {
+      "activity_id": "V5",
+      "stage": "after",
+      "kind": "self_check",
+      "title": "How did I do?",
+      "instruction": "Tick what you can do.",
+      "items": [
+        "I can say six school-bag words.",
+        "I can match words and pictures.",
+        "I can click the right word."
+      ]
+    }
+  ],
+  "product_display": {
+    "title": "My Picture Word Set",
+    "lines": [
+      "bag: I put books in my bag.",
+      "book: I read stories in my book.",
+      "pencil: I write with a pencil.",
+      "ruler: My ruler makes straight lines.",
+      "crayon: I colour with a crayon.",
+      "lunch box: Food goes in my lunch box."
+    ]
+  },
+  "content_version": "1.4",
+  "review_status": "draft_for_teacher_review",
+  "theme": null,
+  "feedback": {
+    "self_check_smileys": [
+      "I can say six school-bag words.",
+      "I can match words and pictures.",
+      "I can click the right word."
+    ]
+  },
+  "safety_and_inclusion_check": {
+    "age_appropriate": true,
+    "positive_tone": true,
+    "personal_data_requested": false,
+    "notes": "Everyday topics. Photos should show diverse children and no brand logos or readable personal details."
+  },
+  "references": [
+    {
+      "source": "ELCG 2025, Section 4.2",
+      "used_for": "five essential features of a task"
+    },
+    {
+      "source": "ELCG 2025, Section 2.2.2 (Vocabulary)",
+      "used_for": "words learned in context, with pictures; no out-of-context lists"
+    },
+    {
+      "source": "ELCG 2025, Section 3.5",
+      "used_for": "KS1: short, meaningful, picture-supported tasks"
+    }
+  ],
+  "teacher_notes": [
+    "Individual work: one learner with the companion.",
+    "No free typing: answers are chosen, tapped or dragged from a word box.",
+    "Replace the emoji pictures with real photos: see web/assets/img/vocab/README.md."
+  ],
+  "module": "Me, My Family and Friends",
+  "unit": "My Favourite Things"
+}

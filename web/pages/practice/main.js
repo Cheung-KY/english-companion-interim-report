@@ -7,13 +7,11 @@ const TYPES = { grammar_task: "Grammar", vocabulary_exploration_task: "Words", r
 const STAGES = { before: "Get ready", during: "Practise", task: "Do the task", after: "Finish" };
 let task = null, ai = 0, score = { got: 0, of: 0 };
 
-/** A picture. It shows the real image when the file exists; otherwise the emoji fallback (see web/assets/img/vocab/README.md). */
+/** A picture represented by its emoji. */
 function pictureFrame(m, small = false) {
   if (!m) return null;
   const box = el("div", { class: "pic" + (small ? " small" : ""), role: "img", "aria-label": m.alt || "" });
-  const fallback = () => set(box, el("span", { class: "emoji", "aria-hidden": "true" }, m.emoji || "🖼️"));
-  if (m.image) { const img = el("img", { src: m.image, alt: "" }); img.addEventListener("error", fallback); add(box, img); }
-  else fallback();
+  add(box, el("span", { class: "emoji", "aria-hidden": "true" }, m.emoji || "🖼️"));
   return box;
 }
 
@@ -121,8 +119,8 @@ function withReference(act, content) {
 }
 
 function renderRead(act) {
-  const d = act.display;
-  if (d.type === "word_cards") return renderWordCards(d);
+  const d = act.display || {};
+  if (d.type === "word_cards" && d.words?.length) return renderWordCards(d);
   return el("div", {}, renderDisplay(d), el("div", { style: "margin-top:1rem" }, nextButton("I have read it")));
 }
 
@@ -152,31 +150,55 @@ function wordCard(w) {   // word + picture + sentence(s); P3 also shows a simple
 }
 
 function renderDisplay(d) {
-  let body;
-  // if (d.type === "dialogue") body = el("div", { class: "dialogue" }, d.turns.map((t) => el("div", { class: "bubble" }, el("b", {}, t.speaker), t.line)));
+  if (!d) return el("div");
+  const list = (x) => x || [];
+  const keyPhrases = () => el("ul", {}, list(d.key_language_points).map((k) =>
+    el("li", {}, el("b", {}, k.pattern), ` – ${k.meaning}. `, el("i", {}, k.example))));
+
   if (d.type === "dialogue") {
-    body = el("div", { class: "dialogue" }, d.turns.map((t, i) => {
-      // Alternate sides for a chat look (or base it on speaker if you prefer)
-      const isRight = i % 2 === 1;
-      return el("div", { class: "bubble" + (isRight ? " you" : "") }, 
-        el("b", {}, t.speaker), t.line);
-    }));
+    return el("div", { class: "dialogue" }, list(d.turns).map((t, i) =>
+      el("div", { class: "bubble" + (i % 2 === 1 ? " you" : "") }, el("b", {}, t.speaker), t.line)));
   }
-  else if (d.type === "passage") body = el("div", {},
-    el("div", { class: "card" }, el("h2", {}, d.title), el("p", { class: "doctext" }, d.text)),
-    el("div", { class: "pictures" }, d.pictures.map((m) => pictureFrame(m))),
-    el("h3", {}, "Word help"), el("ul", {}, d.vocabulary_support.map((v) => el("li", {}, el("b", {}, v.word), ": ", v.meaning))));
-  else if (d.type === "word_cards") body = el("div", { class: "bigcards" }, d.words.map((w) => wordCard(w)));
-  else body = el("div", {}, el("div", { class: "card" }, el("h2", {}, "Menu"), el("table", {}, el("tbody", {}, d.menu.map((m) => el("tr", {}, el("td", {}, `${m.emoji || ""} ${m.article} ${m.item}`.trim()), el("td", {}, `$${m.price_dollars}`)))))),
-    el("h3", {}, "Key phrases"), el("ul", {}, d.key_language_points.map((k) => el("li", {}, el("b", {}, k.pattern), ` – ${k.meaning}. `, el("i", {}, k.example)))));
-  return body;
+  if (d.type === "passage") {
+    return el("div", {},
+      el("div", { class: "card" }, el("h2", {}, d.title), el("p", { class: "doctext" }, d.text)),
+      el("div", { class: "pictures" }, list(d.pictures).map((m) => pictureFrame(m))),
+      el("h3", {}, "Word help"),
+      el("ul", {}, list(d.vocabulary_support).map((v) => el("li", {}, el("b", {}, v.word), ": ", v.meaning))));
+  }
+  if (d.type === "word_cards") {
+    return el("div", { class: "bigcards" }, list(d.words).map((w) => wordCard(w)));
+  }
+  if (d.type === "key_phrases") {
+    return el("div", {},
+      el("div", { class: "card" }, el("h2", {}, d.title), el("ul", {}, list(d.notes).map((n) => el("li", {}, n)))),
+      el("h3", {}, "Key phrases"), keyPhrases());
+  }
+  if (d.type === "notice") {
+    return el("div", { class: "card" }, el("h2", {}, d.title),
+      list(d.lines).map((line) => el("p", {}, line)));
+  }
+  if (d.type === "data_table") {
+    return el("div", { class: "card", style: "overflow-x:auto" }, el("h2", {}, d.title),
+      el("table", {},
+        el("thead", {}, el("tr", {}, list(d.headers).map((h) => el("th", { style: "text-align:left;padding:.3rem .8rem" }, h)))),
+        el("tbody", {}, list(d.rows).map((row) => el("tr", {}, list(row).map((cell) => el("td", { style: "padding:.3rem .8rem" }, cell)))))),
+      d.note && el("p", { class: "muted small" }, d.note));
+  }
+  if (d.type === "menu" || d.menu) {
+    return el("div", {},
+      el("div", { class: "card" }, el("h2", {}, "Menu"), el("table", {}, el("tbody", {}, list(d.menu).map((m) =>
+        el("tr", {}, el("td", {}, `${m.emoji || ""} ${m.article || ""} ${m.item}`.trim()), el("td", {}, `$${m.price_dollars}`)))))),
+      el("h3", {}, "Key phrases"), keyPhrases());
+  }
+  // any other type: show whatever text it has, never a blank box
+  const texts = [d.text, ...list(d.lines), ...list(d.notes)].filter(Boolean);
+  return el("div", { class: "card" }, d.title && el("h2", {}, d.title),
+    texts.length ? texts.map((x) => el("p", {}, x)) : el("p", {}, `Cannot show this content (type: ${d.type}).`));
 }
 
 /** Feedback for one checked question. The server writes the text (grade P1 to P3 style); **bold** marks the answer. */
 function showFeedback(box, res, unit) {
-//   set(box, el("div", { class: "feedback " + (res.correct ? "good" : "care") },
-//     res.feedback.split("\n").map((line) => el("div", {}, richText(line)))));
-// }
   const feedbackEl = el("div", { class: "feedback " + (res.correct ? "good" : "care") },
       res.feedback.split("\n").map((line) => el("div", {}, richText(line))));
 
@@ -381,8 +403,12 @@ function renderRolePlay(act) {
     const bubble = (who, line, you) => stage.append(el("div", { class: "bubble" + (you ? " you" : "") }, el("b", {}, you ? `${who} (you)` : who), line));
     const step = () => {
       while (t < act.script.length) {
-        const turn = act.script[t], mine = turn.unit_id && (turn.role === me || turn.role === "A and B");
-        const who = turn.role === "A and B" ? "Amy and Ken" : names[turn.role];
+        // const turn = act.script[t], mine = turn.unit_id && (turn.role === me || turn.role === "A and B");
+        // const who = turn.role === "A and B" ? "Amy and Ken" : names[turn.role];
+        const turn = act.script[t];
+        const speakers = (turn.role || "").split(" and ");
+        const mine = turn.unit_id && speakers.includes(me);
+        const who = speakers.map((r) => names[r] || r).join(" and ");
         if (!mine) { bubble(who, turn.line, false); t += 1; continue; }
         const area = el("div");
         set(controls, el("p", { class: "prompt" }, "Your turn: what do you say?"),
