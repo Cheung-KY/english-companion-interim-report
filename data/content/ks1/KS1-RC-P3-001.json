@@ -99,16 +99,16 @@
         ],
         "pictures": [
           {
-            "emoji": "👧☂️🌧️",
-            "alt": "Mia walks to school in the rain with a yellow umbrella"
+            "emoji": "👧",
+            "alt": "Mia walks to school in the rain"
           },
           {
-            "emoji": "🐱🌳💧",
-            "alt": "A small wet cat sits under a tree"
+            "emoji": "🐱",
+            "alt": "A small wet cat under a tree"
           },
           {
-            "emoji": "🧑🧻🐱",
-            "alt": "Mr Lee wraps the cat in a big dry towel"
+            "emoji": "🧑",
+            "alt": "Mr Lee helps the cat"
           }
         ]
       }

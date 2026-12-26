@@ -7,12 +7,13 @@ const TYPES = { grammar_task: "Grammar", vocabulary_exploration_task: "Words", r
 const STAGES = { before: "Get ready", during: "Practise", task: "Do the task", after: "Finish" };
 let task = null, ai = 0, score = { got: 0, of: 0 };
 
-/** A picture represented by its emoji. */
+/** A picture represented by its emoji. Returns null when there is nothing to show. */
 function pictureFrame(m, small = false) {
-  if (!m) return null;
-  const box = el("div", { class: "pic" + (small ? " small" : ""), role: "img", "aria-label": m.alt || "" });
-  add(box, el("span", { class: "emoji", "aria-hidden": "true" }, m.emoji || "🖼️"));
-  return box;
+  if (!m?.emoji && !m?.alt) return null;
+  return el("div", { class: "pic" + (small ? " small" : "") },
+    m.emoji && el("span", { class: "emoji", "aria-hidden": "true" }, m.emoji),
+    m.alt && el("span", { class: "pic-caption" }, m.alt)
+  );
 }
 
 // ---------- 1. choose a task ----------
@@ -146,7 +147,7 @@ function renderWordCards(d) {
 
 function wordCard(w) {   // word + picture + sentence(s); P3 also shows a simple definition
   return el("div", { class: "card wcard" }, pictureFrame(w.picture), fourLine(w.word), w.definition && el("p", { class: "prompt" }, w.definition),
-    el("ul", { class: "examples" }, w.example_sentences.map((e) => el("li", {}, e))));
+        el("ul", { class: "examples" }, (w.example_sentences || []).map((e) => el("li", {}, e))));
 }
 
 function renderDisplay(d) {
@@ -252,7 +253,9 @@ function unitView(unit, onDone) {
   let input;
   if (unit.input === "choice") {
     const buttons = unit.options.map((o) => {
-      const m = unit.picture_options && unit.option_media?.[o];   // picture matching: the options are pictures
+      const media = unit.picture_options && unit.option_media?.[o];
+      const m = media?.emoji ? media : null;   // no emoji: show the option text instead
+      // const m = unit.picture_options && unit.option_media?.[o];   // picture matching: the options are pictures
       return el("button", { class: "choice" + (m ? " piccard" : ""), "data-v": o, "aria-label": m ? o : null, onclick: () => send(o, buttons) }, m ? pictureFrame(m) : o);
     });
     input = el("div", { class: "choices", role: "group", "aria-label": "Answers" }, buttons);
