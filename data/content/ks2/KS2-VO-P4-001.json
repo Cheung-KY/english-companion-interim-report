@@ -87,9 +87,8 @@
               "I go swimming every Saturday morning."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/swimming.jpg",
               "emoji": "🏊",
-              "alt": "swimming"
+              "alt": ""
             }
           },
           {
@@ -101,9 +100,8 @@
               "My sister enjoys painting flowers and animals."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/painting.jpg",
               "emoji": "🎨",
-              "alt": "painting"
+              "alt": ""
             }
           },
           {
@@ -115,9 +113,8 @@
               "My grandfather taught me how to play chess."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/chess.jpg",
               "emoji": "♟️",
-              "alt": "chess"
+              "alt": ""
             }
           },
           {
@@ -129,9 +126,8 @@
               "We go cycling by the sea on Sundays."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/cycling.jpg",
               "emoji": "🚴",
-              "alt": "cycling"
+              "alt": ""
             }
           },
           {
@@ -143,9 +139,8 @@
               "Dad's favourite hobby is cooking dinner for us."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/cooking.jpg",
               "emoji": "🍳",
-              "alt": "cooking"
+              "alt": ""
             }
           },
           {
@@ -157,9 +152,8 @@
               "She loves dancing at the school concert."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/dancing.jpg",
               "emoji": "💃",
-              "alt": "dancing"
+              "alt": ""
             }
           },
           {
@@ -171,9 +165,8 @@
               "Grandma likes gardening on her small balcony."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/gardening.jpg",
               "emoji": "🌱",
-              "alt": "gardening"
+              "alt": ""
             }
           },
           {
@@ -185,9 +178,8 @@
               "He enjoys collecting stamps from different countries."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/collecting.jpg",
               "emoji": "📮",
-              "alt": "collecting"
+              "alt": ""
             }
           }
         ]

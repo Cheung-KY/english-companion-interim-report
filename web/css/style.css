@@ -508,3 +508,8 @@ button:has(+ .dialogue),
   80%  { opacity: 1; transform: translateX(-50%) translateY(0); }
   100% { opacity: 0; transform: translateX(-50%) translateY(-8px); }
 }
+
+/* word tiles and word-box chips are spaced by "gap", not by the global button margin */
+.answerline > button,
+.tiles > button,
+.wordbox > button { margin: 0; }

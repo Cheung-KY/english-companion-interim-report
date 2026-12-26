@@ -91,9 +91,8 @@
               "Factories can harm the environment if they are not careful."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/environment.jpg",
               "emoji": "🌍",
-              "alt": "environment"
+              "alt": ""
             }
           },
           {
@@ -106,9 +105,8 @@
               "Please recycle your plastic bottles in the blue bin."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/recycle.jpg",
               "emoji": "♻️",
-              "alt": "recycle"
+              "alt": ""
             }
           },
           {
@@ -121,9 +119,8 @@
               "Pollution in the sea is harmful to fish."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/pollution.jpg",
               "emoji": "🏭",
-              "alt": "pollution"
+              "alt": ""
             }
           },
           {
@@ -136,9 +133,8 @@
               "Plastic waste is a big problem for the ocean."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/waste.jpg",
               "emoji": "🗑️",
-              "alt": "waste"
+              "alt": ""
             }
           },
           {
@@ -151,9 +147,8 @@
               "Walking to school helps to reduce traffic."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/reduce.jpg",
               "emoji": "📉",
-              "alt": "reduce"
+              "alt": ""
             }
           },
           {
@@ -166,9 +161,8 @@
               "You can reuse old boxes to make toys."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/reuse.jpg",
               "emoji": "🔄",
-              "alt": "reuse"
+              "alt": ""
             }
           },
           {
@@ -181,9 +175,8 @@
               "My lunch box is made of plastic."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/plastic.jpg",
               "emoji": "🧴",
-              "alt": "plastic"
+              "alt": ""
             }
           },
           {
@@ -196,9 +189,8 @@
               "We wear helmets to protect our heads."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/protect.jpg",
               "emoji": "🛡️",
-              "alt": "protect"
+              "alt": ""
             }
           },
           {
@@ -211,9 +203,8 @@
               "Litter on the beach can hurt sea animals."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/litter.jpg",
               "emoji": "🍬",
-              "alt": "litter"
+              "alt": ""
             }
           },
           {
@@ -226,9 +217,8 @@
               "I prefer natural juice to sugary drinks."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/natural.jpg",
               "emoji": "🌿",
-              "alt": "natural"
+              "alt": ""
             }
           }
         ]

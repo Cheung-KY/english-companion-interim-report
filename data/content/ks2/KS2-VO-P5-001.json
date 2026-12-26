@@ -91,9 +91,8 @@
               "Exercise helps your heart and your muscles."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/exercise.jpg",
               "emoji": "🏃",
-              "alt": "exercise"
+              "alt": ""
             }
           },
           {
@@ -106,9 +105,8 @@
               "Carrots and spinach are my favourite vegetables."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/vegetables.jpg",
               "emoji": "🥦",
-              "alt": "vegetables"
+              "alt": ""
             }
           },
           {
@@ -121,9 +119,8 @@
               "Too much sugar is bad for your teeth."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/sugar.jpg",
               "emoji": "🍬",
-              "alt": "sugar"
+              "alt": ""
             }
           },
           {
@@ -136,9 +133,8 @@
               "After a long run, I have no energy left."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/energy.jpg",
               "emoji": "⚡",
-              "alt": "energy"
+              "alt": ""
             }
           },
           {
@@ -151,9 +147,8 @@
               "Going to bed late is a bad habit."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/habit.jpg",
               "emoji": "🔁",
-              "alt": "habit"
+              "alt": ""
             }
           },
           {
@@ -166,9 +161,8 @@
               "Music helps me relax when I feel nervous."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/relax.jpg",
               "emoji": "🛋️",
-              "alt": "relax"
+              "alt": ""
             }
           },
           {
@@ -181,9 +175,8 @@
               "Try to eat a balanced diet every day."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/balanced.jpg",
               "emoji": "⚖️",
-              "alt": "balanced"
+              "alt": ""
             }
           },
           {
@@ -196,9 +189,8 @@
               "The baby is tired, so he is sleeping."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/tired.jpg",
               "emoji": "😴",
-              "alt": "tired"
+              "alt": ""
             }
           },
           {
@@ -211,9 +203,8 @@
               "My dad is strong enough to lift the box."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/strong.jpg",
               "emoji": "💪",
-              "alt": "strong"
+              "alt": ""
             }
           },
           {
@@ -226,9 +217,8 @@
               "Open the window to let in fresh air."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ks2/fresh.jpg",
               "emoji": "🍎",
-              "alt": "fresh"
+              "alt": ""
             }
           }
         ]
