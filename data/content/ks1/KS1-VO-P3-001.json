@@ -14,9 +14,9 @@
     ]
   },
   "task_features": {
-    "purpose": "Pupils learn eight zoo animal words with a picture, a simple meaning and two examples, so they can describe animals clearly (exploring, expressing and applying ideas).",
-    "context": "The class is going on a trip to the zoo. Before the trip you learn the names of the animals you will see and what they are like.",
-    "mode_of_thinking_and_doing": "Thinking: use meanings and clues to decide which word or sentence is right. Doing: click to match, solve riddles and drag words from the word box into sentences.",
+    "purpose": "Learn eight zoo animal words. Use them to describe animals.",
+    "context": "Your class is going to the zoo. Learn about the animals first.",
+    "mode_of_thinking_and_doing": "Think: use clues to choose answers. Do: match, solve riddles and drag words.",
     "process": [
       {
         "step": 1,
@@ -55,7 +55,7 @@
         "knowledge_and_skills_used": "Speaking aloud; self-assessment"
       }
     ],
-    "product": "Three finished zoo sentences made with words from the word box."
+    "product": "Three zoo sentences with words from the word box."
   },
   "language_focus": {
     "vocabulary": [
@@ -93,7 +93,7 @@
             "picture": {
               "image": "/assets/img/vocab/elephant.jpg",
               "emoji": "🐘",
-              "alt": "an elephant"
+              "alt": ""
             }
           },
           {
@@ -108,7 +108,7 @@
             "picture": {
               "image": "/assets/img/vocab/giraffe.jpg",
               "emoji": "🦒",
-              "alt": "a giraffe"
+              "alt": ""
             }
           },
           {
@@ -123,7 +123,7 @@
             "picture": {
               "image": "/assets/img/vocab/monkey.jpg",
               "emoji": "🐵",
-              "alt": "a monkey"
+              "alt": ""
             }
           },
           {
@@ -138,7 +138,7 @@
             "picture": {
               "image": "/assets/img/vocab/tiger.jpg",
               "emoji": "🐯",
-              "alt": "a tiger"
+              "alt": ""
             }
           },
           {
@@ -153,7 +153,7 @@
             "picture": {
               "image": "/assets/img/vocab/panda.jpg",
               "emoji": "🐼",
-              "alt": "a panda"
+              "alt": ""
             }
           },
           {
@@ -168,7 +168,7 @@
             "picture": {
               "image": "/assets/img/vocab/penguin.jpg",
               "emoji": "🐧",
-              "alt": "a penguin"
+              "alt": ""
             }
           },
           {
@@ -183,7 +183,7 @@
             "picture": {
               "image": "/assets/img/vocab/zebra.jpg",
               "emoji": "🦓",
-              "alt": "a zebra"
+              "alt": ""
             }
           },
           {
@@ -198,7 +198,7 @@
             "picture": {
               "image": "/assets/img/vocab/parrot.jpg",
               "emoji": "🦜",
-              "alt": "a parrot"
+              "alt": ""
             }
           }
         ]

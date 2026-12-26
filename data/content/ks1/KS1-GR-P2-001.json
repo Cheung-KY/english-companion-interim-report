@@ -14,9 +14,9 @@
     ]
   },
   "task_features": {
-    "purpose": "Pupils use 'Do you like ...?' with short answers, and 'I like / I don't like' sentences, to give the Snack Helper clear information about what they like (exchanging information).",
-    "context": "Healthy Snack Day is coming. The Snack Helper needs to know which snacks you like. You get a Snack Card that shows four snacks with a tick (you like it) or a cross (you don't like it).",
-    "mode_of_thinking_and_doing": "Thinking: notice the question and answer patterns, read the Snack Card and decide which answer fits. Doing: answer the Helper's questions, tap words into the boxes and build four sentences.",
+    "purpose": "Tell the Snack Helper your likes. Use 'Do you like ...?' answers.",
+    "context": "Healthy Snack Day is coming. Your Snack Card shows your likes.",
+    "mode_of_thinking_and_doing": "Think: read the card and choose answers. Do: tap words and build sentences.",
     "process": [
       {
         "step": 1,
@@ -49,7 +49,7 @@
         "knowledge_and_skills_used": "Speaking aloud; self-assessment"
       }
     ],
-    "product": "A Snack Day Card with four correct sentences about the snacks you like and don't like."
+    "product": "A Snack Day Card with four sentences."
   },
   "language_focus": {
     "grammar_items": [
@@ -132,8 +132,7 @@
           },
           "example": "Do you like apples? Yes, I do.",
           "picture": {
-            "emoji": "🥛😀",
-            "alt": "Amy holds a carton of milk and Ben smiles"
+            "emoji": "🥛😀"
           }
         },
         {
@@ -153,8 +152,7 @@
           },
           "example": "Do you like milk? No, I don't.",
           "picture": {
-            "emoji": "🍞🙅",
-            "alt": "A slice of bread with a cross; Ben shakes his head"
+            "emoji": "🍞🙅"
           }
         },
         {
@@ -166,14 +164,13 @@
             "don't like"
           ],
           "answer": "like",
-          "explanation": "The girl is smiling, so she likes bananas.",
+          "explanation": "The smiling face shows that the person likes bananas.",
           "option_feedback": {
-            "don't like": "A smiling girl likes bananas, so 'don't like' is wrong."
+            "don't like": "The smiling face shows that the person likes bananas."
           },
           "example": "I like apples.",
           "picture": {
-            "emoji": "😊🍌",
-            "alt": "A smiling girl holds a banana"
+            "emoji": "😊🍌"
           }
         },
         {
@@ -185,14 +182,13 @@
             "don't like"
           ],
           "answer": "don't like",
-          "explanation": "The boy is frowning, so he does not like milk.",
+          "explanation": "The face shows that the person does not like milk.",
           "option_feedback": {
-            "like": "A frowning boy does not like milk, so 'like' is wrong."
+            "like": "The frowning face shows that the person does not like milk."
           },
           "example": "I don't like bread.",
           "picture": {
-            "emoji": "😟🥛",
-            "alt": "A boy frowns at a glass of milk"
+            "emoji": "😟🥛"
           }
         },
         {

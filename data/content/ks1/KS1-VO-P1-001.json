@@ -14,9 +14,9 @@
     ]
   },
   "task_features": {
-    "purpose": "Pupils learn six school-bag words, one at a time with a picture and a short sentence, so they can name the things they use every day (exploring and applying ideas).",
-    "context": "It is the first weeks of Primary 1. You pack and unpack your school bag every day. Picture words help you remember the names of the things in your bag.",
-    "mode_of_thinking_and_doing": "Thinking: look at the picture, guess the word and solve riddles. Doing: click the right picture or word.",
+    "purpose": "Learn six school bag words.",
+    "context": "You pack your school bag daily.",
+    "mode_of_thinking_and_doing": "Look, think and solve riddles. Click pictures and words.",
     "process": [
       {
         "step": 1,
@@ -49,7 +49,7 @@
         "knowledge_and_skills_used": "Speaking aloud; self-assessment"
       }
     ],
-    "product": "A Picture Word Set: six school-bag words with their pictures and sentences."
+    "product": "A set of six picture words."
   },
   "language_focus": {
     "vocabulary": [
@@ -81,9 +81,8 @@
               "I put books in my bag."
             ],
             "picture": {
-              "image": "/assets/img/vocab/bag.jpg",
               "emoji": "🎒",
-              "alt": "a bag"
+              "alt": ""
             }
           },
           {
@@ -94,9 +93,8 @@
               "I read stories in my book."
             ],
             "picture": {
-              "image": "/assets/img/vocab/book.jpg",
               "emoji": "📖",
-              "alt": "a book"
+              "alt": ""
             }
           },
           {
@@ -107,9 +105,8 @@
               "I write with a pencil."
             ],
             "picture": {
-              "image": "/assets/img/vocab/pencil.jpg",
               "emoji": "✏️",
-              "alt": "a pencil"
+              "alt": ""
             }
           },
           {
@@ -120,9 +117,8 @@
               "My ruler makes straight lines."
             ],
             "picture": {
-              "image": "/assets/img/vocab/ruler.jpg",
               "emoji": "📏",
-              "alt": "a ruler"
+              "alt": ""
             }
           },
           {
@@ -133,9 +129,8 @@
               "I colour with a crayon."
             ],
             "picture": {
-              "image": "/assets/img/vocab/crayon.jpg",
               "emoji": "🖍️",
-              "alt": "a crayon"
+              "alt": ""
             }
           },
           {
@@ -146,9 +141,8 @@
               "Food goes in my lunch box."
             ],
             "picture": {
-              "image": "/assets/img/vocab/lunch-box.jpg",
               "emoji": "🍱",
-              "alt": "a lunch box"
+              "alt": ""
             }
           }
         ]
@@ -180,19 +174,16 @@
           "picture_options": true,
           "option_media": {
             "a bag": {
-              "image": "/assets/img/vocab/bag.jpg",
               "emoji": "🎒",
-              "alt": "a bag"
+              "alt": ""
             },
             "a pencil": {
-              "image": "/assets/img/vocab/pencil.jpg",
               "emoji": "✏️",
-              "alt": "a pencil"
+              "alt": ""
             },
             "a crayon": {
-              "image": "/assets/img/vocab/crayon.jpg",
               "emoji": "🖍️",
-              "alt": "a crayon"
+              "alt": ""
             }
           }
         },
@@ -214,19 +205,16 @@
           "picture_options": true,
           "option_media": {
             "a ruler": {
-              "image": "/assets/img/vocab/ruler.jpg",
               "emoji": "📏",
-              "alt": "a ruler"
+              "alt": ""
             },
             "a book": {
-              "image": "/assets/img/vocab/book.jpg",
               "emoji": "📖",
-              "alt": "a book"
+              "alt": ""
             },
             "a lunch box": {
-              "image": "/assets/img/vocab/lunch-box.jpg",
               "emoji": "🍱",
-              "alt": "a lunch box"
+              "alt": ""
             }
           }
         },
@@ -248,19 +236,16 @@
           "picture_options": true,
           "option_media": {
             "a crayon": {
-              "image": "/assets/img/vocab/crayon.jpg",
               "emoji": "🖍️",
-              "alt": "a crayon"
+              "alt": ""
             },
             "a bag": {
-              "image": "/assets/img/vocab/bag.jpg",
               "emoji": "🎒",
-              "alt": "a bag"
+              "alt": ""
             },
             "a pencil": {
-              "image": "/assets/img/vocab/pencil.jpg",
               "emoji": "✏️",
-              "alt": "a pencil"
+              "alt": ""
             }
           }
         },
@@ -282,19 +267,16 @@
           "picture_options": true,
           "option_media": {
             "a ruler": {
-              "image": "/assets/img/vocab/ruler.jpg",
               "emoji": "📏",
-              "alt": "a ruler"
+              "alt": ""
             },
             "a lunch box": {
-              "image": "/assets/img/vocab/lunch-box.jpg",
               "emoji": "🍱",
-              "alt": "a lunch box"
+              "alt": ""
             },
             "a book": {
-              "image": "/assets/img/vocab/book.jpg",
               "emoji": "📖",
-              "alt": "a book"
+              "alt": ""
             }
           }
         },
@@ -316,19 +298,16 @@
           "picture_options": true,
           "option_media": {
             "a bag": {
-              "image": "/assets/img/vocab/bag.jpg",
               "emoji": "🎒",
-              "alt": "a bag"
+              "alt": ""
             },
             "a crayon": {
-              "image": "/assets/img/vocab/crayon.jpg",
               "emoji": "🖍️",
-              "alt": "a crayon"
+              "alt": ""
             },
             "a pencil": {
-              "image": "/assets/img/vocab/pencil.jpg",
               "emoji": "✏️",
-              "alt": "a pencil"
+              "alt": ""
             }
           }
         },
@@ -350,19 +329,16 @@
           "picture_options": true,
           "option_media": {
             "a book": {
-              "image": "/assets/img/vocab/book.jpg",
               "emoji": "📖",
-              "alt": "a book"
+              "alt": ""
             },
             "a ruler": {
-              "image": "/assets/img/vocab/ruler.jpg",
               "emoji": "📏",
-              "alt": "a ruler"
+              "alt": ""
             },
             "a lunch box": {
-              "image": "/assets/img/vocab/lunch-box.jpg",
               "emoji": "🍱",
-              "alt": "a lunch box"
+              "alt": ""
             }
           }
         }
@@ -450,9 +426,8 @@
             "bag": "A bag carries things."
           },
           "picture": {
-            "image": "/assets/img/vocab/ruler.jpg",
             "emoji": "📏",
-            "alt": "a ruler"
+            "alt": ""
           }
         },
         {
@@ -471,9 +446,8 @@
             "lunch box": "A lunch box keeps food."
           },
           "picture": {
-            "image": "/assets/img/vocab/crayon.jpg",
             "emoji": "🖍️",
-            "alt": "a crayon"
+            "alt": ""
           }
         },
         {
@@ -492,9 +466,8 @@
             "pencil": "A pencil is for writing."
           },
           "picture": {
-            "image": "/assets/img/vocab/bag.jpg",
             "emoji": "🎒",
-            "alt": "a bag"
+            "alt": ""
           }
         }
       ]

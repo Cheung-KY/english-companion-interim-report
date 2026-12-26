@@ -32,7 +32,7 @@ CHOICE_STYLES = {"picture_matching", "riddle", "click_to_choose", "word_sentence
 
 
 def _media_ok(m) -> bool:
-    return isinstance(m, dict) and bool(m.get("alt")) and bool(m.get("image") or m.get("emoji"))
+    return isinstance(m, dict) and bool(m.get("emoji"))
 
 
 def _check_vocabulary(item: dict, errs: list[str]) -> None:
@@ -53,8 +53,9 @@ def _check_vocabulary(item: dict, errs: list[str]) -> None:
         errs.append(f"{item['grade_level']} shows {plo} to {phi} word(s) at a time (per_page is {d.get('per_page')})")
     for w in words:
         name = w.get("word", "?")
-        if not (isinstance(w.get("picture"), dict) and w["picture"].get("image") and w["picture"].get("alt")):
-            errs.append(f"word '{name}': needs a picture with an image path and alt text (a real photo)")
+        pic = w.get("picture")
+        if not (isinstance(pic, dict) and pic.get("emoji")):
+            errs.append(f"word '{name}': needs an emoji")
         ss = w.get("example_sentences", [])
         if not rule["sentences"][0] <= len(ss) <= rule["sentences"][1]:
             errs.append(f"word '{name}': needs {rule['sentences'][0]} to {rule['sentences'][1]} sentence(s)")

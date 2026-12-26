@@ -255,7 +255,6 @@ function unitView(unit, onDone) {
     const buttons = unit.options.map((o) => {
       const media = unit.picture_options && unit.option_media?.[o];
       const m = media?.emoji ? media : null;   // no emoji: show the option text instead
-      // const m = unit.picture_options && unit.option_media?.[o];   // picture matching: the options are pictures
       return el("button", { class: "choice" + (m ? " piccard" : ""), "data-v": o, "aria-label": m ? o : null, onclick: () => send(o, buttons) }, m ? pictureFrame(m) : o);
     });
     input = el("div", { class: "choices", role: "group", "aria-label": "Answers" }, buttons);

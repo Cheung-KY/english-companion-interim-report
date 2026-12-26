@@ -84,9 +84,8 @@
               "We play outside on sunny days."
             ],
             "picture": {
-              "image": "/assets/img/vocab/sunny.jpg",
               "emoji": "☀️",
-              "alt": "a sunny day"
+              "alt": ""
             }
           },
           {
@@ -98,9 +97,8 @@
               "I carry an umbrella on rainy days."
             ],
             "picture": {
-              "image": "/assets/img/vocab/rainy.jpg",
               "emoji": "🌧️",
-              "alt": "a rainy day"
+              "alt": ""
             }
           },
           {
@@ -112,9 +110,8 @@
               "My kite flies on windy days."
             ],
             "picture": {
-              "image": "/assets/img/vocab/windy.jpg",
               "emoji": "💨",
-              "alt": "a windy day"
+              "alt": ""
             }
           },
           {
@@ -126,9 +123,8 @@
               "The cold milk is in the fridge."
             ],
             "picture": {
-              "image": "/assets/img/vocab/cold.jpg",
               "emoji": "🥶",
-              "alt": "a cold day"
+              "alt": ""
             }
           },
           {
@@ -140,9 +136,8 @@
               "My umbrella is red and yellow."
             ],
             "picture": {
-              "image": "/assets/img/vocab/umbrella.jpg",
               "emoji": "☂️",
-              "alt": "an umbrella"
+              "alt": ""
             }
           },
           {
@@ -154,9 +149,8 @@
               "My hat is on my head."
             ],
             "picture": {
-              "image": "/assets/img/vocab/hat.jpg",
               "emoji": "🧢",
-              "alt": "a hat"
+              "alt": ""
             }
           },
           {
@@ -168,9 +162,8 @@
               "My jacket has two big pockets."
             ],
             "picture": {
-              "image": "/assets/img/vocab/jacket.jpg",
               "emoji": "🧥",
-              "alt": "a jacket"
+              "alt": ""
             }
           },
           {
@@ -182,9 +175,8 @@
               "My red boots are by the door."
             ],
             "picture": {
-              "image": "/assets/img/vocab/boots.jpg",
               "emoji": "🥾",
-              "alt": "boots"
+              "alt": ""
             }
           }
         ]
@@ -216,19 +208,16 @@
           "picture_options": true,
           "option_media": {
             "a sunny day": {
-              "image": "/assets/img/vocab/sunny.jpg",
               "emoji": "☀️",
-              "alt": "a sunny day"
+              "alt": ""
             },
             "a windy day": {
-              "image": "/assets/img/vocab/windy.jpg",
               "emoji": "💨",
-              "alt": "a windy day"
+              "alt": ""
             },
             "a hat": {
-              "image": "/assets/img/vocab/hat.jpg",
               "emoji": "🧢",
-              "alt": "a hat"
+              "alt": ""
             }
           },
           "example": "We play outside on sunny days."
@@ -251,19 +240,16 @@
           "picture_options": true,
           "option_media": {
             "a cold day": {
-              "image": "/assets/img/vocab/cold.jpg",
               "emoji": "🥶",
-              "alt": "a cold day"
+              "alt": ""
             },
             "a rainy day": {
-              "image": "/assets/img/vocab/rainy.jpg",
               "emoji": "🌧️",
-              "alt": "a rainy day"
+              "alt": ""
             },
             "a jacket": {
-              "image": "/assets/img/vocab/jacket.jpg",
               "emoji": "🧥",
-              "alt": "a jacket"
+              "alt": ""
             }
           },
           "example": "I carry an umbrella on rainy days."
@@ -286,19 +272,16 @@
           "picture_options": true,
           "option_media": {
             "an umbrella": {
-              "image": "/assets/img/vocab/umbrella.jpg",
               "emoji": "☂️",
-              "alt": "an umbrella"
+              "alt": ""
             },
             "boots": {
-              "image": "/assets/img/vocab/boots.jpg",
               "emoji": "🥾",
-              "alt": "boots"
+              "alt": ""
             },
             "a windy day": {
-              "image": "/assets/img/vocab/windy.jpg",
               "emoji": "💨",
-              "alt": "a windy day"
+              "alt": ""
             }
           },
           "example": "My kite flies on windy days."
@@ -321,19 +304,16 @@
           "picture_options": true,
           "option_media": {
             "a cold day": {
-              "image": "/assets/img/vocab/cold.jpg",
               "emoji": "🥶",
-              "alt": "a cold day"
+              "alt": ""
             },
             "a hat": {
-              "image": "/assets/img/vocab/hat.jpg",
               "emoji": "🧢",
-              "alt": "a hat"
+              "alt": ""
             },
             "a sunny day": {
-              "image": "/assets/img/vocab/sunny.jpg",
               "emoji": "☀️",
-              "alt": "a sunny day"
+              "alt": ""
             }
           },
           "example": "The cold milk is in the fridge."
@@ -356,19 +336,16 @@
           "picture_options": true,
           "option_media": {
             "a jacket": {
-              "image": "/assets/img/vocab/jacket.jpg",
               "emoji": "🧥",
-              "alt": "a jacket"
+              "alt": ""
             },
             "an umbrella": {
-              "image": "/assets/img/vocab/umbrella.jpg",
               "emoji": "☂️",
-              "alt": "an umbrella"
+              "alt": ""
             },
             "a rainy day": {
-              "image": "/assets/img/vocab/rainy.jpg",
               "emoji": "🌧️",
-              "alt": "a rainy day"
+              "alt": ""
             }
           },
           "example": "My umbrella is red and yellow."
@@ -391,19 +368,16 @@
           "picture_options": true,
           "option_media": {
             "a jacket": {
-              "image": "/assets/img/vocab/jacket.jpg",
               "emoji": "🧥",
-              "alt": "a jacket"
+              "alt": ""
             },
             "a sunny day": {
-              "image": "/assets/img/vocab/sunny.jpg",
               "emoji": "☀️",
-              "alt": "a sunny day"
+              "alt": ""
             },
             "a cold day": {
-              "image": "/assets/img/vocab/cold.jpg",
               "emoji": "🥶",
-              "alt": "a cold day"
+              "alt": ""
             }
           },
           "example": "My jacket has two big pockets."

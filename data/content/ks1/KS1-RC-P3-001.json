@@ -14,9 +14,9 @@
     ]
   },
   "task_features": {
-    "purpose": "Pupils read a short story to find out what Mia does on a rainy day, then use the information to make a story map (finding out, interpreting and using information).",
-    "context": "Rainy days are common in Hong Kong. You walk to school in the rain and may see a small animal that needs help. A story map helps you remember what happens and how a character feels.",
-    "mode_of_thinking_and_doing": "Thinking: predict from the title and pictures, find facts, order events, work out a feeling and its reason. Doing: answer questions and build the story map.",
+    "purpose": "Read about Mia's rainy day. Use the facts to make a story map.",
+    "context": "It is a rainy day in Hong Kong. A small animal needs help.",
+    "mode_of_thinking_and_doing": "Think: find facts, order events and explain feelings. Do: answer questions and build a map.",
     "process": [
       {
         "step": 1,
@@ -49,7 +49,7 @@
         "knowledge_and_skills_used": "Speaking aloud; self-assessment"
       }
     ],
-    "product": "A story map: three events in order, and how Mia feels and why."
+    "product": "A story map: three events, plus how Mia feels and why."
   },
   "language_focus": {
     "grammar_items": [

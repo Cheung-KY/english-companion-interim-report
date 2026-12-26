@@ -209,8 +209,19 @@ button.chip[aria-pressed="true"]:hover {background: #dbe4f7}
 .score{font-size:2.4rem;font-family:var(--hand)}
 
 /* words */
-.wordgrid{display:grid !important;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));gap:.8rem;margin:1rem 0;align-items:stretch}
-.wordcard{display:flex; flex-direction: column; align-items: center;justify-content: flex-start;background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:.8rem;text-align:center}
+/* .wordgrid{display:grid !important;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));gap:.8rem;margin:1rem 0;align-items:stretch}
+.wordcard{display:flex; flex-direction: column; align-items: center;justify-content: flex-start;background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:.8rem;text-align:center} */
+
+.wordgrid{display:grid !important;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));grid-auto-rows:1fr;gap:.8rem;margin:1rem 0;align-items:stretch}
+.wordcard{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:.8rem;text-align:center}
+
+/* cancel the global "button + button" margin inside the grid */
+.wordgrid > .wordcard{margin:0;min-width:0;white-space:normal}
+
+/* empty and error messages take the full row */
+.wordgrid > :not(.wordcard){grid-column:1 / -1;margin:0;text-align:center}
+
+
 .wordcard:hover{border-color:var(--action)} 
 .wordcard .emoji{font-size:2.2rem;display:block}
 .wordcard b{font-size:1.05rem}
