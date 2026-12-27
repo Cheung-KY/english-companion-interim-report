@@ -3,7 +3,6 @@ from fastapi import APIRouter, Body
 
 from app.api.schemas import BuildIn, DocumentEdit, DocumentIn, DocumentPatch, PreviewIn, SearchIn, TaskCheckIn
 
-
 def build_router(comp) -> APIRouter:
     r = APIRouter()
 

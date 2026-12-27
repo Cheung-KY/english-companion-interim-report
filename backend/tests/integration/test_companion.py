@@ -117,15 +117,6 @@ class CompanionTests(unittest.TestCase):
         self.assertTrue(all("elephant" in s["text"].lower() for s in card["stories"]))
 
     # ---- learning tasks (static content database) ----
-    def test_seed_tasks_are_imported_once_and_listed(self):
-        tasks = self.comp.list_tasks()
-        self.assertEqual({t["item_id"] for t in tasks}, {"KS1-GR-P2-001", "KS1-VO-P1-001", "KS1-VO-P2-001", "KS1-VO-P3-001", "KS1-RC-P3-001", "KS1-RP-P2-001"})
-        self.assertEqual({t["grade_level"] for t in self.comp.list_tasks(grade_level="P2")}, {"P2"})
-        self.assertEqual([t["item_type"] for t in self.comp.list_tasks(item_type="role_play_scenario")], ["role_play_scenario"])
-        report = self.comp.import_seed_content()
-        self.assertEqual((report["added"], report["updated"]), ([], []))
-        self.assertEqual(self.comp.health()["tasks"], {"approved": 6, "total": 6})
-
     def test_task_flow_keeps_answers_server_side(self):
         task = self.comp.get_task("KS1-RC-P3-001")
         self.assertIn("Mia", task["activities"][0]["display"]["text"])

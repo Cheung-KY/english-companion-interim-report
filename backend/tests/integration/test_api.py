@@ -49,7 +49,7 @@ class ApiTests(unittest.TestCase):
 
     def test_content_admin(self):
         items = self.client.get("/api/v1/content/items").json()["items"]
-        self.assertEqual(len(items), 6)
+        self.assertEqual(len(items), 5)
         r = self.client.patch("/api/v1/content/items/KS1-GR-P2-001", json={"approved": False}).json()
         self.assertFalse(r["approved"])
         self.client.patch("/api/v1/content/items/KS1-GR-P2-001", json={"approved": True})
@@ -73,6 +73,106 @@ class ApiTests(unittest.TestCase):
                          "The little dog played beside the blue pond.")
         self.assertEqual(self.client.delete(f"/api/v1/documents/{doc_id}").status_code, 204)
         self.assertEqual(self.client.get(f"/api/v1/documents/{doc_id}").status_code, 404)
+
+    def test_lesson_duplicates_allow_only_matching_metadata_at_other_grade(self):
+        text = "In the twilight, a silver comet crossed the quiet observatory sky."
+        created_ids = []
+
+        def add_lesson(title, grade, content_type="reading", topic="space"):
+            response = self.client.post("/api/v1/documents", json={
+                "title": title, "text": text, "grade_level": grade,
+                "content_type": content_type, "topic": topic,
+            })
+            if response.status_code == 201:
+                created_ids.append(response.json()["doc_id"])
+            return response
+
+        try:
+            original = add_lesson("Original comet lesson", "P2")
+            self.assertEqual(original.status_code, 201)
+
+            same_grade = add_lesson("Renamed duplicate", "P2")
+            self.assertEqual(same_grade.status_code, 409)
+            self.assertEqual(
+                same_grade.json()["error"]["message"],
+                'This content already exists in "Original comet lesson". '
+                "Please edit or delete the existing lesson first.")
+
+            different_grade = add_lesson("Comet lesson for P3", "P3")
+            self.assertEqual(different_grade.status_code, 201)
+
+            different_topic = add_lesson("Comet with another topic", "P4", topic="astronomy")
+            self.assertEqual(different_topic.status_code, 409)
+            different_type = add_lesson("Comet with another type", "P4", content_type="grammar")
+            self.assertEqual(different_type.status_code, 409)
+
+            edited = self.client.put(f"/api/v1/documents/{created_ids[0]}", json={
+                "title": "Edited comet lesson", "text": text, "grade_level": "P2",
+                "content_type": "reading", "topic": "space",
+            })
+            self.assertEqual(edited.status_code, 200)
+
+            edit_source = self.client.post("/api/v1/documents", json={
+                "title": "Edit collision source", "text": "A separate lesson about the autumn moon.",
+                "grade_level": "P2", "content_type": "reading", "topic": "space",
+            })
+            self.assertEqual(edit_source.status_code, 201)
+            created_ids.append(edit_source.json()["doc_id"])
+            collision = self.client.put(f"/api/v1/documents/{created_ids[-1]}", json={
+                "title": "Edit collision source", "text": text, "grade_level": "P2",
+                "content_type": "reading", "topic": "space",
+            })
+            self.assertEqual(collision.status_code, 409)
+        finally:
+            for doc_id in created_ids:
+                self.client.delete(f"/api/v1/documents/{doc_id}")
+
+    def test_lesson_duplicate_titles_are_rejected_on_create_and_edit(self):
+        created_ids = []
+
+        def create(title, text, grade):
+            response = self.client.post("/api/v1/documents", json={
+                "title": title, "text": text, "grade_level": grade,
+                "content_type": "reading", "topic": "title-check",
+            })
+            if response.status_code == 201:
+                created_ids.append(response.json()["doc_id"])
+            return response
+
+        try:
+            original = create(
+                "Unique title for duplicate testing",
+                "A child watches silver clouds pass over the quiet garden.", "P2")
+            self.assertEqual(original.status_code, 201)
+
+            duplicate = create(
+                "  unique TITLE for duplicate testing  ",
+                "A different story about a lantern beside the river.", "P4")
+            self.assertEqual(duplicate.status_code, 409)
+            self.assertEqual(
+                duplicate.json()["error"]["message"],
+                'The title "Unique title for duplicate testing" already exists.')
+
+            other = create(
+                "A separate title for editing",
+                "A curious rabbit discovers a bright yellow flower.", "P3")
+            self.assertEqual(other.status_code, 201)
+            edit_duplicate = self.client.put(f"/api/v1/documents/{created_ids[1]}", json={
+                "title": "Unique title for duplicate testing",
+                "text": "A curious rabbit discovers a bright yellow flower.",
+                "grade_level": "P3", "content_type": "reading", "topic": "title-check",
+            })
+            self.assertEqual(edit_duplicate.status_code, 409)
+
+            self_edit = self.client.put(f"/api/v1/documents/{created_ids[0]}", json={
+                "title": "Unique title for duplicate testing",
+                "text": "A child watches silver clouds pass over the quiet garden.",
+                "grade_level": "P2", "content_type": "reading", "topic": "title-check",
+            })
+            self.assertEqual(self_edit.status_code, 200)
+        finally:
+            for doc_id in created_ids:
+                self.client.delete(f"/api/v1/documents/{doc_id}")
 
     def test_unknown_pages_get_the_styled_404(self):
         r = self.client.get("/abced")

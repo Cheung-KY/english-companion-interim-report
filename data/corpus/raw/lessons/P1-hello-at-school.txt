@@ -1,0 +1,12 @@
+Title: Hello at School
+Level: P1
+Type: reading
+Topic: greetings
+
+It is a new day.
+Tim says, 'Good morning, Joy!'
+Joy says, 'Hello, Tim!'
+Tim asks, 'How are you?'
+Joy says, 'I am fine.'
+Meet my friend, Leo.
+Nice to meet you, Leo.

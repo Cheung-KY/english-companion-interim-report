@@ -17,7 +17,6 @@ from app.core.config import Settings, load_settings
 from app.core.errors import AppError, NotFound
 from app.services.companion import VERSION, Companion
 
-
 class Site(StaticFiles):
     """The frontend files. An unknown page gets the styled web/404.html with a real 404 status."""
 

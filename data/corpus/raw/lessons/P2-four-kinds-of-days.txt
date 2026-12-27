@@ -1,0 +1,9 @@
+Title: Four Kinds of Days
+Level: P2
+Type: vocabulary
+Topic: weather
+
+On a sunny day, the sky is bright. I wear a hat.
+On a rainy day, the ground is wet. I wear my boots and take an umbrella.
+On a windy day, the leaves fly around. I hold my hat.
+On a cold day, I wear a warm jacket.

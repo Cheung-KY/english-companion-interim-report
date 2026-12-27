@@ -3,20 +3,36 @@ import { $, el, clear, nav, note, marked, evidenceLink } from "/js/ui.js";
 
 nav("search");
 const app = $("#app");
-const EXAMPLES = ["past tense of go", "what animals are at the zoo", "plural of mouse", "where is the ball"];
 
 const input = el("input", { type: "search", id: "q", maxlength: "200", placeholder: "Ask about a word, a story or a grammar rule", autocomplete: "off" });
-// const grade = el("select", { id: "g" }, el("option", { value: "" }, "All lessons"),
-//   ["P1", "P2", "P3", "P4", "P5", "P6"].map((g) => el("option", { value: g }, `Lessons up to ${g}`)));
 const grade = el("select", { id: "g"}, [["", "All levels"], ["KS1", "All of Key Stage 1"], ["KS2", "All of Key Stage 2"], ["P1", "P1"], ["P2", "P2"], ["P3", "P3"], ["P4", "P4"], ["P5", "P5"], ["P6", "P6"]].map(([v, t]) => el("option", { value: v }, t)));
 const out = el("div", { "aria-live": "polite" });
 const form = el("form", { onsubmit: (e) => { e.preventDefault(); run(input.value); } },
   el("div", { class: "row" }, el("div", { class: "grow" }, el("label", { for: "q" }, "Your question"), input),
     el("div", {}, el("label", { for: "g" }, "Level"), grade), el("button", { type: "submit" }, "Search")));
-app.append(el("h1", {}, "Ask your lessons"),
-  el("p", { class: "muted" }, "Search your lessons for answers to your questions."), form,
-  el("div", { class: "chips", style: "margin-top:.8rem" }, EXAMPLES.map((x) => el("button", { class: "chip", type: "button", onclick: () => { input.value = x; run(x); } }, x))), out);
 
+const chips = el("div", { class: "chips", style: "margin-top:.8rem", "aria-label": "Example searches" });
+app.append(el("h1", {}, "Ask your lessons"),
+  el("p", { class: "muted" }, "Search your lessons for answers to your questions."), form, chips, out);
+
+async function loadChips() {
+  try {
+    const { documents } = await api.documents();
+    const labels = new Map();   // lower-case key -> label, which removes duplicates
+    for (const d of documents) {
+      if (!d.approved) continue;
+      // topic first; otherwise the first title word that is not "a", "an" or "the"
+      const label = d.topic?.trim() ||
+        (d.title || "").split(/\s+/).find((w) => w && !/^(a|an|the)$/i.test(w))?.replace(/[^\p{L}\p{N}'-]+$/u, "");
+      if (label && !labels.has(label.toLowerCase())) labels.set(label.toLowerCase(), label);
+    }
+    chips.replaceChildren(...[...labels.values()].slice(0, 6).map((x) =>
+      el("button", { class: "chip", type: "button", onclick: () => { input.value = x; run(x); } }, x)));
+  } catch {
+    chips.replaceChildren();   // chips are optional: searching still works without them
+  }
+}
+loadChips();
 async function run(query) {
   query = query.trim();
   if (!query) { 

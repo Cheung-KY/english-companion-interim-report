@@ -1,0 +1,11 @@
+Title: What Can Kim Do?
+Level: P1
+Type: grammar
+Topic: abilities
+
+Kim can hop and clap.
+Kim can draw a fish.
+Kim can't skate yet.
+Kim can't play the piano.
+Can you hop like Kim?
+Yes, I can hop too.

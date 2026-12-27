@@ -130,8 +130,6 @@ async function preview(docId) {
       )
     );
     clear(previewBox).append(el("h3", {}, `${r.n_chunks} chunks for “${docId}” (${r.char_count} characters)`), ...chunkEls);
-      // r.chunks.map((c) => el("div", { class: "chunk" }, el("div", { class: "muted small" }, `#${c.ordinal} · characters ${c.start_char}–${c.end_char}`), c.text)));
-      previewBox.scrollIntoView({ behavior: "smooth" });
   } catch (e) { say("care", e.message); }
 }
 
@@ -159,13 +157,18 @@ const addForm = el("form", { class: "card", onsubmit: async (e) => {
       await api.editDocument(editingDocId, body);
       resetLessonForm();
       say("good", "Lesson updated. It is hidden from learners until you approve it; rebuild the index to apply the change.");
+      file.value = "";
     } else {
       await api.addDocument(body);
       title.value = text.value = topic.value = "";
       say("good", "Added. It stays hidden from learners until you tick “approved”.");
+      file.value = "";
     }
     refresh();
-  } catch (err) { formMsg.append(note("care", err.message)); } } },
+  } catch (err) {
+    formMsg.replaceChildren(note("care", err.message));
+    // formMsg.scrollIntoView({ behavior: "smooth", block: "center" });
+  } } },
   el("h2", { id: "lesson-form-title" }, "Add a lesson"),
   formMsg,
   el("div", { class: "row" }, el("div", { class: "grow" }, el("label", { for: "t" }, "Title"), title),
@@ -197,7 +200,6 @@ async function startEdit(doc) {
     submitLessonButton.textContent = "Save changes";
     cancelEditButton.hidden = false;
     addForm.querySelector("#lesson-form-title").textContent = "Edit a lesson";
-    addForm.scrollIntoView({ behavior: "smooth" });
   } catch (err) { say("care", err.message); }
 }
 
@@ -211,9 +213,7 @@ async function removeLesson(doc) {
     await api.deleteDocument(doc.doc_id);
     if (editingDocId === doc.doc_id) resetLessonForm();
     say("good", "Lesson deleted. Rebuild the index to apply the change.");
-    refresh();
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  } catch (err) { say("care", err.message); }
+    refresh();  } catch (err) { say("care", err.message); }
 }
 
 app.append(el("h1", {}, "Library"), el("p", { class: "muted" }, "For teachers: choose which lessons learners can search, and check how they are split into passages."),

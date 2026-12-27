@@ -1,0 +1,11 @@
+Title: At the Bakery
+Level: P2
+Type: reading
+Topic: shopping
+
+Leo is at a bakery.
+The baker says, 'Hello! Can I help you?'
+Leo says, 'Can I have a bun, please?'
+The baker says, 'Here you are. It is six dollars.'
+Leo pays and says, 'Thank you!'
+The baker says, 'You're welcome. Goodbye!'

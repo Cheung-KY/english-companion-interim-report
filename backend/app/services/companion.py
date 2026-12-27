@@ -17,6 +17,12 @@ from app.core.hashing import stable_hash
 from app.core.text import grade_rank
 from app.ingestion.chunking import make_chunker
 from app.ingestion.documents import build_document, load_manifest
+from app.ingestion.duplicates import (
+    duplicate_message,
+    duplicate_title_message,
+    find_duplicate,
+    find_duplicate_title,
+)
 from app.ingestion.normalize import normalize_text
 from app.retrieval.embedding import get_embedder
 from app.retrieval.evidence import build_evidence, context_window
@@ -91,6 +97,13 @@ class Companion:
             raise BadRequest(f"content_type must be one of {CONTENT_TYPES}.")
         if not title.strip() or len(normalize_text(text)) < 20:
             raise BadRequest("A document needs a title and at least a sentence of text.")
+        documents = self.db.list_documents(with_text=True)
+        duplicate_title = find_duplicate_title(documents, title)
+        if duplicate_title:
+            raise Conflict(duplicate_title_message(duplicate_title))
+        duplicate = find_duplicate(documents, text, grade_level, content_type, topic)
+        if duplicate:
+            raise Conflict(duplicate_message(duplicate))
         base, doc_id, n = slugify(title), slugify(title), 2
         while self.db.get_document(doc_id):
             doc_id, n = f"{base}-{n}", n + 1
@@ -118,6 +131,15 @@ class Companion:
             raise BadRequest(f"content_type must be one of {CONTENT_TYPES}.")
         if not values["title"].strip() or len(normalize_text(values["text"])) < 20:
             raise BadRequest("A document needs a title and at least a sentence of text.")
+        documents = self.db.list_documents(with_text=True)
+        duplicate_title = find_duplicate_title(documents, values["title"], exclude_doc_id=doc_id)
+        if duplicate_title:
+            raise Conflict(duplicate_title_message(duplicate_title))
+        duplicate = find_duplicate(
+            documents, values["text"], values["grade_level"],
+            values["content_type"], values["topic"], exclude_doc_id=doc_id)
+        if duplicate:
+            raise Conflict(duplicate_message(duplicate))
         edited = build_document(
             doc_id, values["text"], title=values["title"].strip(), grade_level=values["grade_level"],
             content_type=values["content_type"], topic=values["topic"], licence=current["licence"],

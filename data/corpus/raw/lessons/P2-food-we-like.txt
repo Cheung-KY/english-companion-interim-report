@@ -1,0 +1,10 @@
+Title: Food We Like
+Level: P2
+Type: grammar
+Topic: likes and dislikes
+
+This is Jo. Jo likes grapes. He does not like eggs.
+Jo asks, 'Do you like noodles?'
+Ann says, 'Yes, I do. I like noodles.'
+Jo asks, 'Do you like fish?'
+Ann says, 'No, I don't. I don't like fish.'
