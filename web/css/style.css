@@ -7,7 +7,6 @@
   --hand:"Segoe Print","Bradley Hand","Marker Felt","Comic Sans MS",ui-rounded,cursive;
 }
 *{box-sizing:border-box}
-/* html{font-size:112.5%} */
 html{font-size:112.5%; overflow-x: hidden}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.5; overflow-x: hidden; min-width: 0}
 h1,h2,h3{line-height:1.2;margin:0 0 .5rem}
@@ -95,7 +94,7 @@ button.chip[aria-pressed="true"]:hover {background: #dbe4f7}
 /* messages */
 .note{border-left:6px solid var(--rule);background:#fff;padding:.8rem 1rem;border-radius:8px;margin:1rem 0}
 .note.care{border-color:var(--try);background:var(--try-bg)} .note.good{border-color:var(--go);background:var(--go-bg)}
- .note.info {
+.note.info {
   position: fixed;
   top: 1rem;
   left: 50%;
@@ -142,7 +141,6 @@ button.chip[aria-pressed="true"]:hover {background: #dbe4f7}
 /* practice */
 .choices {
   display: grid;
-  /* grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); */
   grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
   gap: .75rem;
   align-items: stretch;
@@ -211,9 +209,6 @@ button.chip[aria-pressed="true"]:hover {background: #dbe4f7}
 .score{font-size:2.4rem;font-family:var(--hand)}
 
 /* words */
-/* .wordgrid{display:grid !important;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));gap:.8rem;margin:1rem 0;align-items:stretch}
-.wordcard{display:flex; flex-direction: column; align-items: center;justify-content: flex-start;background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:.8rem;text-align:center} */
-
 .wordgrid{display:grid !important;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));grid-auto-rows:1fr;gap:.8rem;margin:1rem 0;align-items:stretch}
 .wordcard{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:.8rem;text-align:center}
 
@@ -222,7 +217,6 @@ button.chip[aria-pressed="true"]:hover {background: #dbe4f7}
 
 /* empty and error messages take the full row */
 .wordgrid > :not(.wordcard){grid-column:1 / -1;margin:0;text-align:center}
-
 
 .wordcard:hover{border-color:var(--action)} 
 .wordcard .emoji{font-size:2.2rem;display:block}
@@ -292,7 +286,6 @@ table{border-collapse:collapse;width:100%} th,td{text-align:left;padding:.5rem .
 .wordchip[disabled]{opacity:.35}
 .wordbox{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.3rem 0 .8rem}
 /* reference material stays beside the question */
-/* .withref{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.2rem;align-items:start} */
 .withref{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.2rem;align-items:start; width: 100%;min-width: 0}
 .refpanel{position:sticky;top:.6rem;max-height:85vh;overflow:auto;background:#fff;border:2px solid var(--line);border-radius:14px;padding:.8rem 1rem; min-width: 0; max-width: 100%}
 .refpanel .card{box-shadow:none;border:0;padding:.2rem 0}
@@ -303,10 +296,6 @@ table{border-collapse:collapse;width:100%} th,td{text-align:left;padding:.5rem .
 .pic img{width:100%;height:100%;object-fit:cover}
 .pic .emoji{font-size:4rem;line-height:1}
 .pic.small{width:5rem;height:5rem}
-/* .pictures{display:flex;flex-wrap:nowrap;align-items:center;gap:.6rem;overflow-x: auto;padding-bottom: .3rem;} */
-/* .pictures > .pic{width:auto;height:auto;flex:0 0 auto;background:transparent;border:none;overflow:visible} */
-/* .pictures > .pic > .emoji{display:inline-block;width:100%;font-size:2.2rem;line-height:1;text-align:center} */
-
 .pictures {display: flex;gap: 1rem;flex-wrap: wrap;}
 .pictures > .pic {display: flex;flex-direction: column;align-items: center;background: #fff;border: 2px solid var(--line);border-radius: 12px;padding:.5rem;width: 7rem;text-align: center;}
 .pictures > .pic > .emoji {font-size: 2.5rem;line-height: 1;margin-bottom: 0.3rem;}
@@ -337,8 +326,6 @@ form .row button[type="submit"] {height: 50.92px;padding: 0 1.25rem;white-space:
   .tabs { width: 100%; align-items: flex-end; gap: .15rem; }
   .tabs a { padding: .32rem .45rem; font-size: .84rem; }
   .tabs a[aria-current=page] { border-radius: 8px 8px 0 0; }
-
-  /* Ask page stays stacked – already handled earlier */
 
   /* Library table: do NOT force wrap on cells */
   .card table {
@@ -515,3 +502,6 @@ button:has(+ .dialogue),
 .answerline > button,
 .tiles > button,
 .wordbox > button { margin: 0; }
+
+/* chips are spaced by "gap", not by the global button margin */
+.chips > button { margin: 0; }
