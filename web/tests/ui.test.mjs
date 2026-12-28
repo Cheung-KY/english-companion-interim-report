@@ -1,7 +1,7 @@
 // Run from the repo root:  node --test web/tests
 import test from "node:test";
 import assert from "node:assert/strict";
-import { add, set, richText } from "../js/ui.js";
+import { add, set, el, richText } from "../js/ui.js";
 import { install, all } from "./smoke/dom.mjs";
 
 const fakeParent = () => ({ items: [], append(x) { this.items.push(x); }, replaceChildren() { this.items = []; } });
@@ -17,6 +17,19 @@ test("set replaces existing children", () => {
   add(p, "old");
   set(p, "new", undefined);
   assert.deepEqual(p.items, ["new"]);
+});
+
+test("text inputs filter unsupported characters and preserve emoji sequences", () => {
+  install();
+  const input = el("input", { type: "text" });
+  input.value = "Aé中🙂👨🏽‍🚀❤️🇭🇰1️⃣— !";
+  input.fire("input");
+  assert.equal(input.value, "A🙂👨🏽‍🚀❤️🇭🇰1️⃣ !");
+
+  const textarea = el("textarea");
+  textarea.value = "Hello\n世界 🚀";
+  textarea.fire("input");
+  assert.equal(textarea.value, "Hello\n 🚀");
 });
 
 test("richText turns **bold** into <strong> and leaves no raw markers", () => {

@@ -2,14 +2,43 @@
 // so text from uploaded documents cannot inject markup.
 export const $ = (sel, root = document) => root.querySelector(sel);
 
+const ASCII_PUNCTUATION = new Set("!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~");
+const EMOJI_CHARACTER = /^[\p{Emoji}\p{Emoji_Component}\u200D\uFE0E\uFE0F\u20E3]$/u;
+
+function filterTextInput(value, multiline) {
+  return [...String(value)].filter((character) =>
+    /[A-Za-z0-9 ]/.test(character) ||
+    ASCII_PUNCTUATION.has(character) ||
+    EMOJI_CHARACTER.test(character) ||
+    (multiline && (character === "\n" || character === "\r"))).join("");
+}
+
 export function el(tag, attrs = {}, ...kids) {
   const n = document.createElement(tag);
+  const tagName = tag.toLowerCase();
+  const multiline = tagName === "textarea";
+  const filterable = multiline || (tagName === "input" && ["text", "search"].includes(attrs?.type));
+  const filterValue = () => {
+    const original = n.value;
+    const filtered = filterTextInput(original, multiline);
+    if (filtered === original) return;
+
+    const start = n.selectionStart, end = n.selectionEnd;
+    n.value = filtered;
+    if (start != null && end != null && typeof n.setSelectionRange === "function") {
+      n.setSelectionRange(
+        filterTextInput(original.slice(0, start), multiline).length,
+        filterTextInput(original.slice(0, end), multiline).length);
+    }
+  };
+  if (filterable) n.addEventListener("input", filterValue);
   for (const [k, v] of Object.entries(attrs || {})) {
     if (v === false || v == null) continue;
     if (k === "class") n.className = v;
     else if (k.startsWith("on") && typeof v === "function") n.addEventListener(k.slice(2), v);
     else n.setAttribute(k, v === true ? "" : v);
   }
+  if (filterable) filterValue();
   for (const kid of kids.flat()) {
     if (kid == null || kid === false) continue;
     n.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
