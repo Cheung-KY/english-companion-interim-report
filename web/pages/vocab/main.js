@@ -85,12 +85,12 @@ async function showWord(word) {
     el("h2", {}, "In a sentence"), el("ul", { class: "examples" }, w.examples.map((e) => el("li", {}, e))),
     w.related.length ? el("div", {}, el("h2", {}, "More words about " + w.topic),
       el("div", { class: "chips" }, w.related.map((r) => el("button", { class: "chip", onclick: () => showWord(r) }, r)))) : null,
-    el("h2", { style: "margin-top:1.5rem" }, "Find it in a story"),
+    el("h2", { style: "margin-top:1.5rem" }, "Find it in a lesson"),
     w.stories.length ? w.stories.map((s) => el("div", { class: "card result" },
       el("h3", {}, s.doc_title, el("span", { class: "badge" }, s.grade_level)),
       el("p", { class: "text" }, marked(s.text, s.highlights)),
-      el("a", { href: evidenceLink(s.chunk_id, s.build_id, w.word) }, "Read the whole story")))
-      : el("p", { class: "muted" }, "This word is not in any story yet."));
+      el("a", { href: evidenceLink(s.chunk_id, s.build_id, w.word) }, "Read it in the lesson")))
+      : el("p", { class: "muted" }, "This word is not in any lesson yet."));
 }
 
 showList();

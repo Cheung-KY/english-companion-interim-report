@@ -14,42 +14,42 @@
     ]
   },
   "task_features": {
-    "purpose": "Pupils learn eight weather and clothes words, three at a time with pictures and short sentences, so they can say what the weather is and what to wear (exploring and applying ideas).",
-    "context": "Hong Kong weather changes often: sunny, rainy, windy or cold. Before school you decide what to wear. These words help you talk about it.",
-    "mode_of_thinking_and_doing": "Thinking: use pictures and clues to find the right word. Doing: click pictures and words to match, solve riddles and finish sentences.",
+    "purpose": "Learn weather and clothes words.",
+    "context": "You choose clothes before school.",
+    "mode_of_thinking_and_doing": "Think: look for clues. Do: click the answers.",
     "process": [
       {
         "step": 1,
         "stage": "before",
-        "student_action": "Look at the words, three at a time. Read each picture and its short sentences aloud.",
+        "student_action": "Read the words and sentences.",
         "knowledge_and_skills_used": "Using picture clues; reading short sentences; pronunciation"
       },
       {
         "step": 2,
         "stage": "during",
-        "student_action": "Match six words to pictures by clicking.",
+        "student_action": "Match words to pictures.",
         "knowledge_and_skills_used": "Matching words and pictures"
       },
       {
         "step": 3,
         "stage": "during",
-        "student_action": "Solve three riddles by clicking the word.",
+        "student_action": "Solve three riddles.",
         "knowledge_and_skills_used": "Listening and reading for key words"
       },
       {
         "step": 4,
         "stage": "task",
-        "student_action": "Match each word to its sentence by clicking. This completes your weather and clothes sentences.",
+        "student_action": "Finish your weather sentences.",
         "knowledge_and_skills_used": "Using the meaning of a sentence to choose a word"
       },
       {
         "step": 5,
         "stage": "after",
-        "student_action": "Look at your finished sentences, read them aloud and tick the self-check.",
+        "student_action": "Tick what you can do.",
         "knowledge_and_skills_used": "Speaking aloud; self-assessment"
       }
     ],
-    "product": "Four finished weather and clothes sentences."
+    "product": "Four weather sentences."
   },
   "language_focus": {
     "vocabulary": [

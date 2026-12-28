@@ -14,42 +14,42 @@
     ]
   },
   "task_features": {
-    "purpose": "Tell the Snack Helper your likes. Use 'Do you like ...?' answers.",
-    "context": "Healthy Snack Day is coming. Your Snack Card shows your likes.",
-    "mode_of_thinking_and_doing": "Think: read the card and choose answers. Do: tap words and build sentences.",
+    "purpose": "Say what you like and don't like.",
+    "context": "It is Healthy Snack Day soon.",
+    "mode_of_thinking_and_doing": "Think: read the card. Do: build sentences.",
     "process": [
       {
         "step": 1,
         "stage": "before",
-        "student_action": "Read the dialogue between Amy and Ben and say each line aloud.",
+        "student_action": "Read Amy and Ben's talk.",
         "knowledge_and_skills_used": "Reading with picture clues; noticing the pattern of 'Do you like ...?'; vocabulary: apple, banana, milk, bread"
       },
       {
         "step": 2,
         "stage": "during",
-        "student_action": "Practise with six short items: choose, complete and put words in order.",
+        "student_action": "Practise asking and answering.",
         "knowledge_and_skills_used": "Matching form to meaning; word order in questions and statements"
       },
       {
         "step": 3,
         "stage": "task",
-        "student_action": "Read your Snack Card and answer the Snack Helper's four questions with the right short answers.",
+        "student_action": "Answer the Snack Helper.",
         "knowledge_and_skills_used": "Reading a picture card; choosing between Yes/No answers; using 'do' and 'don't'"
       },
       {
         "step": 4,
         "stage": "task",
-        "student_action": "Build four sentences for your Snack Day Card.",
+        "student_action": "Build your Snack Day Card.",
         "knowledge_and_skills_used": "Word order in 'I like ...' and 'I don't like ...'; capital letters and full stops"
       },
       {
         "step": 5,
         "stage": "after",
-        "student_action": "Look at your finished Snack Day Card, read it and do the self-check.",
+        "student_action": "Tick what you can do.",
         "knowledge_and_skills_used": "Speaking aloud; self-assessment"
       }
     ],
-    "product": "A Snack Day Card with four sentences."
+    "product": "A Snack Day Card."
   },
   "language_focus": {
     "grammar_items": [

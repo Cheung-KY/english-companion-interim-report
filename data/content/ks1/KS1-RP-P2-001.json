@@ -14,36 +14,36 @@
     ]
   },
   "task_features": {
-    "purpose": "Pupils use polite English to buy a snack at the school tuck shop, so they can get what they need and be kind to others (getting things done and keeping good relationships).",
-    "context": "It is recess. You want to buy a snack at the school tuck shop. Mrs Chan, the tuck shop helper, serves you. In the role play you choose to be Amy or Ken, and the companion plays the other roles.",
-    "mode_of_thinking_and_doing": "Thinking: read the menu, choose the right polite words for each turn. Doing: act out the role play by tapping what to say.",
+    "purpose": "Learn to buy a snack politely.",
+    "context": "It is recess at the tuck shop.",
+    "mode_of_thinking_and_doing": "Think: choose polite words. Do: act it out.",
     "process": [
       {
         "step": 1,
         "stage": "before",
-        "student_action": "Look at the picture menu and the key phrases. Say the snack words and prices aloud.",
+        "student_action": "Read the menu and key phrases.",
         "knowledge_and_skills_used": "Vocabulary; numbers 1 to 10; pronunciation"
       },
       {
         "step": 2,
         "stage": "during",
-        "student_action": "Check two prices on the menu. The menu stays on the screen.",
+        "student_action": "Check the prices.",
         "knowledge_and_skills_used": "Reading numbers; finding information on a menu"
       },
       {
         "step": 3,
         "stage": "task",
-        "student_action": "Choose to be Amy or Ken and act out the tuck shop role play. On your turns, tap the right polite words. The menu and key phrases stay on the screen.",
+        "student_action": "Act out buying a snack.",
         "knowledge_and_skills_used": "Role-taking; polite language; listening to the other roles"
       },
       {
         "step": 4,
         "stage": "after",
-        "student_action": "Look at your finished conversation, read your lines aloud and do the self-check.",
+        "student_action": "Tick what you can do.",
         "knowledge_and_skills_used": "Speaking aloud; self-assessment"
       }
     ],
-    "product": "A completed tuck shop conversation in which you ask politely, thank Mrs Chan and say goodbye."
+    "product": "A tuck shop talk."
   },
   "language_focus": {
     "grammar_items": [

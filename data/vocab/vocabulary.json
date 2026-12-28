@@ -520,6 +520,669 @@
     "I draw a picture of my family.",
     "She can draw a cat."
    ]
+  },
+  {
+   "word": "giraffe",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "animals",
+   "emoji": "🦒",
+   "image": null,
+   "definition": "a tall animal with a very long neck",
+   "examples": [
+    "The giraffe eats leaves from the tall tree.",
+    "We saw two giraffes at the zoo."
+   ]
+  },
+  {
+   "word": "dolphin",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "animals",
+   "emoji": "🐬",
+   "image": null,
+   "definition": "a clever sea animal that can jump out of the water",
+   "examples": [
+    "A dolphin jumped high above the waves.",
+    "Dolphins live in groups in the sea."
+   ]
+  },
+  {
+   "word": "vegetable",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "food",
+   "emoji": "🥦",
+   "image": null,
+   "definition": "a plant or part of a plant that we eat",
+   "examples": [
+    "Broccoli is my favourite vegetable.",
+    "We should eat vegetables every day."
+   ]
+  },
+  {
+   "word": "delicious",
+   "pos": "adjective",
+   "grade_level": "P4",
+   "topic": "food",
+   "emoji": "😋",
+   "image": null,
+   "definition": "having a very good taste",
+   "examples": [
+    "Grandma made a delicious soup.",
+    "The mango was sweet and delicious."
+   ]
+  },
+  {
+   "word": "playground",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "school",
+   "emoji": "🛝",
+   "image": null,
+   "definition": "an outdoor place where children play",
+   "examples": [
+    "We play tag in the playground.",
+    "The playground is busy at recess."
+   ]
+  },
+  {
+   "word": "dictionary",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "school",
+   "emoji": "📔",
+   "image": null,
+   "definition": "a book that tells you what words mean",
+   "examples": [
+    "I looked up the word in a dictionary.",
+    "There is a dictionary on every desk."
+   ]
+  },
+  {
+   "word": "cousin",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "family",
+   "emoji": "🧒",
+   "image": null,
+   "definition": "the child of your aunt or uncle",
+   "examples": [
+    "My cousin lives in Sha Tin.",
+    "I play games with my cousin on Sunday."
+   ]
+  },
+  {
+   "word": "storm",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "weather",
+   "emoji": "⛈️",
+   "image": null,
+   "definition": "very bad weather with strong wind and heavy rain",
+   "examples": [
+    "The storm broke some tree branches.",
+    "We stayed indoors during the storm."
+   ]
+  },
+  {
+   "word": "climb",
+   "pos": "verb",
+   "grade_level": "P4",
+   "topic": "actions",
+   "emoji": "🧗",
+   "image": null,
+   "definition": "to go up something using your hands and feet",
+   "examples": [
+    "The boys climb the wall at the sports centre.",
+    "Monkeys can climb very quickly."
+   ]
+  },
+  {
+   "word": "borrow",
+   "pos": "verb",
+   "grade_level": "P4",
+   "topic": "actions",
+   "emoji": "🤝",
+   "image": null,
+   "definition": "to take something and give it back later",
+   "examples": [
+    "May I borrow your ruler, please?",
+    "I borrowed two books from the library."
+   ]
+  },
+  {
+   "word": "museum",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "places",
+   "emoji": "🏛️",
+   "image": null,
+   "definition": "a place where we can see old or interesting things",
+   "examples": [
+    "We visited the science museum.",
+    "The museum has a room about space."
+   ]
+  },
+  {
+   "word": "hospital",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "places",
+   "emoji": "🏥",
+   "image": null,
+   "definition": "a place where sick or hurt people get care",
+   "examples": [
+    "The nurse works at a hospital.",
+    "He went to hospital with a broken arm."
+   ]
+  },
+  {
+   "word": "hobby",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "hobbies",
+   "emoji": "🧩",
+   "image": null,
+   "definition": "something you enjoy doing in your free time",
+   "examples": [
+    "My hobby is collecting stamps.",
+    "Do you have a new hobby?"
+   ]
+  },
+  {
+   "word": "nervous",
+   "pos": "adjective",
+   "grade_level": "P4",
+   "topic": "feelings",
+   "emoji": "😟",
+   "image": null,
+   "definition": "worried about something that is going to happen",
+   "examples": [
+    "I felt nervous before the test.",
+    "She was nervous on the first day."
+   ]
+  },
+  {
+   "word": "butterfly",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "animals",
+   "emoji": "🦋",
+   "image": null,
+   "definition": "an insect with large colourful wings",
+   "examples": [
+    "A butterfly landed on the flower.",
+    "The caterpillar slowly became a butterfly."
+   ]
+  },
+  {
+   "word": "habitat",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "animals",
+   "emoji": "🏞️",
+   "image": null,
+   "definition": "the natural home of an animal or plant",
+   "examples": [
+    "A pond is a good habitat for frogs.",
+    "Cutting down trees destroys many habitats."
+   ]
+  },
+  {
+   "word": "ingredient",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "food",
+   "emoji": "🧂",
+   "image": null,
+   "definition": "one of the foods used to make a dish",
+   "examples": [
+    "Flour is the main ingredient in this cake.",
+    "We bought all the ingredients at the market."
+   ]
+  },
+  {
+   "word": "healthy",
+   "pos": "adjective",
+   "grade_level": "P5",
+   "topic": "health",
+   "emoji": "💪",
+   "image": null,
+   "definition": "good for your body, or not ill",
+   "examples": [
+    "Fruit is a healthy snack.",
+    "Regular exercise keeps us healthy."
+   ]
+  },
+  {
+   "word": "exercise",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "health",
+   "emoji": "🏋️",
+   "image": null,
+   "definition": "activity that keeps your body strong and fit",
+   "examples": [
+    "Swimming is good exercise.",
+    "We should do some exercise every day."
+   ]
+  },
+  {
+   "word": "experiment",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "school",
+   "emoji": "🧪",
+   "image": null,
+   "definition": "a test done to find out something",
+   "examples": [
+    "We did an experiment with magnets.",
+    "The experiment showed that salt melts ice."
+   ]
+  },
+  {
+   "word": "relative",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "family",
+   "emoji": "👪",
+   "image": null,
+   "definition": "a person in your family",
+   "examples": [
+    "Many relatives came to the dinner.",
+    "I have a relative who lives in Canada."
+   ]
+  },
+  {
+   "word": "temperature",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "weather",
+   "emoji": "🌡️",
+   "image": null,
+   "definition": "how hot or cold something is",
+   "examples": [
+    "The temperature rose to thirty degrees.",
+    "The nurse took my temperature."
+   ]
+  },
+  {
+   "word": "typhoon",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "weather",
+   "emoji": "🌀",
+   "image": null,
+   "definition": "a very strong tropical storm with powerful winds",
+   "examples": [
+    "Schools close when a strong typhoon comes.",
+    "The typhoon brought heavy rain to Hong Kong."
+   ]
+  },
+  {
+   "word": "decide",
+   "pos": "verb",
+   "grade_level": "P5",
+   "topic": "actions",
+   "emoji": "🤔",
+   "image": null,
+   "definition": "to choose something after thinking about it",
+   "examples": [
+    "We decided to visit the park.",
+    "I cannot decide which book to read."
+   ]
+  },
+  {
+   "word": "volunteer",
+   "pos": "verb",
+   "grade_level": "P5",
+   "topic": "actions",
+   "emoji": "🙋",
+   "image": null,
+   "definition": "to offer to help without being paid",
+   "examples": [
+    "I volunteered to clean the beach.",
+    "Many students volunteer at the food bank."
+   ]
+  },
+  {
+   "word": "journey",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "travel",
+   "emoji": "🚆",
+   "image": null,
+   "definition": "travelling from one place to another",
+   "examples": [
+    "The journey to school takes twenty minutes.",
+    "We had a long journey by train."
+   ]
+  },
+  {
+   "word": "instrument",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "hobbies",
+   "emoji": "🎻",
+   "image": null,
+   "definition": "an object used to play music",
+   "examples": [
+    "The violin is my favourite instrument.",
+    "Can you play a musical instrument?"
+   ]
+  },
+  {
+   "word": "disappointed",
+   "pos": "adjective",
+   "grade_level": "P5",
+   "topic": "feelings",
+   "emoji": "😞",
+   "image": null,
+   "definition": "sad because something did not happen as you hoped",
+   "examples": [
+    "He was disappointed when the match was cancelled.",
+    "I felt disappointed with my drawing."
+   ]
+  },
+  {
+   "word": "endangered",
+   "pos": "adjective",
+   "grade_level": "P6",
+   "topic": "animals",
+   "emoji": "🐼",
+   "image": null,
+   "definition": "in danger of disappearing from the world",
+   "examples": [
+    "The pink dolphin is endangered in our waters.",
+    "We must protect endangered animals."
+   ]
+  },
+  {
+   "word": "nutrition",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "health",
+   "emoji": "🥗",
+   "image": null,
+   "definition": "the food your body needs to grow and stay well",
+   "examples": [
+    "Good nutrition helps children grow.",
+    "We learned about nutrition in science."
+   ]
+  },
+  {
+   "word": "graduation",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "school",
+   "emoji": "🎓",
+   "image": null,
+   "definition": "the ceremony when you finish a school or course",
+   "examples": [
+    "My parents came to my graduation.",
+    "We sang a song at the graduation."
+   ]
+  },
+  {
+   "word": "research",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "school",
+   "emoji": "🔍",
+   "image": null,
+   "definition": "careful study to find out facts about something",
+   "examples": [
+    "I did some research on the internet.",
+    "Our research is about water pollution."
+   ]
+  },
+  {
+   "word": "generation",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "family",
+   "emoji": "👨‍👩‍👧",
+   "image": null,
+   "definition": "all the people born at about the same time",
+   "examples": [
+    "Three generations live in our flat.",
+    "My generation grew up with tablets."
+   ]
+  },
+  {
+   "word": "climate",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "weather",
+   "emoji": "🌏",
+   "image": null,
+   "definition": "the usual weather of a place over many years",
+   "examples": [
+    "Hong Kong has a warm, wet climate.",
+    "Scientists study how the climate is changing."
+   ]
+  },
+  {
+   "word": "pollution",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "environment",
+   "emoji": "🏭",
+   "image": null,
+   "definition": "dirty or harmful things in the air, water or land",
+   "examples": [
+    "Air pollution can make people cough.",
+    "Plastic causes pollution in the sea."
+   ]
+  },
+  {
+   "word": "recycle",
+   "pos": "verb",
+   "grade_level": "P6",
+   "topic": "environment",
+   "emoji": "♻️",
+   "image": null,
+   "definition": "to treat used things so they can be used again",
+   "examples": [
+    "We recycle paper and cans at school.",
+    "Please recycle your plastic bottles."
+   ]
+  },
+  {
+   "word": "protect",
+   "pos": "verb",
+   "grade_level": "P6",
+   "topic": "actions",
+   "emoji": "🛡️",
+   "image": null,
+   "definition": "to keep someone or something safe from harm",
+   "examples": [
+    "A hat protects your face from the sun.",
+    "We should protect the forests."
+   ]
+  },
+  {
+   "word": "persuade",
+   "pos": "verb",
+   "grade_level": "P6",
+   "topic": "actions",
+   "emoji": "🗣️",
+   "image": null,
+   "definition": "to make someone agree by giving good reasons",
+   "examples": [
+    "I persuaded my dad to join the race.",
+    "The poster persuades people to save water."
+   ]
+  },
+  {
+   "word": "community",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "places",
+   "emoji": "🏘️",
+   "image": null,
+   "definition": "the people who live in the same area",
+   "examples": [
+    "Our community holds a fair every year.",
+    "Volunteers help the community."
+   ]
+  },
+  {
+   "word": "technology",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "technology",
+   "emoji": "💻",
+   "image": null,
+   "definition": "using science to make tools and machines",
+   "examples": [
+    "Technology helps us talk to people far away.",
+    "Our school uses new technology in class."
+   ]
+  },
+  {
+   "word": "confident",
+   "pos": "adjective",
+   "grade_level": "P6",
+   "topic": "feelings",
+   "emoji": "😎",
+   "image": null,
+   "definition": "sure that you can do something well",
+   "examples": [
+    "She felt confident during her speech.",
+    "Practice made me more confident."
+   ]
+  },
+  {
+   "word": "responsible",
+   "pos": "adjective",
+   "grade_level": "P6",
+   "topic": "feelings",
+   "emoji": "✅",
+   "image": null,
+   "definition": "able to be trusted to do what you should",
+   "examples": [
+    "A responsible pet owner feeds the dog daily.",
+    "You are responsible for your own bag."
+   ]
+  },
+  {
+   "word": "zebra",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "animals",
+   "emoji": "🦓",
+   "image": null,
+   "definition": "an animal like a horse with black and white stripes",
+   "examples": [
+    "The zebra has many stripes.",
+    "We saw a zebra at the zoo."
+   ]
+  },
+  {
+   "word": "noodles",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "food",
+   "emoji": "🍜",
+   "image": null,
+   "definition": "long thin food that we often eat in soup",
+   "examples": [
+    "I like noodles for lunch.",
+    "Dad cooks noodles with vegetables."
+   ]
+  },
+  {
+   "word": "ruler",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "school",
+   "emoji": "📏",
+   "image": null,
+   "definition": "a flat tool for measuring and drawing straight lines",
+   "examples": [
+    "I use a ruler to draw a line.",
+    "Please lend me your ruler."
+   ]
+  },
+  {
+   "word": "uncle",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "family",
+   "emoji": "👨‍🦱",
+   "image": null,
+   "definition": "the brother of your mum or dad",
+   "examples": [
+    "My uncle drives a bus.",
+    "We visit my uncle on Saturdays."
+   ]
+  },
+  {
+   "word": "rainbow",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "weather",
+   "emoji": "🌈",
+   "image": null,
+   "definition": "a curve of many colours in the sky",
+   "examples": [
+    "I can see a rainbow after the rain.",
+    "The rainbow has seven colours."
+   ]
+  },
+  {
+   "word": "cook",
+   "pos": "verb",
+   "grade_level": "P3",
+   "topic": "actions",
+   "emoji": "🍳",
+   "image": null,
+   "definition": "to make food hot so it is ready to eat",
+   "examples": [
+    "I help my mum cook dinner.",
+    "Can you cook an egg?"
+   ]
+  },
+  {
+   "word": "share",
+   "pos": "verb",
+   "grade_level": "P3",
+   "topic": "actions",
+   "emoji": "🍕",
+   "image": null,
+   "definition": "to give part of something to another person",
+   "examples": [
+    "I share my snacks with my friend.",
+    "We share the crayons in class."
+   ]
+  },
+  {
+   "word": "market",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "places",
+   "emoji": "🏪",
+   "image": null,
+   "definition": "a place where people buy and sell things",
+   "examples": [
+    "We buy fish at the market.",
+    "The market is busy in the morning."
+   ]
+  },
+  {
+   "word": "happy",
+   "pos": "adjective",
+   "grade_level": "P3",
+   "topic": "feelings",
+   "emoji": "😊",
+   "image": null,
+   "definition": "feeling good and pleased",
+   "examples": [
+    "I am happy on my birthday.",
+    "The happy girl is singing."
+   ]
   }
  ]
 }
