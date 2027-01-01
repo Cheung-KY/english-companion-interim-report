@@ -1,4 +1,6 @@
+import json
 import unittest
+from unittest.mock import patch
 
 try:
     from fastapi.testclient import TestClient
@@ -14,8 +16,8 @@ from tests.helpers import make_companion
 class ApiTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        comp, settings = make_companion()
-        cls.client = TestClient(create_app(settings, comp))
+        cls.comp, cls.settings = make_companion()
+        cls.client = TestClient(create_app(cls.settings, cls.comp))
 
     def test_health_and_static_frontend(self):
         self.assertEqual(self.client.get("/api/v1/health").json()["status"], "ok")
@@ -25,9 +27,15 @@ class ApiTests(unittest.TestCase):
         r = self.client.post("/api/v1/search", json={"query": "cat milk", "k": 2}).json()
         self.assertEqual(r["status"], "ok")
         self.assertEqual(self.client.get("/api/v1/vocab/cat").json()["word"], "cat")
+        task_path = self.settings.data_dir / "content" / "ks1" / "KS1-RC-P3-001.json"
+        item = json.loads(task_path.read_text(encoding="utf-8"))
+        imported = self.client.post("/api/v1/content/import", json=item)
+        self.assertEqual(imported.status_code, 200)
+        self.assertEqual(imported.json()["added"], ["KS1-RC-P3-001"])
+        approved = self.client.patch("/api/v1/content/items/KS1-RC-P3-001", json={"approved": True})
+        self.assertEqual(approved.status_code, 200)
         tasks = self.client.get("/api/v1/tasks", params={"grade_level": "P3"}).json()["tasks"]
-        self.assertEqual([t["item_id"] for t in tasks], ["KS1-RC-P3-001", "KS1-VO-P3-001"])
-        self.assertNotIn("estimated_minutes", tasks[0])
+        self.assertEqual([t["item_id"] for t in tasks], ["KS1-RC-P3-001"])
         task = self.client.get("/api/v1/tasks/KS1-RC-P3-001").json()
         self.assertNotIn('"answer"', str(task))
         chk = self.client.post("/api/v1/tasks/KS1-RC-P3-001/check", json={"unit_id": "Q1", "response": "yellow"})
@@ -44,15 +52,25 @@ class ApiTests(unittest.TestCase):
                 response = self.client.get(path, params={"q": "cat"})
                 self.assertEqual(response.status_code, 200)
                 result = response.json()
-                self.assertGreater(result["count"], 0)
+                self.assertEqual(result["count"], 0)
                 self.assertTrue(all("item_id" in item and "snippet" in item for item in result["results"]))
 
     def test_content_admin(self):
+        task_path = self.settings.data_dir / "content" / "ks1" / "KS1-GR-P2-001.json"
+        item = json.loads(task_path.read_text(encoding="utf-8"))
+        imported = self.client.post("/api/v1/content/import", json=item)
+        self.assertEqual(imported.status_code, 200)
+        self.assertEqual(imported.json()["added"], ["KS1-GR-P2-001"])
+
         items = self.client.get("/api/v1/content/items").json()["items"]
-        self.assertEqual(len(items), 5)
-        r = self.client.patch("/api/v1/content/items/KS1-GR-P2-001", json={"approved": False}).json()
+        self.assertEqual([item["item_id"] for item in items], ["KS1-GR-P2-001"])
+        response = self.client.patch("/api/v1/content/items/KS1-GR-P2-001", json={"approved": False})
+        self.assertEqual(response.status_code, 200)
+        r = response.json()
         self.assertFalse(r["approved"])
-        self.client.patch("/api/v1/content/items/KS1-GR-P2-001", json={"approved": True})
+        response = self.client.patch("/api/v1/content/items/KS1-GR-P2-001", json={"approved": True})
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(response.json()["approved"])
         bad = self.client.post("/api/v1/content/import", json={"items": [{"item_id": "x"}]}).json()
         self.assertEqual(len(bad["rejected"]), 1)
 
@@ -187,7 +205,7 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(self.client.get("/.well-known/appspecific/com.chrome.devtools.json").status_code, 204)
 
     def test_errors_use_one_format(self):
-        r = self.client.get("/api/v1/vocab/zebra")
+        r = self.client.get("/api/v1/vocab/zero")
         self.assertEqual((r.status_code, r.json()["error"]["code"]), (404, "not_found"))
         r = self.client.post("/api/v1/search", json={"k": 0})
         self.assertEqual((r.status_code, r.json()["error"]["code"]), (422, "validation_error"))

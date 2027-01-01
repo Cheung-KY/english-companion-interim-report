@@ -1,4 +1,5 @@
 import unittest
+import copy, json
 
 from app.core.errors import BadRequest, Conflict, NotFound
 from app.retrieval.embedding import HashingEmbedder
@@ -118,42 +119,62 @@ class CompanionTests(unittest.TestCase):
 
     # ---- learning tasks (static content database) ----
     def test_task_flow_keeps_answers_server_side(self):
-        task = self.comp.get_task("KS1-RC-P3-001")
+        comp, settings = make_companion()
+        task_path = settings.data_dir / "content" / "ks1" / "KS1-RC-P3-001.json"
+        item = json.loads(task_path.read_text(encoding="utf-8"))
+        report = comp.import_content(item, approved=True)
+        self.assertEqual(report["added"], ["KS1-RC-P3-001"])
+
+        task = comp.get_task("KS1-RC-P3-001")
         self.assertIn("Mia", task["activities"][0]["display"]["text"])
-        res = self.comp.check_task("KS1-RC-P3-001", "Q2", "False")
+        res = comp.check_task("KS1-RC-P3-001", "Q2", "False")
         self.assertTrue(res["correct"])
-        res = self.comp.check_task("KS1-RC-P3-001", "Q2", "True")
+        res = comp.check_task("KS1-RC-P3-001", "Q2", "True")
         self.assertFalse(res["correct"])
         self.assertEqual(res["answer"], "False")
         self.assertTrue(res["feedback"].startswith("Not correct. The answer is **False**."))
         self.assertIn("does not touch the cat", res["feedback"])  # why the chosen option is wrong (P3: clear + example)
         self.assertIn("Example:", res["feedback"])
-        self.assertTrue(self.comp.check_task("KS1-RC-P3-001", "Q2", "False")["feedback"].startswith("Correct! **False**"))
-        fill = self.comp.check_task("KS1-RC-P3-001", "Q4", ["happy", "helped"])
+        self.assertTrue(comp.check_task("KS1-RC-P3-001", "Q2", "False")["feedback"].startswith("Correct! **False**"))
+        fill = comp.check_task("KS1-RC-P3-001", "Q4", ["happy", "helped"])
         self.assertEqual((fill["correct"], fill["marks_awarded"]), (True, 2))
-        prod = self.comp.task_product("KS1-RC-P3-001")
+        prod = comp.task_product("KS1-RC-P3-001")
         self.assertEqual(prod["title"], "Mia's Story Map")
         with self.assertRaises(NotFound):
-            self.comp.check_task("KS1-RC-P3-001", "nope", "x")
+            comp.check_task("KS1-RC-P3-001", "nope", "x")
         with self.assertRaises(NotFound):
-            self.comp.get_task("missing")
+            comp.get_task("missing")
 
     def test_unapproved_tasks_are_hidden_and_reapproval_after_content_change(self):
-        comp, _ = make_companion(content={"seed_approved": False})
+        comp, settings = make_companion(content={"seed_approved": False})
+        task_path = settings.data_dir / "content" / "ks1" / "KS1-GR-P2-001.json"
+        item = json.loads(task_path.read_text(encoding="utf-8"))
+        report = comp.import_content(item, approved=False)
+        self.assertEqual(report["added"], ["KS1-GR-P2-001"])
         self.assertEqual(comp.list_tasks(), [])
         with self.assertRaises(NotFound):
             comp.get_task("KS1-GR-P2-001")
+
         comp.set_content_approved("KS1-GR-P2-001", True)
         self.assertEqual(len(comp.list_tasks()), 1)
-        comp.import_seed_content()  # unchanged content keeps the teacher's decision
+        unchanged = comp.import_content(item, approved=False)
+        self.assertEqual(unchanged["unchanged"], ["KS1-GR-P2-001"])
         self.assertEqual(len(comp.list_tasks()), 1)
 
+        changed = dict(item, title=f'{item["title"]} revised')
+        updated = comp.import_content(changed, approved=False)
+        self.assertEqual(updated["updated"], ["KS1-GR-P2-001"])
+        self.assertEqual(comp.list_tasks(), [])
+
     def test_import_validates_and_new_items_wait_for_approval(self):
-        import copy, json
         comp, settings = make_companion()
-        seed = json.loads(settings.content_path.read_text(encoding="utf-8"))
-        good = copy.deepcopy(seed["items"][0]); good["item_id"] = "KS1-GR-P2-099"; good["title"] = "Copy"
-        bad = copy.deepcopy(seed["items"][1]); bad["item_id"] = "KS1-VO-P1-099"; bad["grade_level"] = "P6"
+        task_dir = settings.data_dir / "content" / "ks1"
+        good = json.loads((task_dir / "KS1-GR-P2-001.json").read_text(encoding="utf-8"))
+        good["item_id"] = "KS1-GR-P2-099"
+        good["title"] = "Copy"
+        bad = json.loads((task_dir / "KS1-VO-P1-001.json").read_text(encoding="utf-8"))
+        bad["item_id"] = "KS1-VO-P1-099"
+        bad["grade_level"] = "P6"
         rep = comp.import_content({"items": [good, bad]}, approved=False)
         self.assertEqual((rep["added"], [r["item_id"] for r in rep["rejected"]]), (["KS1-GR-P2-099"], ["KS1-VO-P1-099"]))
         self.assertNotIn("KS1-GR-P2-099", {t["item_id"] for t in comp.list_tasks()})
