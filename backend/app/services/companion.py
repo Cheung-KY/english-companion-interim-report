@@ -61,7 +61,6 @@ class Companion:
                 self.db.upsert_document(doc)
         if self.db.latest_build() is None and self.db.list_documents(approved=True):
             build_index(self.db, self.settings, self.embedder)
-        self.import_seed_content()
 
     def health(self) -> dict:
         b = self.db.latest_build()
