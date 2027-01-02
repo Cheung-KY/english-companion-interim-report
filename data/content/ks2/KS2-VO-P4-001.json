@@ -39,7 +39,7 @@
       {
         "step": 4,
         "stage": "task",
-        "student_action": "Finish three hobby sentences from the word box (you may also type).",
+        "student_action": "Finish three hobby sentences from the word box.",
         "knowledge_and_skills_used": "Using a word in a sentence; spelling"
       },
       {
@@ -53,7 +53,7 @@
   },
   "language_focus": {
     "vocabulary": [
-      "swimming",
+      "swim",
       "painting",
       "chess",
       "cycling",
@@ -73,7 +73,7 @@
       "stage": "before",
       "kind": "read",
       "title": "Meet the hobby words",
-      "instruction": "Look at the pictures. Read each meaning and example.",
+      "instruction": "Look at each picture, meaning and examples.",
       "display": {
         "type": "word_cards",
         "per_page": 4,
@@ -82,7 +82,7 @@
             "word_id": "W1",
             "word": "swimming",
             "part_of_speech": "noun",
-            "definition": "moving through water by using your arms and legs",
+            "definition": "the activity of moving through water using your arms and legs",
             "example_sentences": [
               "I go swimming every Saturday morning."
             ],
@@ -100,7 +100,7 @@
               "My sister enjoys painting flowers and animals."
             ],
             "picture": {
-              "emoji": "🎨",
+              "emoji": "🧑‍🎨",
               "alt": ""
             }
           },
@@ -330,8 +330,8 @@
           "input": "choice",
           "prompt": "You need a bicycle and a safe path. Which hobby is it?",
           "options": [
-            "cycling",
             "swimming",
+            "cycling",
             "dancing",
             "gardening"
           ],
@@ -357,10 +357,10 @@
           "input": "choice",
           "prompt": "You need seeds, soil and water. Which hobby is it?",
           "options": [
-            "gardening",
             "cooking",
             "chess",
-            "dancing"
+            "dancing",
+            "gardening"
           ],
           "answer": "gardening",
           "explanation": "Gardening is growing flowers, vegetables or plants outside.",
@@ -418,9 +418,9 @@
           "input": "choice",
           "prompt": "Which sentence is correct?",
           "options": [
-            "Dancing is moving your body to music.",
             "Dancing is growing flowers outside.",
-            "Dancing is moving through water."
+            "Dancing is moving through water.",
+            "Dancing is moving your body to music."
           ],
           "answer": "Dancing is moving your body to music.",
           "explanation": "Dancing means moving your body to music.",
@@ -445,7 +445,7 @@
       "stage": "task",
       "kind": "questions",
       "title": "Finish the hobby sentences",
-      "instruction": "Tap or drag a word from the word box into the box. You can also type the word.",
+      "instruction": "Type the word from the word box.",
       "units": [
         {
           "unit_id": "F1",
@@ -587,6 +587,6 @@
       "Mum is cooking rice and vegetables in the kitchen."
     ]
   },
-  "content_version": "2.0",
+  "content_version": "2.1",
   "review_status": "draft_for_teacher_review"
 }

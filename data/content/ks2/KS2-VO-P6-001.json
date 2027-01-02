@@ -133,7 +133,7 @@
               "Plastic waste is a big problem for the ocean."
             ],
             "picture": {
-              "emoji": "🗑️",
+              "emoji": "🚮",
               "alt": ""
             }
           },
@@ -203,7 +203,7 @@
               "Litter on the beach can hurt sea animals."
             ],
             "picture": {
-              "emoji": "🍬",
+              "emoji": "🗑️",
               "alt": ""
             }
           },
@@ -393,8 +393,8 @@
           "input": "choice",
           "prompt": "Paper, cans and glass bottles can be changed into new things. What do we do with them?",
           "options": [
-            "recycle",
             "reduce",
+            "recycle",
             "protect",
             "litter"
           ],
@@ -420,10 +420,10 @@
           "input": "choice",
           "prompt": "A pupil drops a sweet wrapper on the beach. What do we call the rubbish on the ground?",
           "options": [
-            "litter",
             "natural",
             "reuse",
-            "protect"
+            "protect",
+            "litter"
           ],
           "answer": "litter",
           "explanation": "Litter is rubbish left on the ground in a public place, such as a beach.",
@@ -481,9 +481,9 @@
           "input": "choice",
           "prompt": "Which sentence is correct?",
           "options": [
-            "We can reduce waste by bringing our own bags.",
             "We can reduce waste by throwing more things away.",
-            "We can reduce waste by leaving litter on the street."
+            "We can reduce waste by leaving litter on the street.",
+            "We can reduce waste by bringing our own bags."
           ],
           "answer": "We can reduce waste by bringing our own bags.",
           "explanation": "To reduce means to make something less, and our own bags help us use fewer plastic bags.",
@@ -505,8 +505,8 @@
           "input": "choice",
           "prompt": "Which sentence is correct?",
           "options": [
-            "Trees protect the soil and give us clean air.",
             "Trees cause air pollution in big cities.",
+            "Trees protect the soil and give us clean air.",
             "Trees are made in factories."
           ],
           "answer": "Trees protect the soil and give us clean air.",
@@ -532,7 +532,7 @@
       "stage": "task",
       "kind": "questions",
       "title": "Complete the Eco Pledge",
-      "instruction": "Type the missing word. Use a word from this lesson. Read the hint.",
+      "instruction": "Type the missing word. Use a word from this exercise.",
       "units": [
         {
           "unit_id": "F1",
@@ -677,6 +677,6 @@
       "Paper, cans and glass bottles can be recycled into new things."
     ]
   },
-  "content_version": "2.0",
+  "content_version": "2.1",
   "review_status": "draft_for_teacher_review"
 }

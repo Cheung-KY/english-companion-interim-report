@@ -7,7 +7,6 @@
    "grade_level": "P1",
    "topic": "animals",
    "emoji": "🐱",
-   "image": null,
    "definition": "a small furry pet that says meow",
    "examples": [
     "The cat sleeps on my bed.",
@@ -20,7 +19,6 @@
    "grade_level": "P1",
    "topic": "animals",
    "emoji": "🐶",
-   "image": null,
    "definition": "a pet that barks and likes to play outside",
    "examples": [
     "The dog runs in the park.",
@@ -33,7 +31,6 @@
    "grade_level": "P2",
    "topic": "animals",
    "emoji": "🐰",
-   "image": null,
    "definition": "a small animal with long ears that hops",
    "examples": [
     "The rabbit eats a carrot.",
@@ -46,7 +43,6 @@
    "grade_level": "P1",
    "topic": "animals",
    "emoji": "🐦",
-   "image": null,
    "definition": "an animal with wings and feathers that can fly",
    "examples": [
     "A bird sings in the tree.",
@@ -59,24 +55,22 @@
    "grade_level": "P1",
    "topic": "animals",
    "emoji": "🐟",
-   "image": null,
    "definition": "an animal that lives and swims in water",
    "examples": [
     "The fish swims in the pond.",
-    "We have a red fish at home."
+    "I love eating fish."
    ]
   },
   {
    "word": "monkey",
    "pos": "noun",
-   "grade_level": "P2",
+   "grade_level": "P3",
    "topic": "animals",
    "emoji": "🐵",
-   "image": null,
-   "definition": "a clever animal that climbs trees and loves bananas",
+   "definition": "a clever animal that climbs trees and eats bananas",
    "examples": [
-    "The monkey climbs the tree.",
-    "A monkey ate my banana at the zoo."
+    "The monkey climbs the tree quickly.",
+    "A monkey ate a banana at the zoo."
    ]
   },
   {
@@ -85,8 +79,7 @@
    "grade_level": "P3",
    "topic": "animals",
    "emoji": "🐘",
-   "image": null,
-   "definition": "a very big grey animal with a long nose called a trunk",
+   "definition": "a very big grey animal with a long trunk",
    "examples": [
     "The elephant drinks water with its trunk.",
     "We saw an elephant at the zoo."
@@ -98,7 +91,6 @@
    "grade_level": "P1",
    "topic": "food",
    "emoji": "🍎",
-   "image": null,
    "definition": "a round red or green fruit that grows on trees",
    "examples": [
     "I eat an apple every day.",
@@ -111,7 +103,6 @@
    "grade_level": "P2",
    "topic": "food",
    "emoji": "🍞",
-   "image": null,
    "definition": "a food made from flour that we often eat for breakfast",
    "examples": [
     "I have bread and jam for breakfast.",
@@ -124,7 +115,6 @@
    "grade_level": "P1",
    "topic": "food",
    "emoji": "🥛",
-   "image": null,
    "definition": "a white drink that comes from cows",
    "examples": [
     "I drink a glass of milk every morning.",
@@ -137,7 +127,6 @@
    "grade_level": "P2",
    "topic": "food",
    "emoji": "🍚",
-   "image": null,
    "definition": "small white grains that we cook and eat",
    "examples": [
     "We eat rice for dinner.",
@@ -150,7 +139,6 @@
    "grade_level": "P1",
    "topic": "food",
    "emoji": "🍌",
-   "image": null,
    "definition": "a long yellow fruit",
    "examples": [
     "He peeled a banana and ate it.",
@@ -163,8 +151,7 @@
    "grade_level": "P2",
    "topic": "food",
    "emoji": "🎂",
-   "image": null,
-   "definition": "a sweet food we eat on birthdays",
+   "definition": "a sweet food made with a mixture of flour, eggs, fat, and sugar",
    "examples": [
     "We eat cake on my birthday.",
     "Mum bakes a chocolate cake."
@@ -176,7 +163,6 @@
    "grade_level": "P2",
    "topic": "food",
    "emoji": "🍽️",
-   "image": null,
    "definition": "wanting to eat food",
    "examples": [
     "I am hungry after PE class.",
@@ -189,7 +175,6 @@
    "grade_level": "P1",
    "topic": "school",
    "emoji": "👩‍🏫",
-   "image": null,
    "definition": "a person who helps students learn at school",
    "examples": [
     "Our teacher reads us a story.",
@@ -202,11 +187,9 @@
    "grade_level": "P1",
    "topic": "school",
    "emoji": "📖",
-   "image": null,
    "definition": "pages with words or pictures that we read",
    "examples": [
-    "I read a book before bed.",
-    "This book has many pictures."
+    "I read stories in my book."
    ]
   },
   {
@@ -215,11 +198,9 @@
    "grade_level": "P1",
    "topic": "school",
    "emoji": "✏️",
-   "image": null,
    "definition": "a thin tool for writing and drawing",
    "examples": [
-    "I write with a pencil.",
-    "My pencil is on the desk."
+    "I write with a pencil."
    ]
   },
   {
@@ -228,7 +209,6 @@
    "grade_level": "P2",
    "topic": "school",
    "emoji": "🏫",
-   "image": null,
    "definition": "a room in a school where students have lessons",
    "examples": [
     "Our classroom is on the third floor.",
@@ -241,7 +221,6 @@
    "grade_level": "P3",
    "topic": "school",
    "emoji": "📚",
-   "image": null,
    "definition": "a quiet place where we can read and borrow books",
    "examples": [
     "We borrow books from the library.",
@@ -254,24 +233,10 @@
    "grade_level": "P3",
    "topic": "school",
    "emoji": "📝",
-   "image": null,
    "definition": "work that a teacher asks you to do at home",
    "examples": [
     "I do my homework after dinner.",
     "The homework is easy today."
-   ]
-  },
-  {
-   "word": "lunch",
-   "pos": "noun",
-   "grade_level": "P2",
-   "topic": "school",
-   "emoji": "🍱",
-   "image": null,
-   "definition": "the meal we eat in the middle of the day",
-   "examples": [
-    "We eat lunch at twelve o'clock.",
-    "I bring lunch to school in a box."
    ]
   },
   {
@@ -280,7 +245,6 @@
    "grade_level": "P1",
    "topic": "family",
    "emoji": "👩",
-   "image": null,
    "definition": "your mum, a woman who has a child",
    "examples": [
     "My mother cooks dinner.",
@@ -293,7 +257,6 @@
    "grade_level": "P1",
    "topic": "family",
    "emoji": "👨",
-   "image": null,
    "definition": "your dad, a man who has a child",
    "examples": [
     "My father drives me to school.",
@@ -306,7 +269,6 @@
    "grade_level": "P1",
    "topic": "family",
    "emoji": "👧",
-   "image": null,
    "definition": "a girl who has the same parents as you",
    "examples": [
     "My sister is six years old.",
@@ -319,7 +281,6 @@
    "grade_level": "P1",
    "topic": "family",
    "emoji": "👦",
-   "image": null,
    "definition": "a boy who has the same parents as you",
    "examples": [
     "My brother likes robots.",
@@ -332,7 +293,6 @@
    "grade_level": "P3",
    "topic": "family",
    "emoji": "👵",
-   "image": null,
    "definition": "the mother of your mum or dad",
    "examples": [
     "My grandmother tells me stories.",
@@ -345,7 +305,6 @@
    "grade_level": "P2",
    "topic": "family",
    "emoji": "👶",
-   "image": null,
    "definition": "a very young child",
    "examples": [
     "The baby is sleeping.",
@@ -358,10 +317,9 @@
    "grade_level": "P2",
    "topic": "weather",
    "emoji": "☀️",
-   "image": null,
    "definition": "bright with lots of sunshine",
    "examples": [
-    "It is sunny today.",
+    "It is sunny at the park.",
     "We play outside on sunny days."
    ]
   },
@@ -371,11 +329,10 @@
    "grade_level": "P2",
    "topic": "weather",
    "emoji": "🌧️",
-   "image": null,
    "definition": "with a lot of rain",
    "examples": [
-    "It is a rainy day.",
-    "I read a book on rainy afternoons."
+    "It is a rainy day today.",
+    "I carry an umbrella on rainy days."
    ]
   },
   {
@@ -384,7 +341,6 @@
    "grade_level": "P3",
    "topic": "weather",
    "emoji": "☁️",
-   "image": null,
    "definition": "with a lot of clouds in the sky",
    "examples": [
     "The sky is cloudy this morning.",
@@ -394,27 +350,25 @@
   {
    "word": "windy",
    "pos": "adjective",
-   "grade_level": "P3",
+   "grade_level": "P2",
    "topic": "weather",
    "emoji": "💨",
-   "image": null,
    "definition": "with a lot of wind",
    "examples": [
     "It is windy by the sea.",
-    "My kite flies well on windy days."
+    "My kite flies on windy days."
    ]
   },
   {
    "word": "umbrella",
    "pos": "noun",
-   "grade_level": "P3",
+   "grade_level": "P2",
    "topic": "weather",
    "emoji": "☂️",
-   "image": null,
    "definition": "a tool that keeps you dry in the rain",
    "examples": [
     "I take an umbrella when it rains.",
-    "Her umbrella is yellow."
+    "My umbrella is red and yellow."
    ]
   },
   {
@@ -423,7 +377,6 @@
    "grade_level": "P4",
    "topic": "weather",
    "emoji": "❄️",
-   "image": null,
    "definition": "soft white flakes that fall from the sky when it is very cold",
    "examples": [
     "Snow is cold and white.",
@@ -436,7 +389,6 @@
    "grade_level": "P1",
    "topic": "actions",
    "emoji": "🏃",
-   "image": null,
    "definition": "to move fast on your feet",
    "examples": [
     "I run to the bus stop.",
@@ -448,8 +400,7 @@
    "pos": "verb",
    "grade_level": "P1",
    "topic": "actions",
-   "emoji": "🤸",
-   "image": null,
+   "emoji": "🦘",
    "definition": "to push your body up off the ground",
    "examples": [
     "The rabbit can jump high.",
@@ -462,7 +413,6 @@
    "grade_level": "P1",
    "topic": "actions",
    "emoji": "👓",
-   "image": null,
    "definition": "to look at words and understand them",
    "examples": [
     "I read a story every night.",
@@ -470,16 +420,14 @@
    ]
   },
   {
-   "word": "swim",
-   "pos": "verb",
-   "grade_level": "P2",
+   "word": "swimming",
+   "pos": "noun",
+   "grade_level": "P4",
    "topic": "actions",
    "emoji": "🏊",
-   "image": null,
-   "definition": "to move through water using your arms and legs",
+   "definition": "the activity of moving through water using your arms and legs",
    "examples": [
-    "I swim in the pool on Saturdays.",
-    "Fish swim in the sea."
+    "I go swimming every Saturday morning."
    ]
   },
   {
@@ -488,7 +436,6 @@
    "grade_level": "P1",
    "topic": "actions",
    "emoji": "🍴",
-   "image": null,
    "definition": "to put food in your mouth and swallow it",
    "examples": [
     "We eat lunch at school.",
@@ -501,7 +448,6 @@
    "grade_level": "P2",
    "topic": "actions",
    "emoji": "😴",
-   "image": null,
    "definition": "to rest with your eyes closed at night",
    "examples": [
     "I sleep at nine o'clock.",
@@ -514,7 +460,6 @@
    "grade_level": "P2",
    "topic": "actions",
    "emoji": "🎨",
-   "image": null,
    "definition": "to make a picture with a pencil or pen",
    "examples": [
     "I draw a picture of my family.",
@@ -524,14 +469,13 @@
   {
    "word": "giraffe",
    "pos": "noun",
-   "grade_level": "P4",
+   "grade_level": "P3",
    "topic": "animals",
    "emoji": "🦒",
-   "image": null,
    "definition": "a tall animal with a very long neck",
    "examples": [
-    "The giraffe eats leaves from the tall tree.",
-    "We saw two giraffes at the zoo."
+    "The giraffe eats leaves from tall trees.",
+    "A giraffe can run very fast."
    ]
   },
   {
@@ -540,7 +484,6 @@
    "grade_level": "P4",
    "topic": "animals",
    "emoji": "🐬",
-   "image": null,
    "definition": "a clever sea animal that can jump out of the water",
    "examples": [
     "A dolphin jumped high above the waves.",
@@ -548,16 +491,15 @@
    ]
   },
   {
-   "word": "vegetable",
+   "word": "vegetables",
    "pos": "noun",
-   "grade_level": "P4",
+   "grade_level": "P5",
    "topic": "food",
    "emoji": "🥦",
-   "image": null,
    "definition": "a plant or part of a plant that we eat",
    "examples": [
-    "Broccoli is my favourite vegetable.",
-    "We should eat vegetables every day."
+    "Mum cooks vegetables with our dinner every day.",
+    "Carrots and spinach are my favourite vegetables."
    ]
   },
   {
@@ -566,7 +508,6 @@
    "grade_level": "P4",
    "topic": "food",
    "emoji": "😋",
-   "image": null,
    "definition": "having a very good taste",
    "examples": [
     "Grandma made a delicious soup.",
@@ -579,7 +520,6 @@
    "grade_level": "P4",
    "topic": "school",
    "emoji": "🛝",
-   "image": null,
    "definition": "an outdoor place where children play",
    "examples": [
     "We play tag in the playground.",
@@ -592,7 +532,6 @@
    "grade_level": "P4",
    "topic": "school",
    "emoji": "📔",
-   "image": null,
    "definition": "a book that tells you what words mean",
    "examples": [
     "I looked up the word in a dictionary.",
@@ -605,7 +544,6 @@
    "grade_level": "P4",
    "topic": "family",
    "emoji": "🧒",
-   "image": null,
    "definition": "the child of your aunt or uncle",
    "examples": [
     "My cousin lives in Sha Tin.",
@@ -618,7 +556,6 @@
    "grade_level": "P4",
    "topic": "weather",
    "emoji": "⛈️",
-   "image": null,
    "definition": "very bad weather with strong wind and heavy rain",
    "examples": [
     "The storm broke some tree branches.",
@@ -631,7 +568,6 @@
    "grade_level": "P4",
    "topic": "actions",
    "emoji": "🧗",
-   "image": null,
    "definition": "to go up something using your hands and feet",
    "examples": [
     "The boys climb the wall at the sports centre.",
@@ -644,7 +580,6 @@
    "grade_level": "P4",
    "topic": "actions",
    "emoji": "🤝",
-   "image": null,
    "definition": "to take something and give it back later",
    "examples": [
     "May I borrow your ruler, please?",
@@ -657,7 +592,6 @@
    "grade_level": "P4",
    "topic": "places",
    "emoji": "🏛️",
-   "image": null,
    "definition": "a place where we can see old or interesting things",
    "examples": [
     "We visited the science museum.",
@@ -670,7 +604,6 @@
    "grade_level": "P4",
    "topic": "places",
    "emoji": "🏥",
-   "image": null,
    "definition": "a place where sick or hurt people get care",
    "examples": [
     "The nurse works at a hospital.",
@@ -683,7 +616,6 @@
    "grade_level": "P4",
    "topic": "hobbies",
    "emoji": "🧩",
-   "image": null,
    "definition": "something you enjoy doing in your free time",
    "examples": [
     "My hobby is collecting stamps.",
@@ -696,7 +628,6 @@
    "grade_level": "P4",
    "topic": "feelings",
    "emoji": "😟",
-   "image": null,
    "definition": "worried about something that is going to happen",
    "examples": [
     "I felt nervous before the test.",
@@ -709,7 +640,6 @@
    "grade_level": "P5",
    "topic": "animals",
    "emoji": "🦋",
-   "image": null,
    "definition": "an insect with large colourful wings",
    "examples": [
     "A butterfly landed on the flower.",
@@ -722,7 +652,6 @@
    "grade_level": "P5",
    "topic": "animals",
    "emoji": "🏞️",
-   "image": null,
    "definition": "the natural home of an animal or plant",
    "examples": [
     "A pond is a good habitat for frogs.",
@@ -735,24 +664,10 @@
    "grade_level": "P5",
    "topic": "food",
    "emoji": "🧂",
-   "image": null,
    "definition": "one of the foods used to make a dish",
    "examples": [
     "Flour is the main ingredient in this cake.",
     "We bought all the ingredients at the market."
-   ]
-  },
-  {
-   "word": "healthy",
-   "pos": "adjective",
-   "grade_level": "P5",
-   "topic": "health",
-   "emoji": "💪",
-   "image": null,
-   "definition": "good for your body, or not ill",
-   "examples": [
-    "Fruit is a healthy snack.",
-    "Regular exercise keeps us healthy."
    ]
   },
   {
@@ -761,11 +676,10 @@
    "grade_level": "P5",
    "topic": "health",
    "emoji": "🏋️",
-   "image": null,
-   "definition": "activity that keeps your body strong and fit",
+   "definition": "activity that keeps your body strong, such as running or swimming",
    "examples": [
-    "Swimming is good exercise.",
-    "We should do some exercise every day."
+    "I do exercise for thirty minutes every morning.",
+    "Exercise helps your heart and your muscles."
    ]
   },
   {
@@ -774,7 +688,6 @@
    "grade_level": "P5",
    "topic": "school",
    "emoji": "🧪",
-   "image": null,
    "definition": "a test done to find out something",
    "examples": [
     "We did an experiment with magnets.",
@@ -787,10 +700,9 @@
    "grade_level": "P5",
    "topic": "family",
    "emoji": "👪",
-   "image": null,
-   "definition": "a person in your family",
+   "definition": "a person who is in the same family as somebody else",
    "examples": [
-    "Many relatives came to the dinner.",
+    "He is caring for an elderly relative",
     "I have a relative who lives in Canada."
    ]
   },
@@ -800,7 +712,6 @@
    "grade_level": "P5",
    "topic": "weather",
    "emoji": "🌡️",
-   "image": null,
    "definition": "how hot or cold something is",
    "examples": [
     "The temperature rose to thirty degrees.",
@@ -813,7 +724,6 @@
    "grade_level": "P5",
    "topic": "weather",
    "emoji": "🌀",
-   "image": null,
    "definition": "a very strong tropical storm with powerful winds",
    "examples": [
     "Schools close when a strong typhoon comes.",
@@ -826,7 +736,6 @@
    "grade_level": "P5",
    "topic": "actions",
    "emoji": "🤔",
-   "image": null,
    "definition": "to choose something after thinking about it",
    "examples": [
     "We decided to visit the park.",
@@ -839,7 +748,6 @@
    "grade_level": "P5",
    "topic": "actions",
    "emoji": "🙋",
-   "image": null,
    "definition": "to offer to help without being paid",
    "examples": [
     "I volunteered to clean the beach.",
@@ -852,7 +760,6 @@
    "grade_level": "P5",
    "topic": "travel",
    "emoji": "🚆",
-   "image": null,
    "definition": "travelling from one place to another",
    "examples": [
     "The journey to school takes twenty minutes.",
@@ -865,7 +772,6 @@
    "grade_level": "P5",
    "topic": "hobbies",
    "emoji": "🎻",
-   "image": null,
    "definition": "an object used to play music",
    "examples": [
     "The violin is my favourite instrument.",
@@ -878,7 +784,6 @@
    "grade_level": "P5",
    "topic": "feelings",
    "emoji": "😞",
-   "image": null,
    "definition": "sad because something did not happen as you hoped",
    "examples": [
     "He was disappointed when the match was cancelled.",
@@ -890,8 +795,7 @@
    "pos": "adjective",
    "grade_level": "P6",
    "topic": "animals",
-   "emoji": "🐼",
-   "image": null,
+   "emoji": "⚠️",
    "definition": "in danger of disappearing from the world",
    "examples": [
     "The pink dolphin is endangered in our waters.",
@@ -904,7 +808,6 @@
    "grade_level": "P6",
    "topic": "health",
    "emoji": "🥗",
-   "image": null,
    "definition": "the food your body needs to grow and stay well",
    "examples": [
     "Good nutrition helps children grow.",
@@ -917,7 +820,6 @@
    "grade_level": "P6",
    "topic": "school",
    "emoji": "🎓",
-   "image": null,
    "definition": "the ceremony when you finish a school or course",
    "examples": [
     "My parents came to my graduation.",
@@ -930,7 +832,6 @@
    "grade_level": "P6",
    "topic": "school",
    "emoji": "🔍",
-   "image": null,
    "definition": "careful study to find out facts about something",
    "examples": [
     "I did some research on the internet.",
@@ -943,24 +844,10 @@
    "grade_level": "P6",
    "topic": "family",
    "emoji": "👨‍👩‍👧",
-   "image": null,
    "definition": "all the people born at about the same time",
    "examples": [
     "Three generations live in our flat.",
     "My generation grew up with tablets."
-   ]
-  },
-  {
-   "word": "climate",
-   "pos": "noun",
-   "grade_level": "P6",
-   "topic": "weather",
-   "emoji": "🌏",
-   "image": null,
-   "definition": "the usual weather of a place over many years",
-   "examples": [
-    "Hong Kong has a warm, wet climate.",
-    "Scientists study how the climate is changing."
    ]
   },
   {
@@ -969,11 +856,10 @@
    "grade_level": "P6",
    "topic": "environment",
    "emoji": "🏭",
-   "image": null,
    "definition": "dirty or harmful things in the air, water or land",
    "examples": [
-    "Air pollution can make people cough.",
-    "Plastic causes pollution in the sea."
+    "Traffic causes air pollution in big cities.",
+    "Pollution in the sea is harmful to fish."
    ]
   },
   {
@@ -982,11 +868,10 @@
    "grade_level": "P6",
    "topic": "environment",
    "emoji": "♻️",
-   "image": null,
-   "definition": "to treat used things so they can be used again",
+   "definition": "to change used things, such as paper or cans, into new things",
    "examples": [
-    "We recycle paper and cans at school.",
-    "Please recycle your plastic bottles."
+    "Our school collects paper and cans to recycle.",
+    "Please recycle your plastic bottles in the blue bin."
    ]
   },
   {
@@ -995,11 +880,10 @@
    "grade_level": "P6",
    "topic": "actions",
    "emoji": "🛡️",
-   "image": null,
    "definition": "to keep someone or something safe from harm",
    "examples": [
-    "A hat protects your face from the sun.",
-    "We should protect the forests."
+    "Trees protect the soil and give us clean air.",
+    "We wear helmets to protect our heads."
    ]
   },
   {
@@ -1008,7 +892,6 @@
    "grade_level": "P6",
    "topic": "actions",
    "emoji": "🗣️",
-   "image": null,
    "definition": "to make someone agree by giving good reasons",
    "examples": [
     "I persuaded my dad to join the race.",
@@ -1021,7 +904,6 @@
    "grade_level": "P6",
    "topic": "places",
    "emoji": "🏘️",
-   "image": null,
    "definition": "the people who live in the same area",
    "examples": [
     "Our community holds a fair every year.",
@@ -1034,7 +916,6 @@
    "grade_level": "P6",
    "topic": "technology",
    "emoji": "💻",
-   "image": null,
    "definition": "using science to make tools and machines",
    "examples": [
     "Technology helps us talk to people far away.",
@@ -1047,7 +928,6 @@
    "grade_level": "P6",
    "topic": "feelings",
    "emoji": "😎",
-   "image": null,
    "definition": "sure that you can do something well",
    "examples": [
     "She felt confident during her speech.",
@@ -1060,7 +940,6 @@
    "grade_level": "P6",
    "topic": "feelings",
    "emoji": "✅",
-   "image": null,
    "definition": "able to be trusted to do what you should",
    "examples": [
     "A responsible pet owner feeds the dog daily.",
@@ -1073,11 +952,10 @@
    "grade_level": "P3",
    "topic": "animals",
    "emoji": "🦓",
-   "image": null,
-   "definition": "an animal like a horse with black and white stripes",
+   "definition": "a wild horse with black and white stripes",
    "examples": [
-    "The zebra has many stripes.",
-    "We saw a zebra at the zoo."
+    "The zebra runs across the grass.",
+    "A zebra has stripes on its body."
    ]
   },
   {
@@ -1086,7 +964,6 @@
    "grade_level": "P3",
    "topic": "food",
    "emoji": "🍜",
-   "image": null,
    "definition": "long thin food that we often eat in soup",
    "examples": [
     "I like noodles for lunch.",
@@ -1096,14 +973,12 @@
   {
    "word": "ruler",
    "pos": "noun",
-   "grade_level": "P3",
+   "grade_level": "P1",
    "topic": "school",
    "emoji": "📏",
-   "image": null,
    "definition": "a flat tool for measuring and drawing straight lines",
    "examples": [
-    "I use a ruler to draw a line.",
-    "Please lend me your ruler."
+    "My ruler makes straight lines."
    ]
   },
   {
@@ -1112,7 +987,6 @@
    "grade_level": "P3",
    "topic": "family",
    "emoji": "👨‍🦱",
-   "image": null,
    "definition": "the brother of your mum or dad",
    "examples": [
     "My uncle drives a bus.",
@@ -1125,7 +999,6 @@
    "grade_level": "P3",
    "topic": "weather",
    "emoji": "🌈",
-   "image": null,
    "definition": "a curve of many colours in the sky",
    "examples": [
     "I can see a rainbow after the rain.",
@@ -1135,14 +1008,12 @@
   {
    "word": "cook",
    "pos": "verb",
-   "grade_level": "P3",
+   "grade_level": "P4",
    "topic": "actions",
    "emoji": "🍳",
-   "image": null,
    "definition": "to make food hot so it is ready to eat",
    "examples": [
-    "I help my mum cook dinner.",
-    "Can you cook an egg?"
+    "Dad's favourite hobby is cooking dinner for us."
    ]
   },
   {
@@ -1151,7 +1022,6 @@
    "grade_level": "P3",
    "topic": "actions",
    "emoji": "🍕",
-   "image": null,
    "definition": "to give part of something to another person",
    "examples": [
     "I share my snacks with my friend.",
@@ -1164,7 +1034,6 @@
    "grade_level": "P3",
    "topic": "places",
    "emoji": "🏪",
-   "image": null,
    "definition": "a place where people buy and sell things",
    "examples": [
     "We buy fish at the market.",
@@ -1177,11 +1046,385 @@
    "grade_level": "P3",
    "topic": "feelings",
    "emoji": "😊",
-   "image": null,
    "definition": "feeling good and pleased",
    "examples": [
     "I am happy on my birthday.",
     "The happy girl is singing."
+   ]
+  },
+  {
+   "word": "bag",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "school",
+   "emoji": "🎒",
+   "definition": "you carry things in it",
+   "examples": [
+    "I put books in my bag."
+   ]
+  },
+  {
+   "word": "crayon",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "school",
+   "emoji": "🖍️",
+   "definition": "a stick of colour for drawing",
+   "examples": [
+    "I colour with a crayon."
+   ]
+  },
+  {
+   "word": "lunch box",
+   "pos": "noun",
+   "grade_level": "P1",
+   "topic": "school",
+   "emoji": "🍱",
+   "definition": "a box for your food",
+   "examples": [
+    "Food goes in my lunch box."
+   ]
+  },
+  {
+   "word": "cold",
+   "pos": "adjective",
+   "grade_level": "P2",
+   "topic": "weather",
+   "emoji": "🥶",
+   "definition": "not warm",
+   "examples": [
+    "It is cold in the morning.",
+    "The cold milk is in the fridge."
+   ]
+  },
+  {
+   "word": "hat",
+   "pos": "noun",
+   "grade_level": "P2",
+   "topic": "clothes",
+   "emoji": "🧢",
+   "definition": "you wear it on your head",
+   "examples": [
+    "I wear a hat in the sun.",
+    "My hat is on my head."
+   ]
+  },
+  {
+   "word": "jacket",
+   "pos": "noun",
+   "grade_level": "P2",
+   "topic": "clothes",
+   "emoji": "🧥",
+   "definition": "a short coat",
+   "examples": [
+    "I wear a jacket when it is cold.",
+    "My jacket has two big pockets."
+   ]
+  },
+  {
+   "word": "boots",
+   "pos": "noun",
+   "grade_level": "P2",
+   "topic": "clothes",
+   "emoji": "🥾",
+   "definition": "shoes that cover your feet and ankles",
+   "examples": [
+    "I wear boots on rainy days.",
+    "My red boots are by the door."
+   ]
+  },
+  {
+   "word": "tiger",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "animals",
+   "emoji": "🐯",
+   "definition": "a big wild cat with orange fur and black stripes",
+   "examples": [
+    "The tiger sleeps in the shade.",
+    "A tiger has sharp teeth and strong legs."
+   ]
+  },
+  {
+   "word": "panda",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "animals",
+   "emoji": "🐼",
+   "definition": "a black and white bear that eats bamboo",
+   "examples": [
+    "The panda eats bamboo all day.",
+    "A baby panda is small and soft."
+   ]
+  },
+  {
+   "word": "penguin",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "animals",
+   "emoji": "🐧",
+   "definition": "a black and white bird that swims but cannot fly",
+   "examples": [
+    "The penguin swims in the cold water.",
+    "A penguin walks with small steps."
+   ]
+  },
+  {
+   "word": "parrot",
+   "pos": "noun",
+   "grade_level": "P3",
+   "topic": "animals",
+   "emoji": "🦜",
+   "definition": "a colourful bird that can copy words",
+   "examples": [
+    "The parrot says hello to us.",
+    "A parrot has bright red and blue feathers."
+   ]
+  },
+  {
+   "word": "painting",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "hobbies",
+   "emoji": "🧑‍🎨",
+   "definition": "making a picture with brushes and colours",
+   "examples": [
+    "My sister enjoys painting flowers and animals."
+   ]
+  },
+  {
+   "word": "chess",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "hobbies",
+   "emoji": "♟️",
+   "definition": "a board game for two players with black and white pieces",
+   "examples": [
+    "My grandfather taught me how to play chess."
+   ]
+  },
+  {
+   "word": "cycling",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "hobbies",
+   "emoji": "🚴",
+   "definition": "riding a bicycle for fun or exercise",
+   "examples": [
+    "We go cycling by the sea on Sundays."
+   ]
+  },
+  {
+   "word": "dancing",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "hobbies",
+   "emoji": "💃",
+   "definition": "moving your body to music",
+   "examples": [
+    "She loves dancing at the school concert."
+   ]
+  },
+  {
+   "word": "gardening",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "hobbies",
+   "emoji": "🌱",
+   "definition": "growing flowers, vegetables or plants outside",
+   "examples": [
+    "Grandma likes gardening on her small balcony."
+   ]
+  },
+  {
+   "word": "collecting",
+   "pos": "noun",
+   "grade_level": "P4",
+   "topic": "hobbies",
+   "emoji": "📮",
+   "definition": "keeping things of one kind, such as stamps or stickers",
+   "examples": [
+    "He enjoys collecting stamps from different countries."
+   ]
+  },
+  {
+   "word": "sugar",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "food",
+   "emoji": "🍬",
+   "definition": "a sweet substance found in cakes, sweets and many drinks",
+   "examples": [
+    "There is too much sugar in this drink.",
+    "Too much sugar is bad for your teeth."
+   ]
+  },
+  {
+   "word": "energy",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "health",
+   "emoji": "⚡",
+   "definition": "the power that your body needs to move, think and grow",
+   "examples": [
+    "Breakfast gives me energy for the whole morning.",
+    "After a long run, I have no energy left."
+   ]
+  },
+  {
+   "word": "habit",
+   "pos": "noun",
+   "grade_level": "P5",
+   "topic": "health",
+   "emoji": "🔁",
+   "definition": "something you do often without needing to think about it",
+   "examples": [
+    "Brushing your teeth twice a day is a good habit.",
+    "Going to bed late is a bad habit."
+   ]
+  },
+  {
+   "word": "relax",
+   "pos": "verb",
+   "grade_level": "P5",
+   "topic": "health",
+   "emoji": "💆",
+   "definition": "to rest and feel calm, without worry",
+   "examples": [
+    "I like to relax with a book after school.",
+    "Music helps me relax when I feel nervous."
+   ]
+  },
+  {
+   "word": "balanced",
+   "pos": "adjective",
+   "grade_level": "P5",
+   "topic": "health",
+   "emoji": "⚖️",
+   "definition": "having the right amounts of different things, such as different kinds of food",
+   "examples": [
+    "A balanced meal has rice, meat and vegetables.",
+    "Try to eat a balanced diet every day."
+   ]
+  },
+  {
+   "word": "tired",
+   "pos": "adjective",
+   "grade_level": "P5",
+   "topic": "health",
+   "emoji": "🥱",
+   "definition": "needing to rest or sleep",
+   "examples": [
+    "I feel tired after the school sports day.",
+    "The baby is tired, so he is sleeping."
+   ]
+  },
+  {
+   "word": "strong",
+   "pos": "adjective",
+   "grade_level": "P5",
+   "topic": "health",
+   "emoji": "💪",
+   "definition": "having a lot of power in your body",
+   "examples": [
+    "Milk helps to make our bones strong.",
+    "My dad is strong enough to lift the box."
+   ]
+  },
+  {
+   "word": "fresh",
+   "pos": "adjective",
+   "grade_level": "P5",
+   "topic": "food",
+   "emoji": "🍃",
+   "definition": "new, clean and not old, such as fruit just picked from a tree",
+   "examples": [
+    "We buy fresh fruit from the market every week.",
+    "Open the window to let in fresh air."
+   ]
+  },
+  {
+   "word": "environment",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "environment",
+   "emoji": "🌍",
+   "definition": "the land, air, water, plants and animals around us",
+   "examples": [
+    "We should all take care of the environment.",
+    "Factories can harm the environment if they are not careful."
+   ]
+  },
+  {
+   "word": "waste",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "environment",
+   "emoji": "🚮",
+   "definition": "things that we throw away because we no longer need them",
+   "examples": [
+    "Food waste can be turned into plant food.",
+    "Plastic waste is a big problem for the ocean."
+   ]
+  },
+  {
+   "word": "reduce",
+   "pos": "verb",
+   "grade_level": "P6",
+   "topic": "environment",
+   "emoji": "📉",
+   "definition": "to make something smaller or less",
+   "examples": [
+    "We can reduce rubbish by bringing our own bags.",
+    "Walking to school helps to reduce traffic."
+   ]
+  },
+  {
+   "word": "reuse",
+   "pos": "verb",
+   "grade_level": "P6",
+   "topic": "environment",
+   "emoji": "🔄",
+   "definition": "to use something again instead of throwing it away",
+   "examples": [
+    "I reuse glass jars to keep my pencils.",
+    "You can reuse old boxes to make toys."
+   ]
+  },
+  {
+   "word": "plastic",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "environment",
+   "emoji": "🧴",
+   "definition": "a light material made in factories, used to make bags, bottles and toys",
+   "examples": [
+    "Plastic bags take hundreds of years to break down.",
+    "My lunch box is made of plastic."
+   ]
+  },
+  {
+   "word": "litter",
+   "pos": "noun",
+   "grade_level": "P6",
+   "topic": "environment",
+   "emoji": "🗑️",
+   "definition": "rubbish left on the ground in a public place",
+   "examples": [
+    "Please put your litter in the bin.",
+    "Litter on the beach can hurt sea animals."
+   ]
+  },
+  {
+   "word": "natural",
+   "pos": "adjective",
+   "grade_level": "P6",
+   "topic": "environment",
+   "emoji": "🌿",
+   "definition": "made by nature, not by people",
+   "examples": [
+    "Wind and water are natural sources of energy.",
+    "I prefer natural juice to sugary drinks."
    ]
   }
  ]

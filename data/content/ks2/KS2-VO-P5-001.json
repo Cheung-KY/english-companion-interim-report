@@ -76,7 +76,7 @@
       "stage": "before",
       "kind": "read",
       "title": "Meet the healthy living words",
-      "instruction": "Look at the pictures. Read each meaning and the examples.",
+      "instruction": "Look at each picture, meaning and two examples.",
       "display": {
         "type": "word_cards",
         "per_page": 5,
@@ -91,13 +91,13 @@
               "Exercise helps your heart and your muscles."
             ],
             "picture": {
-              "emoji": "🏃",
+              "emoji": "🏋️",
               "alt": ""
             }
           },
           {
             "word_id": "W2",
-            "word": "vegetables",
+            "word": "vegetable",
             "part_of_speech": "noun",
             "definition": "plants that we eat, such as carrots, spinach and broccoli",
             "example_sentences": [
@@ -161,7 +161,7 @@
               "Music helps me relax when I feel nervous."
             ],
             "picture": {
-              "emoji": "🛋️",
+              "emoji": "💆",
               "alt": ""
             }
           },
@@ -189,7 +189,7 @@
               "The baby is tired, so he is sleeping."
             ],
             "picture": {
-              "emoji": "😴",
+              "emoji": "🥱",
               "alt": ""
             }
           },
@@ -217,7 +217,7 @@
               "Open the window to let in fresh air."
             ],
             "picture": {
-              "emoji": "🍎",
+              "emoji": "🍃",
               "alt": ""
             }
           }
@@ -450,7 +450,7 @@
       "stage": "during",
       "kind": "questions",
       "title": "Choose the correct sentence",
-      "instruction": "Click the sentence that is correct.",
+      "instruction": "Click the correct sentence.",
       "units": [
         {
           "unit_id": "C1",
@@ -532,7 +532,7 @@
       "stage": "task",
       "kind": "questions",
       "title": "Finish the sentences",
-      "instruction": "Type the missing word. Use a word from this lesson. Read the hint.",
+      "instruction": "Type the missing word. Use a word from this exercise.",
       "units": [
         {
           "unit_id": "F1",
@@ -677,6 +677,6 @@
       "After a long day at school, I feel tired and want to go to bed early."
     ]
   },
-  "content_version": "2.0",
+  "content_version": "2.1",
   "review_status": "draft_for_teacher_review"
 }

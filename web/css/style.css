@@ -127,7 +127,7 @@ button.chip[aria-pressed="true"]:hover {background: #dbe4f7}
     transform: translateX(-50%);
     width: 90%;
     max-width: none;
-    text-align: center;
+    text-align: left;
   }
 }
 
@@ -195,7 +195,7 @@ button.chip[aria-pressed="true"]:hover {background: #dbe4f7}
 .prompt{font-size:1.25rem;font-weight:700;max-width:none; width: 100%}
 .card .prompt{max-width: 100%}
 @media (max-width: 40rem) {
-  .prompt {font-size: 1.15rem;padding: 0.5rem 0.7rem;}
+  .prompt {font-size: 1.15rem;padding: 0;}
 }
 /* .passage{background:#fff;border-left:6px solid var(--rule);margin:0 0 1rem;padding:.7rem 1rem;font-size:1.05rem;max-width:60ch;white-space:pre-line} */
 .passage{background:#fff;border-left:6px solid var(--rule);margin:0 0 1rem;padding:.7rem 1rem;font-size:1.05rem;max-width:60ch;white-space:pre-line; overflow-wrap: everywhere}

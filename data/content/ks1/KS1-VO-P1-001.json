@@ -496,7 +496,7 @@
       "lunch box: Food goes in my lunch box."
     ]
   },
-  "content_version": "1.4",
+  "content_version": "1.5",
   "review_status": "draft_for_teacher_review",
   "theme": null,
   "feedback": {
@@ -528,9 +528,8 @@
   ],
   "teacher_notes": [
     "Individual work: one learner with the companion.",
-    "No free typing: answers are chosen, tapped or dragged from a word box.",
-    "Replace the emoji pictures with real photos: see web/assets/img/vocab/README.md."
-  ],
+    "No free typing: answers are chosen, tapped or dragged from a word box."
+    ],
   "module": "Me, My Family and Friends",
   "unit": "My Favourite Things"
 }
